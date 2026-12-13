@@ -1,0 +1,63 @@
+disk   isoparametric P2 FEM     size    2: err 2.094e-03  unknowns      113  nnz    0.00M (  9.8/row)  factor    0.00M  assembly    0.005 s  solve    0.014 s  total    0.045 s  peak 0.07 GB
+disk   isoparametric P2 FEM     size    3: err 3.097e-04  unknowns      481  nnz    0.01M ( 10.7/row)  factor    0.01M  assembly    0.011 s  solve    0.023 s  total    0.062 s  peak 0.07 GB
+disk   isoparametric P2 FEM     size    4: err 4.059e-05  unknowns     1985  nnz    0.02M ( 11.1/row)  factor    0.05M  assembly    0.029 s  solve    0.063 s  total    0.119 s  peak 0.08 GB
+disk   isoparametric P2 FEM     size    5: err 5.152e-06  unknowns     8065  nnz    0.09M ( 11.3/row)  factor    0.25M  assembly    0.103 s  solve    0.260 s  total    0.391 s  peak 0.10 GB
+disk   isoparametric P2 FEM     size    6: err 6.479e-07  unknowns    32513  nnz    0.37M ( 11.4/row)  factor    1.28M  assembly    0.381 s  solve    1.275 s  total    1.687 s  peak 0.18 GB
+disk   isoparametric P2 FEM     size    7: err 8.119e-08  unknowns   130561  nnz    1.50M ( 11.5/row)  factor    6.26M  assembly    1.643 s  solve    6.226 s  total    7.916 s  peak 0.56 GB
+disk   isoparametric P2 FEM     size    8: err 1.016e-08  unknowns   523265  nnz    6.00M ( 11.5/row)  factor   30.00M  assembly    6.821 s  solve   32.628 s  total   39.526 s  peak 2.03 GB
+disk   isoparametric P2 FEM     size 9: skipped, predicted peak 10.0 GB > 7.0 GB
+disk   isoparametric P3 FEM     size    2: err 1.857e-04  unknowns      265  nnz    0.00M ( 14.9/row)  factor    0.00M  assembly    0.006 s  solve    0.016 s  total    0.049 s  peak 0.07 GB
+disk   isoparametric P3 FEM     size    3: err 1.803e-05  unknowns     1105  nnz    0.02M ( 16.0/row)  factor    0.02M  assembly    0.014 s  solve    0.031 s  total    0.070 s  peak 0.07 GB
+disk   isoparametric P3 FEM     size    4: err 1.289e-06  unknowns     4513  nnz    0.07M ( 16.5/row)  factor    0.13M  assembly    0.040 s  solve    0.100 s  total    0.167 s  peak 0.08 GB
+disk   isoparametric P3 FEM     size    5: err 8.589e-08  unknowns    18241  nnz    0.31M ( 16.7/row)  factor    0.66M  assembly    0.149 s  solve    0.487 s  total    0.682 s  peak 0.13 GB
+disk   isoparametric P3 FEM     size    6: err 5.526e-09  unknowns    73345  nnz    1.24M ( 16.9/row)  factor    3.27M  assembly    0.567 s  solve    2.344 s  total    2.955 s  peak 0.32 GB
+disk   isoparametric P3 FEM     size    7: err 3.501e-10  unknowns   294145  nnz    4.98M ( 16.9/row)  factor   15.74M  assembly    2.286 s  solve   12.446 s  total   14.784 s  peak 1.20 GB
+disk   isoparametric P3 FEM     size    8: err 2.203e-11  unknowns  1178113  nnz   19.99M ( 17.0/row)  factor   73.47M  assembly    9.999 s  solve   66.184 s  total   76.272 s  peak 4.23 GB
+disk   SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule size   13: err 8.401e-05  unknowns      341  nnz    0.01M ( 24.2/row)  factor    0.02M  assembly    0.295 s  solve    0.020 s  total    0.318 s  peak 0.07 GB
+disk   SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule size   17: err 6.102e-05  unknowns      606  nnz    0.02M ( 25.1/row)  factor    0.05M  assembly    0.564 s  solve    0.030 s  total    0.598 s  peak 0.07 GB
+disk   SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule size   25: err 9.896e-06  unknowns     1363  nnz    0.05M ( 25.8/row)  factor    0.17M  assembly    1.279 s  solve    0.051 s  total    1.337 s  peak 0.08 GB
+disk   SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule size   33: err 1.370e-06  unknowns     2432  nnz    0.09M ( 26.1/row)  factor    0.36M  assembly    2.433 s  solve    0.085 s  total    2.530 s  peak 0.08 GB
+disk   SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule size   49: err 2.363e-07  unknowns     5422  nnz    0.19M ( 26.3/row)  factor    1.09M  assembly    5.631 s  solve    0.229 s  total    5.882 s  peak 0.11 GB
+disk   SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule size   73: err 2.923e-08  unknowns    12230  nnz    0.44M ( 26.6/row)  factor    2.85M  assembly   16.114 s  solve    0.594 s  total   16.755 s  peak 0.17 GB
+disk   SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule size   97: err 1.630e-08  unknowns    21737  nnz    0.78M ( 26.7/row)  factor    6.19M  assembly   37.696 s  solve    1.424 s  total   39.211 s  peak 0.26 GB
+disk   SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule size  129: err 1.669e-09  unknowns    38662  nnz    1.39M ( 26.8/row)  factor   12.43M  assembly   91.402 s  solve    3.376 s  total   94.928 s  peak 0.43 GB
+disk   SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule size  161: err 9.373e-10  unknowns    60374  nnz    2.17M ( 26.8/row)  factor   20.76M  assembly  195.230 s  solve    6.758 s  total  202.288 s  peak 0.64 GB
+disk   SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule size  193: err 3.986e-10  unknowns    86887  nnz    3.13M ( 26.8/row)  factor   31.92M  assembly  365.775 s  solve   11.213 s  total  377.386 s  peak 0.92 GB
+disk   SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule size  225: err 2.013e-10  unknowns   118271  nnz    4.25M ( 26.9/row)  factor   46.02M  assembly  626.461 s  solve   16.981 s  total  644.005 s  peak 1.24 GB
+disk   SWIMLS + PDE m=6, tensor bump 2.25h + rule size    9: err 2.702e-05  unknowns      161  nnz    0.01M ( 37.8/row)  factor    0.01M  assembly    0.238 s  solve    0.018 s  total    0.258 s  peak 0.07 GB
+disk   SWIMLS + PDE m=6, tensor bump 2.25h + rule size   13: err 1.189e-06  unknowns      341  nnz    0.02M ( 39.7/row)  factor    0.04M  assembly    0.478 s  solve    0.025 s  total    0.506 s  peak 0.07 GB
+disk   SWIMLS + PDE m=6, tensor bump 2.25h + rule size   17: err 3.816e-07  unknowns      606  nnz    0.04M ( 41.7/row)  factor    0.08M  assembly    0.905 s  solve    0.037 s  total    0.946 s  peak 0.07 GB
+disk   SWIMLS + PDE m=6, tensor bump 2.25h + rule size   25: err 1.358e-08  unknowns     1363  nnz    0.08M ( 43.9/row)  factor    0.27M  assembly    2.021 s  solve    0.078 s  total    2.107 s  peak 0.08 GB
+disk   SWIMLS + PDE m=6, tensor bump 2.25h + rule size   33: err 1.923e-09  unknowns     2432  nnz    0.15M ( 45.0/row)  factor    0.63M  assembly    3.843 s  solve    0.154 s  total    4.010 s  peak 0.09 GB
+disk   SWIMLS + PDE m=6, tensor bump 2.25h + rule size   49: err 2.438e-10  unknowns     5422  nnz    0.34M ( 45.8/row)  factor    1.84M  assembly    8.947 s  solve    0.479 s  total    9.456 s  peak 0.14 GB
+disk   SWIMLS + PDE m=6, tensor bump 2.25h + rule size   73: err 1.541e-11  unknowns    12230  nnz    0.77M ( 46.6/row)  factor    5.46M  assembly   24.489 s  solve    1.552 s  total   26.105 s  peak 0.25 GB
+disk   SWIMLS + PDE m=6, tensor bump 2.25h + rule size   97: err 1.523e-12  unknowns    21737  nnz    1.37M ( 47.0/row)  factor   11.35M  assembly   51.897 s  solve    3.854 s  total   55.887 s  peak 0.42 GB
+disk   SWIMLS + PDE m=6, tensor bump 2.25h + rule size  129: err 7.788e-13  unknowns    38662  nnz    2.45M ( 47.2/row)  factor   21.79M  assembly  124.489 s  solve    8.104 s  total  132.806 s  peak 0.68 GB
+disk   SWIMLS + PDE m=6, tensor bump 2.25h + rule size  161: err 1.728e-13  unknowns    60374  nnz    3.84M ( 47.4/row)  factor   39.78M  assembly  244.144 s  solve   17.875 s  total  262.392 s  peak 1.11 GB
+disk   SWIMLS + PDE m=6, tensor bump 2.25h + rule size  193: err 1.638e-13  unknowns    86887  nnz    5.53M ( 47.5/row)  factor   58.94M  assembly  430.800 s  solve   27.740 s  total  459.129 s  peak 1.58 GB
+
+== Work to reach a target error (log-log interpolation between runs) ==
+
+disk, error 1e-06:   wall time [assembly / solve of the run reaching it] | unknowns | matrix nnz | factor nnz
+  isoparametric P2 FEM         1.243 s [0.381 / 1.275] |      24284 |       276377 |       907502
+  isoparametric P3 FEM         0.190 s [0.149 / 0.487] |       5144 |        84977 |       148173
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule     2.942 s [5.631 / 0.229] |       2807 |       100211 |       443560
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule     0.556 s [0.905 / 0.037] |        372 |        21225 |        40278
+
+disk, error 1e-08:   wall time [assembly / solve of the run reaching it] | unknowns | matrix nnz | factor nnz
+  isoparametric P2 FEM     not reached (best 1.0e-08)
+  isoparametric P3 FEM         2.152 s [0.567 / 2.344] |      54292 |       914681 |      2308155
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule    47.393 s [91.402 / 3.376] |      24593 |       883560 |      7191124
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule     2.330 s [3.843 / 0.154] |       1492 |        90604 |       305052
+
+disk, error 1e-10:   wall time [assembly / solve of the run reaching it] | unknowns | matrix nnz | factor nnz
+  isoparametric P2 FEM     not reached (best 1.0e-08)
+  isoparametric P3 FEM        31.093 s [9.999 / 66.184] |     551581 |      9350188 |     31633982
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule not reached (best 2.0e-10)
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule    13.124 s [24.489 / 1.552] |       7050 |       441189 |      2613827
+
+== Best error reached within 7 GB (each sequence stops at the floating-point floor or the memory limit) ==
+  disk   isoparametric P2 FEM     err 1.02e-08 at size 8: 39.53 s, 523265 unknowns, factor 30.0M, peak 2.03 GB
+  disk   isoparametric P3 FEM     err 2.20e-11 at size 8: 76.27 s, 1178113 unknowns, factor 73.5M, peak 4.23 GB
+  disk   SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule err 2.01e-10 at size 225: 644.01 s, 118271 unknowns, factor 46.0M, peak 1.24 GB
+  disk   SWIMLS + PDE m=6, tensor bump 2.25h + rule err 1.64e-13 at size 193: 459.13 s, 86887 unknowns, factor 58.9M, peak 1.58 GB

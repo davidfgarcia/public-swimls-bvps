@@ -1,0 +1,850 @@
+c_weak (smallest c with no boundary-rule enlargement): hermite m=4: 2.25 (paper 2.0), hermite m=6: 3.25 (paper 3.0), embedded m=4: 1.25 (paper 1.25), embedded m=6: 2.25 (paper 2.0)
+patch hermite  m=4 n=33 G=2: weak 8.7e-01, vci K=m+0 7.8e-14, vci K=m+3 1.3e-03
+patch hermite  m=4 n=33 G=3: weak 8.2e-04, vci K=m+0 5.0e-14, vci K=m+3 7.8e-06
+patch hermite  m=4 n=33 G=4: weak 1.2e-04, vci K=m+0 1.1e-13, vci K=m+3 1.6e-13
+patch hermite  m=4 n=33 G=8: weak 1.2e-05, vci K=m+0 7.6e-14, vci K=m+3 4.6e-14
+patch hermite  m=6 n=33 G=2: weak 5.1e-01, vci K=m+0 5.1e-15, vci K=m+3 4.0e-04
+patch hermite  m=6 n=33 G=3: weak 4.8e-04, vci K=m+0 3.6e-14, vci K=m+3 2.4e-14
+patch hermite  m=6 n=33 G=4: weak 5.3e-05, vci K=m+0 4.2e-14, vci K=m+3 9.6e-14
+patch hermite  m=6 n=33 G=8: weak 1.2e-05, vci K=m+0 2.1e-14, vci K=m+3 7.1e-14
+patch embedded m=4 n=33 G=2: weak 1.9e+00, vci K=m+0 7.5e-02, vci K=m+3 1.5e+00
+patch embedded m=4 n=33 G=3: weak 1.9e-02, vci K=m+0 2.0e-03, vci K=m+3 2.6e-03
+patch embedded m=4 n=33 G=4: weak 1.3e-01, vci K=m+0 5.8e-15, vci K=m+3 1.9e-03
+patch embedded m=4 n=33 G=8: weak 3.2e-04, vci K=m+0 5.5e-14, vci K=m+3 1.1e-13
+patch embedded m=6 n=33 G=2: weak 1.8e+00, vci K=m+0 5.2e-03, vci K=m+3 1.7e-02
+patch embedded m=6 n=33 G=3: weak 1.7e-02, vci K=m+0 8.4e-14, vci K=m+3 1.1e-05
+patch embedded m=6 n=33 G=4: weak 8.1e-02, vci K=m+0 1.1e-14, vci K=m+3 1.2e-07
+patch embedded m=6 n=33 G=8: weak 1.6e-04, vci K=m+0 6.0e-14, vci K=m+3 9.0e-14
+scanned robin hermite m=4
+scanned robin hermite m=6
+scanned robin embedded m=4
+scanned robin embedded m=6
+scanned layer eps=1e-3 hermite m=4
+scanned layer eps=1e-3 hermite m=6
+scanned layer eps=1e-3 embedded m=4
+scanned layer eps=1e-3 embedded m=6
+VCI rule scan, hermite: worst VCI / exact-Galerkin L2 ratio over problems, m, n (best 8):
+  K = m+2, tol 0, G = 8: 1.44
+  K = m+2, tol 1e-12, G = 8: 1.44
+  K = m+1, tol 0, G = 8: 1.56
+  K = m+1, tol 1e-12, G = 8: 1.56
+  K = m+3, tol 0, G = 8: 1.89
+  K = m+3, tol 1e-12, G = 8: 1.89
+  K = m+4, tol 0, G = 8: 2.24
+  K = m+4, tol 1e-12, G = 8: 2.24
+  best at G = 3: K = m+1, tol 0: 149
+  best at G = 4: K = m+1, tol 0: 53.1
+  best at G = 6: K = m+1, tol 0: 2.53
+  best at G = 8: K = m+2, tol 0: 1.44
+  chosen (hermite, judged at G = 4): K = m+1, tol 0
+VCI rule scan, embedded: worst VCI / exact-Galerkin L2 ratio over problems, m, n (best 8):
+  K = m+1, tol 0, G = 8: 19.4
+  K = m+1, tol 1e-12, G = 8: 24.1
+  K = m+2, tol 0, G = 8: 25.5
+  K = m+4, tol 0, G = 8: 26.9
+  K = m+2, tol 1e-12, G = 8: 27.2
+  K = m+3, tol 0, G = 8: 29.4
+  K = m+3, tol 1e-12, G = 8: 30.1
+  K = m+4, tol 1e-12, G = 8: 36.6
+  best at G = 3: K = m+1, tol 0: 3.98e+09
+  best at G = 4: K = m+0, tol 0: 1.44e+03
+  best at G = 6: K = m+2, tol 0: 122
+  best at G = 8: K = m+1, tol 0: 19.4
+  chosen (embedded, judged at G = 4): K = m+0, tol 0
+robin           m=4 hermite  col          c=2.00 G= 2 n=    9: L2 2.04e-04 nodes 3.20e-04 nnz/row   7.3 time 0.0070 s (vci 0.0000)
+robin           m=4 hermite  col          c=2.00 G= 2 n=   17: L2 9.66e-06 nodes 1.19e-05 nnz/row   7.6 time 0.0104 s (vci 0.0000)
+robin           m=4 hermite  col          c=2.00 G= 2 n=   33: L2 4.74e-07 nodes 5.84e-07 nnz/row   7.8 time 0.0167 s (vci 0.0000)
+robin           m=4 hermite  col          c=2.00 G= 2 n=   65: L2 2.56e-08 nodes 3.44e-08 nnz/row   7.9 time 0.0270 s (vci 0.0000)
+robin           m=4 hermite  col          c=2.00 G= 2 n=  129: L2 1.47e-09 nodes 2.08e-09 nnz/row   8.0 time 0.0597 s (vci 0.0000)
+robin           m=4 hermite  col          c=2.00 G= 2 n=  257: L2 7.99e-11 nodes 1.18e-10 nnz/row   8.0 time 0.0815 s (vci 0.0000)
+robin           m=4 hermite  col          c=2.00 G= 2 n=  513: L2 1.33e-10 nodes 1.52e-10 nnz/row   8.0 time 0.2167 s (vci 0.0000)
+robin           m=4 hermite  col          c=2.00 G= 2 n= 1025: L2 2.60e-10 nodes 3.49e-10 nnz/row   8.0 time 0.4228 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=    9: L2 1.82e-06 nodes 3.21e-06 nnz/row  12.7 time 0.1329 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=   17: L2 4.70e-08 nodes 7.64e-08 nnz/row  15.2 time 0.2389 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=   33: L2 1.34e-09 nodes 1.82e-09 nnz/row  16.5 time 0.6056 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=   65: L2 4.06e-11 nodes 4.73e-11 nnz/row  17.3 time 1.2194 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=  129: L2 1.24e-12 nodes 1.61e-12 nnz/row  17.6 time 2.1111 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=  257: L2 7.49e-12 nodes 8.90e-12 nnz/row  17.8 time 5.0754 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=  513: L2 7.59e-11 nodes 8.93e-11 nnz/row  17.9 time 10.3851 s (vci 0.0000)
+robin           m=4 hermite  weak G*      n=    9: G* = 32, L2 1.77e-06, time 0.0553 s
+robin           m=4 hermite  weak G*      n=   17: G* = 48, L2 4.72e-08, time 0.1188 s
+robin           m=4 hermite  weak G*      n=   33: G* = 64, L2 1.34e-09, time 0.4120 s
+robin           m=4 hermite  weak G*      n=   65: G* = 64, L2 3.98e-11, time 0.7321 s
+robin           m=4 hermite  weak G*      n=  129: G* = 96, L2 1.24e-12, time 2.5465 s
+robin           m=4 hermite  weak G*      n=  257: G* = 64, L2 5.68e-12, time 3.4061 s
+robin           m=4 hermite  weak G*      n=  513: G* = 48, L2 2.08e-11, time 5.1343 s
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=    9: L2 4.58e-06 nodes 5.86e-06 nnz/row  12.7 time 0.0103 s (vci 0.0014)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=   17: L2 2.72e-07 nodes 3.59e-07 nnz/row  15.2 time 0.0178 s (vci 0.0023)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=   33: L2 1.68e-08 nodes 2.24e-08 nnz/row  16.5 time 0.0323 s (vci 0.0043)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=   65: L2 1.05e-09 nodes 1.41e-09 nnz/row  17.3 time 0.0613 s (vci 0.0082)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=  129: L2 6.57e-11 nodes 8.87e-11 nnz/row  17.6 time 0.1200 s (vci 0.0155)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=  257: L2 9.36e-12 nodes 1.11e-11 nnz/row  17.8 time 0.2306 s (vci 0.0277)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=  513: L2 2.89e-11 nodes 3.35e-11 nnz/row  17.9 time 0.4764 s (vci 0.0633)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n= 1025: L2 4.65e-11 nodes 6.12e-11 nnz/row  18.0 time 0.8718 s (vci 0.1291)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=    9: L2 1.86e-06 nodes 3.26e-06 nnz/row  12.7 time 0.0167 s (vci 0.0016)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=   17: L2 4.86e-08 nodes 8.25e-08 nnz/row  15.2 time 0.0310 s (vci 0.0029)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=   33: L2 1.41e-09 nodes 2.24e-09 nnz/row  16.5 time 0.0588 s (vci 0.0054)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=   65: L2 4.55e-11 nodes 7.26e-11 nnz/row  17.3 time 0.1137 s (vci 0.0100)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=  129: L2 1.93e-12 nodes 3.36e-12 nnz/row  17.6 time 0.2325 s (vci 0.0210)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=  257: L2 7.82e-12 nodes 9.13e-12 nnz/row  17.8 time 0.4494 s (vci 0.0399)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=  513: L2 2.47e-11 nodes 3.00e-11 nnz/row  17.9 time 0.9120 s (vci 0.0796)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=    9: L2 2.06e-02 nodes 3.95e-02 nnz/row  12.7 time 0.1775 s (vci 0.0000)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=   17: L2 9.84e-03 nodes 2.17e-02 nnz/row  15.2 time 0.3032 s (vci 0.0000)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=   33: L2 4.77e-03 nodes 1.13e-02 nnz/row  16.5 time 0.7199 s (vci 0.0000)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=   65: L2 2.34e-03 nodes 5.79e-03 nnz/row  17.3 time 1.5417 s (vci 0.0000)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=  129: L2 1.16e-03 nodes 2.93e-03 nnz/row  17.6 time 2.8760 s (vci 0.0000)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=  257: L2 5.77e-04 nodes 1.47e-03 nnz/row  17.8 time 5.7103 s (vci 0.0000)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=  513: L2 2.88e-04 nodes 7.37e-04 nnz/row  17.9 time 11.9662 s (vci 0.0000)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=    9: L2 6.08e-06 nodes 5.51e-06 nnz/row  10.7 time 0.0135 s (vci 0.0014)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=   17: L2 2.47e-07 nodes 3.00e-07 nnz/row  12.2 time 0.0230 s (vci 0.0024)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=   33: L2 1.82e-08 nodes 2.61e-08 nnz/row  13.1 time 0.0389 s (vci 0.0046)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=   65: L2 1.20e-09 nodes 1.76e-09 nnz/row  13.5 time 0.0663 s (vci 0.0082)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=  129: L2 7.51e-11 nodes 1.11e-10 nnz/row  13.8 time 0.1230 s (vci 0.0151)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=  257: L2 5.55e-12 nodes 9.20e-12 nnz/row  13.9 time 0.2434 s (vci 0.0303)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=  513: L2 1.71e-11 nodes 2.10e-11 nnz/row  13.9 time 0.5013 s (vci 0.0621)
+robin           m=4 embedded col          c=1.25 G= 2 n=    9: L2 7.25e-05 nodes 1.44e-04 nnz/row   5.6 time 0.0058 s (vci 0.0000)
+robin           m=4 embedded col          c=1.25 G= 2 n=   17: L2 4.01e-06 nodes 7.86e-06 nnz/row   5.8 time 0.0093 s (vci 0.0000)
+robin           m=4 embedded col          c=1.25 G= 2 n=   33: L2 2.33e-07 nodes 4.45e-07 nnz/row   5.9 time 0.0164 s (vci 0.0000)
+robin           m=4 embedded col          c=1.25 G= 2 n=   65: L2 1.40e-08 nodes 2.62e-08 nnz/row   5.9 time 0.0305 s (vci 0.0000)
+robin           m=4 embedded col          c=1.25 G= 2 n=  129: L2 8.63e-10 nodes 1.62e-09 nnz/row   6.0 time 0.0627 s (vci 0.0000)
+robin           m=4 embedded col          c=1.25 G= 2 n=  257: L2 1.11e-10 nodes 1.76e-10 nnz/row   6.0 time 0.1190 s (vci 0.0000)
+robin           m=4 embedded col          c=1.25 G= 2 n=  513: L2 2.37e-10 nodes 2.59e-10 nnz/row   6.0 time 0.2324 s (vci 0.0000)
+robin           m=4 embedded col          c=1.25 G= 2 n= 1025: L2 3.22e-10 nodes 3.56e-10 nnz/row   6.0 time 0.4372 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=    9: L2 1.13e-06 nodes 9.49e-07 nnz/row   8.2 time 0.1187 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=   17: L2 3.23e-08 nodes 2.38e-08 nnz/row   9.1 time 0.3101 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=   33: L2 9.63e-10 nodes 6.30e-10 nnz/row   9.5 time 0.6191 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=   65: L2 2.74e-11 nodes 1.73e-11 nnz/row   9.8 time 1.3645 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=  129: L2 3.89e-12 nodes 1.14e-11 nnz/row   9.9 time 2.5163 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=  257: L2 3.37e-11 nodes 3.92e-11 nnz/row   9.9 time 5.0589 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=  513: L2 6.08e-11 nodes 7.44e-11 nnz/row  10.0 time 10.8932 s (vci 0.0000)
+robin           m=4 embedded weak G*      n=    9: G* = 64, L2 1.13e-06, time 0.1075 s
+robin           m=4 embedded weak G*      n=   17: G* = 64, L2 3.18e-08, time 0.2288 s
+robin           m=4 embedded weak G*      n=   33: G* = 64, L2 9.54e-10, time 0.3826 s
+robin           m=4 embedded weak G*      n=   65: G* = 96, L2 2.74e-11, time 1.1711 s
+robin           m=4 embedded weak G*      n=  129: G* = 96, L2 3.89e-12, time 2.3884 s
+robin           m=4 embedded weak G*      n=  257: G* = 96, L2 3.37e-11, time 4.7503 s
+robin           m=4 embedded weak G*      n=  513: G* = 64, L2 3.35e-11, time 7.1511 s
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=    9: L2 7.49e-05 nodes 9.87e-05 nnz/row   8.2 time 0.0103 s (vci 0.0013)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=   17: L2 4.83e-06 nodes 6.39e-06 nnz/row   9.1 time 0.0179 s (vci 0.0021)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=   33: L2 3.02e-07 nodes 4.01e-07 nnz/row   9.5 time 0.0329 s (vci 0.0038)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=   65: L2 1.88e-08 nodes 2.50e-08 nnz/row   9.8 time 0.0625 s (vci 0.0073)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=  129: L2 1.17e-09 nodes 1.56e-09 nnz/row   9.9 time 0.1192 s (vci 0.0134)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=  257: L2 7.37e-11 nodes 9.84e-11 nnz/row   9.9 time 0.2259 s (vci 0.0284)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=  513: L2 6.32e-12 nodes 8.04e-12 nnz/row  10.0 time 0.3918 s (vci 0.0452)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n= 1025: L2 4.80e-12 nodes 6.32e-12 nnz/row  10.0 time 0.9353 s (vci 0.1083)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n= 2049: L2 4.57e-11 nodes 6.52e-11 nnz/row  10.0 time 1.7579 s (vci 0.1669)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=    9: L2 1.44e-05 nodes 1.62e-05 nnz/row   8.2 time 0.0145 s (vci 0.0012)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=   17: L2 9.68e-07 nodes 1.07e-06 nnz/row   9.1 time 0.0249 s (vci 0.0020)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=   33: L2 6.09e-08 nodes 6.72e-08 nnz/row   9.5 time 0.0478 s (vci 0.0035)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=   65: L2 3.79e-09 nodes 4.17e-09 nnz/row   9.8 time 0.1094 s (vci 0.0073)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=  129: L2 2.37e-10 nodes 2.61e-10 nnz/row   9.9 time 0.2328 s (vci 0.0168)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=  257: L2 1.62e-11 nodes 1.79e-11 nnz/row   9.9 time 0.4452 s (vci 0.0313)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=  513: L2 5.54e-12 nodes 6.35e-12 nnz/row  10.0 time 0.9352 s (vci 0.0660)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n= 1025: L2 1.54e-11 nodes 2.10e-11 nnz/row  10.0 time 1.4768 s (vci 0.0920)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n= 2049: L2 4.21e-10 nodes 4.88e-10 nnz/row  10.0 time 4.2629 s (vci 0.2474)
+robin           m=4 embedded weak@paper G=96 c=1.25 G=96 n=    9: L2 9.10e-03 nodes 1.19e-02 nnz/row  12.7 time 0.2595 s (vci 0.0000)
+robin           m=4 embedded weak@paper G=96 c=1.25 G=96 n=   17: L2 4.84e-03 nodes 7.09e-03 nnz/row  15.2 time 0.3866 s (vci 0.0000)
+robin           m=4 embedded weak@paper G=96 c=1.25 G=96 n=   33: L2 2.45e-03 nodes 3.88e-03 nnz/row  16.5 time 1.0145 s (vci 0.0000)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=    9: L2 2.38e-04 nodes 2.85e-04 nnz/row   8.2 time 0.0156 s (vci 0.0012)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=   17: L2 1.47e-05 nodes 1.77e-05 nnz/row   9.1 time 0.0263 s (vci 0.0023)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=   33: L2 9.11e-07 nodes 1.10e-06 nnz/row   9.5 time 0.0430 s (vci 0.0035)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=   65: L2 5.67e-08 nodes 6.87e-08 nnz/row   9.8 time 0.0773 s (vci 0.0063)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=  129: L2 3.53e-09 nodes 4.29e-09 nnz/row   9.9 time 0.1507 s (vci 0.0127)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=  257: L2 2.20e-10 nodes 2.67e-10 nnz/row   9.9 time 0.3109 s (vci 0.0247)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=  513: L2 9.99e-12 nodes 1.28e-11 nnz/row  10.0 time 0.6550 s (vci 0.0564)
+robin           m=6 hermite  col          c=3.00 G= 2 n=    9: L2 1.25e-04 nodes 1.71e-04 nnz/row  10.9 time 0.0086 s (vci 0.0000)
+robin           m=6 hermite  col          c=3.00 G= 2 n=   17: L2 2.52e-06 nodes 3.42e-06 nnz/row  11.4 time 0.0119 s (vci 0.0000)
+robin           m=6 hermite  col          c=3.00 G= 2 n=   33: L2 4.03e-08 nodes 5.52e-08 nnz/row  11.7 time 0.0188 s (vci 0.0000)
+robin           m=6 hermite  col          c=3.00 G= 2 n=   65: L2 6.22e-10 nodes 8.56e-10 nnz/row  11.8 time 0.0345 s (vci 0.0000)
+robin           m=6 hermite  col          c=3.00 G= 2 n=  129: L2 2.78e-11 nodes 3.11e-11 nnz/row  11.9 time 0.0632 s (vci 0.0000)
+robin           m=6 hermite  col          c=3.00 G= 2 n=  257: L2 1.06e-10 nodes 1.17e-10 nnz/row  12.0 time 0.1240 s (vci 0.0000)
+robin           m=6 hermite  col          c=3.00 G= 2 n=  513: L2 4.23e-10 nodes 4.70e-10 nnz/row  12.0 time 0.2310 s (vci 0.0000)
+robin           m=6 hermite  weak G=96    c=3.25 G=96 n=    9: L2 8.24e-08 nodes 1.33e-07 nnz/row  15.3 time 0.1627 s (vci 0.0000)
+robin           m=6 hermite  weak G=96    c=3.25 G=96 n=   17: L2 5.96e-10 nodes 1.17e-09 nnz/row  20.4 time 0.3186 s (vci 0.0000)
+robin           m=6 hermite  weak G=96    c=3.25 G=96 n=   33: L2 5.92e-12 nodes 6.74e-12 nnz/row  23.1 time 0.6032 s (vci 0.0000)
+robin           m=6 hermite  weak G=96    c=3.25 G=96 n=   65: L2 1.14e-12 nodes 4.29e-12 nnz/row  24.5 time 1.2710 s (vci 0.0000)
+robin           m=6 hermite  weak G=96    c=3.25 G=96 n=  129: L2 1.22e-12 nodes 2.67e-12 nnz/row  25.3 time 2.3674 s (vci 0.0000)
+robin           m=6 hermite  weak G=96    c=3.25 G=96 n=  257: L2 1.63e-11 nodes 1.90e-11 nnz/row  25.6 time 5.0101 s (vci 0.0000)
+robin           m=6 hermite  weak G*      n=    9: G* = 64, L2 8.28e-08, time 0.0810 s
+robin           m=6 hermite  weak G*      n=   17: G* = 96, L2 5.96e-10, time 0.3198 s
+robin           m=6 hermite  weak G*      n=   33: G* = 96, L2 5.92e-12, time 0.6223 s
+robin           m=6 hermite  weak G*      n=   65: G* = 96, L2 1.14e-12, time 1.2808 s
+robin           m=6 hermite  weak G*      n=  129: G* = 96, L2 1.22e-12, time 2.5216 s
+robin           m=6 hermite  weak G*      n=  257: G* = 96, L2 1.63e-11, time 4.9378 s
+robin           m=6 hermite  vci G=4      c=3.25 G= 4 n=    9: L2 1.80e-07 nodes 1.89e-07 nnz/row  15.3 time 0.0106 s (vci 0.0015)
+robin           m=6 hermite  vci G=4      c=3.25 G= 4 n=   17: L2 2.42e-09 nodes 3.88e-09 nnz/row  20.4 time 0.0190 s (vci 0.0028)
+robin           m=6 hermite  vci G=4      c=3.25 G= 4 n=   33: L2 3.21e-11 nodes 6.61e-11 nnz/row  23.1 time 0.0352 s (vci 0.0052)
+robin           m=6 hermite  vci G=4      c=3.25 G= 4 n=   65: L2 4.99e-13 nodes 1.16e-12 nnz/row  24.5 time 0.0676 s (vci 0.0100)
+robin           m=6 hermite  vci G=4      c=3.25 G= 4 n=  129: L2 2.83e-13 nodes 4.52e-13 nnz/row  25.3 time 0.1179 s (vci 0.0176)
+robin           m=6 hermite  vci G=4      c=3.25 G= 4 n=  257: L2 1.05e-12 nodes 1.69e-12 nnz/row  25.6 time 0.2008 s (vci 0.0287)
+robin           m=6 hermite  vci G=8      c=3.25 G= 8 n=    9: L2 8.33e-08 nodes 1.51e-07 nnz/row  15.3 time 0.0172 s (vci 0.0019)
+robin           m=6 hermite  vci G=8      c=3.25 G= 8 n=   17: L2 5.48e-10 nodes 1.46e-09 nnz/row  20.4 time 0.0319 s (vci 0.0035)
+robin           m=6 hermite  vci G=8      c=3.25 G= 8 n=   33: L2 3.84e-12 nodes 1.28e-11 nnz/row  23.1 time 0.0622 s (vci 0.0067)
+robin           m=6 hermite  vci G=8      c=3.25 G= 8 n=   65: L2 3.02e-13 nodes 4.01e-13 nnz/row  24.5 time 0.1290 s (vci 0.0139)
+robin           m=6 hermite  vci G=8      c=3.25 G= 8 n=  129: L2 8.99e-13 nodes 1.21e-12 nnz/row  25.3 time 0.2362 s (vci 0.0250)
+robin           m=6 hermite  vci G=8      c=3.25 G= 8 n=  257: L2 3.87e-12 nodes 4.66e-12 nnz/row  25.6 time 0.3787 s (vci 0.0449)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=    9: L2 2.50e-02 nodes 3.32e-02 nnz/row  15.3 time 0.3051 s (vci 0.0000)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=   17: L2 1.23e-02 nodes 1.95e-02 nnz/row  20.4 time 0.5585 s (vci 0.0000)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=   33: L2 6.02e-03 nodes 1.04e-02 nnz/row  23.1 time 0.8996 s (vci 0.0000)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=   65: L2 2.96e-03 nodes 5.40e-03 nnz/row  24.5 time 1.7374 s (vci 0.0000)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=  129: L2 1.47e-03 nodes 2.74e-03 nnz/row  25.3 time 3.3863 s (vci 0.0000)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=  257: L2 7.32e-04 nodes 1.38e-03 nnz/row  25.6 time 6.3363 s (vci 0.0000)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=  513: L2 3.65e-04 nodes 6.94e-04 nnz/row  25.8 time 12.2311 s (vci 0.0000)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=    9: L2 1.91e-06 nodes 2.76e-06 nnz/row  14.2 time 0.0177 s (vci 0.0017)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=   17: L2 2.02e-08 nodes 3.32e-08 nnz/row  17.9 time 0.0251 s (vci 0.0027)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=   33: L2 1.73e-10 nodes 3.46e-10 nnz/row  19.9 time 0.0361 s (vci 0.0044)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=   65: L2 2.00e-12 nodes 4.37e-12 nnz/row  20.9 time 0.0641 s (vci 0.0084)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=  129: L2 8.03e-13 nodes 9.61e-13 nnz/row  21.5 time 0.1126 s (vci 0.0141)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=  257: L2 3.03e-12 nodes 3.93e-12 nnz/row  21.7 time 0.2516 s (vci 0.0331)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=  513: L2 8.20e-12 nodes 9.20e-12 nnz/row  21.9 time 0.4266 s (vci 0.0620)
+robin           m=6 embedded col          c=2.00 G= 2 n=    9: L2 2.43e-06 nodes 5.07e-06 nnz/row   7.3 time 0.0062 s (vci 0.0000)
+robin           m=6 embedded col          c=2.00 G= 2 n=   17: L2 3.41e-08 nodes 7.89e-08 nnz/row   7.6 time 0.0097 s (vci 0.0000)
+robin           m=6 embedded col          c=2.00 G= 2 n=   33: L2 4.84e-10 nodes 1.20e-09 nnz/row   7.8 time 0.0169 s (vci 0.0000)
+robin           m=6 embedded col          c=2.00 G= 2 n=   65: L2 7.40e-12 nodes 1.88e-11 nnz/row   7.9 time 0.0309 s (vci 0.0000)
+robin           m=6 embedded col          c=2.00 G= 2 n=  129: L2 1.37e-12 nodes 1.63e-12 nnz/row   8.0 time 0.0538 s (vci 0.0000)
+robin           m=6 embedded col          c=2.00 G= 2 n=  257: L2 5.20e-12 nodes 5.78e-12 nnz/row   8.0 time 0.0892 s (vci 0.0000)
+robin           m=6 embedded col          c=2.00 G= 2 n=  513: L2 8.87e-12 nodes 9.86e-12 nnz/row   8.0 time 0.2519 s (vci 0.0000)
+robin           m=6 embedded weak G=96    c=2.25 G=96 n=    9: L2 4.35e-08 nodes 1.19e-07 nnz/row  12.7 time 0.1833 s (vci 0.0000)
+robin           m=6 embedded weak G=96    c=2.25 G=96 n=   17: L2 3.16e-10 nodes 9.39e-10 nnz/row  15.2 time 0.3231 s (vci 0.0000)
+robin           m=6 embedded weak G=96    c=2.25 G=96 n=   33: L2 1.93e-12 nodes 6.78e-12 nnz/row  16.5 time 0.7124 s (vci 0.0000)
+robin           m=6 embedded weak G=96    c=2.25 G=96 n=   65: L2 9.13e-13 nodes 1.38e-12 nnz/row  17.3 time 1.4627 s (vci 0.0000)
+robin           m=6 embedded weak G=96    c=2.25 G=96 n=  129: L2 3.24e-12 nodes 3.67e-12 nnz/row  17.6 time 2.7171 s (vci 0.0000)
+robin           m=6 embedded weak G=96    c=2.25 G=96 n=  257: L2 1.92e-11 nodes 2.23e-11 nnz/row  17.8 time 5.9814 s (vci 0.0000)
+robin           m=6 embedded weak G*      n=    9: G* = 48, L2 4.23e-08, time 0.0671 s
+robin           m=6 embedded weak G*      n=   17: G* = 64, L2 3.25e-10, time 0.2251 s
+robin           m=6 embedded weak G*      n=   33: G* = 96, L2 1.93e-12, time 0.6975 s
+robin           m=6 embedded weak G*      n=   65: G* = 96, L2 9.13e-13, time 1.4634 s
+robin           m=6 embedded weak G*      n=  129: G* = 96, L2 3.24e-12, time 2.6582 s
+robin           m=6 embedded weak G*      n=  257: G* = 64, L2 5.50e-12, time 2.7496 s
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=    9: L2 8.52e-06 nodes 1.00e-05 nnz/row  12.7 time 0.0112 s (vci 0.0014)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=   17: L2 1.67e-07 nodes 1.92e-07 nnz/row  15.2 time 0.0194 s (vci 0.0025)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=   33: L2 2.77e-09 nodes 3.17e-09 nnz/row  16.5 time 0.0453 s (vci 0.0046)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=   65: L2 4.41e-11 nodes 5.04e-11 nnz/row  17.3 time 0.0586 s (vci 0.0074)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=  129: L2 1.03e-12 nodes 1.16e-12 nnz/row  17.6 time 0.1221 s (vci 0.0160)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=  257: L2 8.24e-14 nodes 1.39e-13 nnz/row  17.8 time 0.2649 s (vci 0.0332)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=  513: L2 3.01e-13 nodes 4.64e-13 nnz/row  17.9 time 0.4494 s (vci 0.0480)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n= 1025: L2 9.14e-12 nodes 1.05e-11 nnz/row  18.0 time 1.0651 s (vci 0.1267)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=    9: L2 7.72e-07 nodes 8.86e-07 nnz/row  12.7 time 0.0186 s (vci 0.0018)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=   17: L2 1.51e-08 nodes 1.71e-08 nnz/row  15.2 time 0.0298 s (vci 0.0028)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=   33: L2 2.49e-10 nodes 2.83e-10 nnz/row  16.5 time 0.0665 s (vci 0.0058)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=   65: L2 4.58e-12 nodes 5.19e-12 nnz/row  17.3 time 0.1275 s (vci 0.0111)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=  129: L2 1.83e-13 nodes 2.44e-13 nnz/row  17.6 time 0.2557 s (vci 0.0215)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=  257: L2 1.68e-12 nodes 2.13e-12 nnz/row  17.8 time 0.4697 s (vci 0.0343)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=  513: L2 5.30e-12 nodes 7.01e-12 nnz/row  17.9 time 0.9769 s (vci 0.0907)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=    9: L2 1.05e-03 nodes 1.19e-03 nnz/row  16.2 time 0.2770 s (vci 0.0000)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=   17: L2 4.51e-04 nodes 6.21e-04 nnz/row  30.2 time 0.4372 s (vci 0.0000)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=   33: L2 2.11e-04 nodes 3.21e-04 nnz/row  39.8 time 0.9639 s (vci 0.0000)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=   65: L2 1.02e-04 nodes 1.63e-04 nnz/row  44.8 time 1.8403 s (vci 0.0000)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=  129: L2 5.05e-05 nodes 8.24e-05 nnz/row  47.4 time 3.8846 s (vci 0.0000)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=  257: L2 2.51e-05 nodes 4.14e-05 nnz/row  48.7 time 7.4656 s (vci 0.0000)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=  513: L2 1.25e-05 nodes 2.08e-05 nnz/row  49.3 time 15.8334 s (vci 0.0000)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=    9: L2 3.95e-06 nodes 4.76e-06 nnz/row  10.7 time 0.0118 s (vci 0.0012)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=   17: L2 1.02e-07 nodes 1.20e-07 nnz/row  12.2 time 0.0181 s (vci 0.0020)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=   33: L2 1.80e-09 nodes 2.08e-09 nnz/row  13.1 time 0.0294 s (vci 0.0034)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=   65: L2 2.92e-11 nodes 3.36e-11 nnz/row  13.5 time 0.0543 s (vci 0.0063)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=  129: L2 7.26e-13 nodes 8.28e-13 nnz/row  13.8 time 0.1186 s (vci 0.0149)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=  257: L2 4.66e-13 nodes 6.06e-13 nnz/row  13.9 time 0.2726 s (vci 0.0325)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=  513: L2 6.03e-13 nodes 1.06e-12 nnz/row  13.9 time 0.4953 s (vci 0.0602)
+layer eps=1e-3  m=4 hermite  col          c=2.00 G= 2 n=    9: L2 9.73e-03 nodes 7.24e-03 nnz/row   7.2 time 0.0059 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col          c=2.00 G= 2 n=   17: L2 1.35e-03 nodes 2.95e-03 nnz/row   7.6 time 0.0092 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col          c=2.00 G= 2 n=   33: L2 1.06e-04 nodes 3.68e-04 nnz/row   7.8 time 0.0159 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col          c=2.00 G= 2 n=   65: L2 7.38e-06 nodes 2.30e-05 nnz/row   7.9 time 0.0287 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col          c=2.00 G= 2 n=  129: L2 5.94e-07 nodes 1.72e-06 nnz/row   7.9 time 0.0551 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col          c=2.00 G= 2 n=  257: L2 4.48e-08 nodes 1.31e-07 nnz/row   8.0 time 0.0991 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col          c=2.00 G= 2 n=  513: L2 3.11e-09 nodes 9.10e-09 nnz/row   8.0 time 0.1877 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col          c=2.00 G= 2 n= 1025: L2 2.04e-10 nodes 5.99e-10 nnz/row   8.0 time 0.3908 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col          c=2.00 G= 2 n= 2049: L2 1.20e-11 nodes 3.75e-11 nnz/row   8.0 time 0.7858 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col          c=2.00 G= 2 n= 4097: L2 2.63e-11 nodes 5.32e-11 nnz/row   8.0 time 1.7294 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col          c=2.00 G= 2 n= 8193: L2 6.81e-11 nodes 2.25e-10 nnz/row   8.0 time 3.4097 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=    9: L2 4.96e-03 nodes 6.15e-03 nnz/row  12.6 time 0.1325 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=   17: L2 3.54e-04 nodes 3.76e-04 nnz/row  15.1 time 0.2411 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=   33: L2 1.58e-05 nodes 2.92e-05 nnz/row  16.5 time 0.5405 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=   65: L2 5.54e-07 nodes 1.14e-06 nnz/row  17.2 time 1.2105 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=  129: L2 1.73e-08 nodes 6.85e-08 nnz/row  17.6 time 2.5489 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=  257: L2 5.23e-10 nodes 2.86e-09 nnz/row  17.8 time 5.0009 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=  513: L2 1.58e-11 nodes 1.03e-10 nnz/row  17.9 time 10.1693 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n= 1025: L2 1.13e-12 nodes 3.46e-12 nnz/row  18.0 time 19.4191 s (vci 0.0000)
+c_weak (smallest c at which every local fit is solvable without the rule): hermite m=4: 2.25 (paper 2.0), hermite m=6: 3.25 (paper 3.0), embedded m=4: 1.25 (paper 1.25), embedded m=6: 2.25 (paper 2.0)
+patch hermite  m=4 n=33 G=2: weak 8.7e-01, vci K=m+0 7.8e-14, vci K=m+3 1.3e-03
+patch hermite  m=4 n=33 G=3: weak 8.2e-04, vci K=m+0 5.0e-14, vci K=m+3 7.8e-06
+patch hermite  m=4 n=33 G=4: weak 1.2e-04, vci K=m+0 1.1e-13, vci K=m+3 1.6e-13
+patch hermite  m=4 n=33 G=8: weak 1.2e-05, vci K=m+0 7.6e-14, vci K=m+3 4.6e-14
+patch hermite  m=6 n=33 G=2: weak 5.1e-01, vci K=m+0 5.1e-15, vci K=m+3 4.0e-04
+patch hermite  m=6 n=33 G=3: weak 4.8e-04, vci K=m+0 3.6e-14, vci K=m+3 2.4e-14
+patch hermite  m=6 n=33 G=4: weak 5.3e-05, vci K=m+0 4.2e-14, vci K=m+3 9.6e-14
+patch hermite  m=6 n=33 G=8: weak 1.2e-05, vci K=m+0 2.1e-14, vci K=m+3 7.1e-14
+patch embedded m=4 n=33 G=2: weak 1.9e+00, vci K=m+0 7.5e-02, vci K=m+3 1.5e+00
+patch embedded m=4 n=33 G=3: weak 1.9e-02, vci K=m+0 2.0e-03, vci K=m+3 2.6e-03
+patch embedded m=4 n=33 G=4: weak 1.3e-01, vci K=m+0 5.8e-15, vci K=m+3 1.9e-03
+patch embedded m=4 n=33 G=8: weak 3.2e-04, vci K=m+0 5.5e-14, vci K=m+3 1.1e-13
+patch embedded m=6 n=33 G=2: weak 1.8e+00, vci K=m+0 5.2e-03, vci K=m+3 1.7e-02
+patch embedded m=6 n=33 G=3: weak 1.7e-02, vci K=m+0 8.4e-14, vci K=m+3 1.1e-05
+patch embedded m=6 n=33 G=4: weak 8.1e-02, vci K=m+0 1.1e-14, vci K=m+3 1.2e-07
+patch embedded m=6 n=33 G=8: weak 1.6e-04, vci K=m+0 6.0e-14, vci K=m+3 9.0e-14
+VCI rule scan, hermite: worst VCI / exact-Galerkin L2 ratio over problems, m, n (best 8):
+  K = m+2, tol 0, G = 8: 1.44
+  K = m+2, tol 1e-12, G = 8: 1.44
+  K = m+1, tol 0, G = 8: 1.56
+  K = m+1, tol 1e-12, G = 8: 1.56
+  K = m+3, tol 0, G = 8: 1.89
+  K = m+3, tol 1e-12, G = 8: 1.89
+  K = m+4, tol 0, G = 8: 2.24
+  K = m+4, tol 1e-12, G = 8: 2.24
+  best at G = 3: K = m+1, tol 0: 149
+  best at G = 4: K = m+1, tol 0: 53.1
+  best at G = 6: K = m+1, tol 0: 2.53
+  best at G = 8: K = m+2, tol 0: 1.44
+  chosen (hermite, judged at G = 4): K = m+1, tol 0
+VCI rule scan, embedded: worst VCI / exact-Galerkin L2 ratio over problems, m, n (best 8):
+  K = m+1, tol 0, G = 8: 19.4
+  K = m+1, tol 1e-12, G = 8: 24.1
+  K = m+2, tol 0, G = 8: 25.5
+  K = m+4, tol 0, G = 8: 26.9
+  K = m+2, tol 1e-12, G = 8: 27.2
+  K = m+3, tol 0, G = 8: 29.4
+  K = m+3, tol 1e-12, G = 8: 30.1
+  K = m+4, tol 1e-12, G = 8: 36.6
+  best at G = 3: K = m+1, tol 0: 3.98e+09
+  best at G = 4: K = m+0, tol 0: 1.44e+03
+  best at G = 6: K = m+2, tol 0: 122
+  best at G = 8: K = m+1, tol 0: 19.4
+  chosen (embedded, judged at G = 4): K = m+0, tol 0
+robin           m=4 hermite  col single   c=2.00 G= 2 n=    9: L2 1.77e-04 nodes 3.13e-04 nnz/row   6.9 time 0.0045 s (vci 0.0000)
+robin           m=4 hermite  col single   c=2.00 G= 2 n=   17: L2 9.75e-06 nodes 1.79e-05 nnz/row   7.4 time 0.0074 s (vci 0.0000)
+robin           m=4 hermite  col single   c=2.00 G= 2 n=   33: L2 5.48e-07 nodes 1.02e-06 nnz/row   7.7 time 0.0131 s (vci 0.0000)
+robin           m=4 hermite  col single   c=2.00 G= 2 n=   65: L2 3.20e-08 nodes 6.02e-08 nnz/row   7.8 time 0.0244 s (vci 0.0000)
+robin           m=4 hermite  col single   c=2.00 G= 2 n=  129: L2 1.93e-09 nodes 3.64e-09 nnz/row   7.9 time 0.0559 s (vci 0.0000)
+robin           m=4 hermite  col single   c=2.00 G= 2 n=  257: L2 1.26e-10 nodes 2.28e-10 nnz/row   8.0 time 0.1121 s (vci 0.0000)
+robin           m=4 hermite  col single   c=2.00 G= 2 n=  513: L2 1.41e-10 nodes 1.58e-10 nnz/row   8.0 time 0.1641 s (vci 0.0000)
+robin           m=4 hermite  col single   c=2.00 G= 2 n= 1025: L2 2.57e-10 nodes 3.46e-10 nnz/row   8.0 time 0.4275 s (vci 0.0000)
+robin           m=4 hermite  col rule     c=2.00 G= 2 n=    9: L2 2.04e-04 nodes 3.20e-04 nnz/row   7.3 time 0.0059 s (vci 0.0000)
+robin           m=4 hermite  col rule     c=2.00 G= 2 n=   17: L2 9.66e-06 nodes 1.19e-05 nnz/row   7.6 time 0.0094 s (vci 0.0000)
+robin           m=4 hermite  col rule     c=2.00 G= 2 n=   33: L2 4.74e-07 nodes 5.84e-07 nnz/row   7.8 time 0.0163 s (vci 0.0000)
+robin           m=4 hermite  col rule     c=2.00 G= 2 n=   65: L2 2.56e-08 nodes 3.44e-08 nnz/row   7.9 time 0.0304 s (vci 0.0000)
+robin           m=4 hermite  col rule     c=2.00 G= 2 n=  129: L2 1.47e-09 nodes 2.08e-09 nnz/row   8.0 time 0.0500 s (vci 0.0000)
+robin           m=4 hermite  col rule     c=2.00 G= 2 n=  257: L2 7.99e-11 nodes 1.18e-10 nnz/row   8.0 time 0.0834 s (vci 0.0000)
+robin           m=4 hermite  col rule     c=2.00 G= 2 n=  513: L2 1.33e-10 nodes 1.52e-10 nnz/row   8.0 time 0.1719 s (vci 0.0000)
+robin           m=4 hermite  col rule     c=2.00 G= 2 n= 1025: L2 2.60e-10 nodes 3.49e-10 nnz/row   8.0 time 0.3419 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=    9: L2 1.82e-06 nodes 3.21e-06 nnz/row  12.7 time 0.1329 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=   17: L2 4.70e-08 nodes 7.64e-08 nnz/row  15.2 time 0.2389 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=   33: L2 1.34e-09 nodes 1.82e-09 nnz/row  16.5 time 0.6056 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=   65: L2 4.06e-11 nodes 4.73e-11 nnz/row  17.3 time 1.2194 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=  129: L2 1.24e-12 nodes 1.61e-12 nnz/row  17.6 time 2.5465 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=  257: L2 7.49e-12 nodes 8.90e-12 nnz/row  17.8 time 5.0754 s (vci 0.0000)
+robin           m=4 hermite  weak G=96    c=2.25 G=96 n=  513: L2 7.59e-11 nodes 8.93e-11 nnz/row  17.9 time 10.3851 s (vci 0.0000)
+robin           m=4 hermite  weak G*      n=    9: G* = 32, L2 1.77e-06, time 0.0553 s
+robin           m=4 hermite  weak G*      n=   17: G* = 48, L2 4.72e-08, time 0.1188 s
+robin           m=4 hermite  weak G*      n=   33: G* = 64, L2 1.34e-09, time 0.4120 s
+robin           m=4 hermite  weak G*      n=   65: G* = 64, L2 3.98e-11, time 0.7321 s
+robin           m=4 hermite  weak G*      n=  129: G* = 96, L2 1.24e-12, time 2.5465 s
+robin           m=4 hermite  weak G*      n=  257: G* = 64, L2 5.68e-12, time 3.4061 s
+robin           m=4 hermite  weak G*      n=  513: G* = 48, L2 2.08e-11, time 5.1343 s
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=    9: L2 4.58e-06 nodes 5.86e-06 nnz/row  12.7 time 0.0103 s (vci 0.0014)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=   17: L2 2.72e-07 nodes 3.59e-07 nnz/row  15.2 time 0.0178 s (vci 0.0023)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=   33: L2 1.68e-08 nodes 2.24e-08 nnz/row  16.5 time 0.0323 s (vci 0.0043)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=   65: L2 1.05e-09 nodes 1.41e-09 nnz/row  17.3 time 0.0613 s (vci 0.0082)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=  129: L2 6.57e-11 nodes 8.87e-11 nnz/row  17.6 time 0.1200 s (vci 0.0155)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=  257: L2 9.36e-12 nodes 1.11e-11 nnz/row  17.8 time 0.2306 s (vci 0.0277)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n=  513: L2 2.89e-11 nodes 3.35e-11 nnz/row  17.9 time 0.4764 s (vci 0.0633)
+robin           m=4 hermite  vci G=4      c=2.25 G= 4 n= 1025: L2 4.65e-11 nodes 6.12e-11 nnz/row  18.0 time 0.8718 s (vci 0.1291)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=    9: L2 1.86e-06 nodes 3.26e-06 nnz/row  12.7 time 0.0167 s (vci 0.0016)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=   17: L2 4.86e-08 nodes 8.25e-08 nnz/row  15.2 time 0.0310 s (vci 0.0029)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=   33: L2 1.41e-09 nodes 2.24e-09 nnz/row  16.5 time 0.0588 s (vci 0.0054)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=   65: L2 4.55e-11 nodes 7.26e-11 nnz/row  17.3 time 0.1137 s (vci 0.0100)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=  129: L2 1.93e-12 nodes 3.36e-12 nnz/row  17.6 time 0.2325 s (vci 0.0210)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=  257: L2 7.82e-12 nodes 9.13e-12 nnz/row  17.8 time 0.4494 s (vci 0.0399)
+robin           m=4 hermite  vci G=8      c=2.25 G= 8 n=  513: L2 2.47e-11 nodes 3.00e-11 nnz/row  17.9 time 0.9120 s (vci 0.0796)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=    9: L2 2.06e-02 nodes 3.95e-02 nnz/row  12.7 time 0.1775 s (vci 0.0000)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=   17: L2 9.84e-03 nodes 2.17e-02 nnz/row  15.2 time 0.3032 s (vci 0.0000)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=   33: L2 4.77e-03 nodes 1.13e-02 nnz/row  16.5 time 0.7199 s (vci 0.0000)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=   65: L2 2.34e-03 nodes 5.79e-03 nnz/row  17.3 time 1.5417 s (vci 0.0000)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=  129: L2 1.16e-03 nodes 2.93e-03 nnz/row  17.6 time 2.8760 s (vci 0.0000)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=  257: L2 5.77e-04 nodes 1.47e-03 nnz/row  17.8 time 5.7103 s (vci 0.0000)
+robin           m=4 hermite  weak@paper G=96 c=2.00 G=96 n=  513: L2 2.88e-04 nodes 7.37e-04 nnz/row  17.9 time 11.9662 s (vci 0.0000)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=    9: L2 6.08e-06 nodes 5.51e-06 nnz/row  10.7 time 0.0135 s (vci 0.0014)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=   17: L2 2.47e-07 nodes 3.00e-07 nnz/row  12.2 time 0.0230 s (vci 0.0024)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=   33: L2 1.82e-08 nodes 2.61e-08 nnz/row  13.1 time 0.0389 s (vci 0.0046)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=   65: L2 1.20e-09 nodes 1.76e-09 nnz/row  13.5 time 0.0663 s (vci 0.0082)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=  129: L2 7.51e-11 nodes 1.11e-10 nnz/row  13.8 time 0.1230 s (vci 0.0151)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=  257: L2 5.55e-12 nodes 9.20e-12 nnz/row  13.9 time 0.2434 s (vci 0.0303)
+robin           m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=  513: L2 1.71e-11 nodes 2.10e-11 nnz/row  13.9 time 0.5013 s (vci 0.0621)
+robin           m=4 embedded col single   c=1.25 G= 2 n=    9: L2 5.39e-05 nodes 7.29e-05 nnz/row   5.3 time 0.0047 s (vci 0.0000)
+robin           m=4 embedded col single   c=1.25 G= 2 n=   17: L2 3.34e-06 nodes 4.54e-06 nnz/row   5.6 time 0.0085 s (vci 0.0000)
+robin           m=4 embedded col single   c=1.25 G= 2 n=   33: L2 2.08e-07 nodes 2.84e-07 nnz/row   5.8 time 0.0156 s (vci 0.0000)
+robin           m=4 embedded col single   c=1.25 G= 2 n=   65: L2 1.30e-08 nodes 1.78e-08 nnz/row   5.9 time 0.0301 s (vci 0.0000)
+robin           m=4 embedded col single   c=1.25 G= 2 n=  129: L2 8.01e-10 nodes 1.08e-09 nnz/row   6.0 time 0.0600 s (vci 0.0000)
+robin           m=4 embedded col single   c=1.25 G= 2 n=  257: L2 8.94e-11 nodes 1.43e-10 nnz/row   6.0 time 0.1196 s (vci 0.0000)
+robin           m=4 embedded col single   c=1.25 G= 2 n=  513: L2 2.36e-10 nodes 2.57e-10 nnz/row   6.0 time 0.2079 s (vci 0.0000)
+robin           m=4 embedded col single   c=1.25 G= 2 n= 1025: L2 3.26e-10 nodes 3.61e-10 nnz/row   6.0 time 0.3470 s (vci 0.0000)
+robin           m=4 embedded col rule     c=1.25 G= 2 n=    9: L2 7.25e-05 nodes 1.44e-04 nnz/row   5.6 time 0.0053 s (vci 0.0000)
+robin           m=4 embedded col rule     c=1.25 G= 2 n=   17: L2 4.01e-06 nodes 7.86e-06 nnz/row   5.8 time 0.0078 s (vci 0.0000)
+robin           m=4 embedded col rule     c=1.25 G= 2 n=   33: L2 2.33e-07 nodes 4.45e-07 nnz/row   5.9 time 0.0153 s (vci 0.0000)
+robin           m=4 embedded col rule     c=1.25 G= 2 n=   65: L2 1.40e-08 nodes 2.62e-08 nnz/row   5.9 time 0.0339 s (vci 0.0000)
+robin           m=4 embedded col rule     c=1.25 G= 2 n=  129: L2 8.63e-10 nodes 1.62e-09 nnz/row   6.0 time 0.0621 s (vci 0.0000)
+robin           m=4 embedded col rule     c=1.25 G= 2 n=  257: L2 1.11e-10 nodes 1.76e-10 nnz/row   6.0 time 0.1139 s (vci 0.0000)
+robin           m=4 embedded col rule     c=1.25 G= 2 n=  513: L2 2.37e-10 nodes 2.59e-10 nnz/row   6.0 time 0.2343 s (vci 0.0000)
+robin           m=4 embedded col rule     c=1.25 G= 2 n= 1025: L2 3.22e-10 nodes 3.56e-10 nnz/row   6.0 time 0.4087 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=    9: L2 1.13e-06 nodes 9.49e-07 nnz/row   8.2 time 0.1187 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=   17: L2 3.23e-08 nodes 2.38e-08 nnz/row   9.1 time 0.3101 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=   33: L2 9.63e-10 nodes 6.30e-10 nnz/row   9.5 time 0.6191 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=   65: L2 2.74e-11 nodes 1.73e-11 nnz/row   9.8 time 1.1711 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=  129: L2 3.89e-12 nodes 1.14e-11 nnz/row   9.9 time 2.3884 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=  257: L2 3.37e-11 nodes 3.92e-11 nnz/row   9.9 time 4.7503 s (vci 0.0000)
+robin           m=4 embedded weak G=96    c=1.25 G=96 n=  513: L2 6.08e-11 nodes 7.44e-11 nnz/row  10.0 time 10.8932 s (vci 0.0000)
+robin           m=4 embedded weak G*      n=    9: G* = 64, L2 1.13e-06, time 0.1075 s
+robin           m=4 embedded weak G*      n=   17: G* = 64, L2 3.18e-08, time 0.2288 s
+robin           m=4 embedded weak G*      n=   33: G* = 64, L2 9.54e-10, time 0.3826 s
+robin           m=4 embedded weak G*      n=   65: G* = 96, L2 2.74e-11, time 1.1711 s
+robin           m=4 embedded weak G*      n=  129: G* = 96, L2 3.89e-12, time 2.3884 s
+robin           m=4 embedded weak G*      n=  257: G* = 96, L2 3.37e-11, time 4.7503 s
+robin           m=4 embedded weak G*      n=  513: G* = 64, L2 3.35e-11, time 7.1511 s
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=    9: L2 7.49e-05 nodes 9.87e-05 nnz/row   8.2 time 0.0103 s (vci 0.0013)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=   17: L2 4.83e-06 nodes 6.39e-06 nnz/row   9.1 time 0.0179 s (vci 0.0021)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=   33: L2 3.02e-07 nodes 4.01e-07 nnz/row   9.5 time 0.0329 s (vci 0.0038)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=   65: L2 1.88e-08 nodes 2.50e-08 nnz/row   9.8 time 0.0625 s (vci 0.0073)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=  129: L2 1.17e-09 nodes 1.56e-09 nnz/row   9.9 time 0.1192 s (vci 0.0134)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=  257: L2 7.37e-11 nodes 9.84e-11 nnz/row   9.9 time 0.2259 s (vci 0.0284)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n=  513: L2 6.32e-12 nodes 8.04e-12 nnz/row  10.0 time 0.3918 s (vci 0.0452)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n= 1025: L2 4.80e-12 nodes 6.32e-12 nnz/row  10.0 time 0.9353 s (vci 0.1083)
+robin           m=4 embedded vci G=4      c=1.25 G= 4 n= 2049: L2 4.57e-11 nodes 6.52e-11 nnz/row  10.0 time 1.7579 s (vci 0.1669)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=    9: L2 1.44e-05 nodes 1.62e-05 nnz/row   8.2 time 0.0145 s (vci 0.0012)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=   17: L2 9.68e-07 nodes 1.07e-06 nnz/row   9.1 time 0.0249 s (vci 0.0020)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=   33: L2 6.09e-08 nodes 6.72e-08 nnz/row   9.5 time 0.0478 s (vci 0.0035)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=   65: L2 3.79e-09 nodes 4.17e-09 nnz/row   9.8 time 0.1094 s (vci 0.0073)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=  129: L2 2.37e-10 nodes 2.61e-10 nnz/row   9.9 time 0.2328 s (vci 0.0168)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=  257: L2 1.62e-11 nodes 1.79e-11 nnz/row   9.9 time 0.4452 s (vci 0.0313)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n=  513: L2 5.54e-12 nodes 6.35e-12 nnz/row  10.0 time 0.9352 s (vci 0.0660)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n= 1025: L2 1.54e-11 nodes 2.10e-11 nnz/row  10.0 time 1.4768 s (vci 0.0920)
+robin           m=4 embedded vci G=8      c=1.25 G= 8 n= 2049: L2 4.21e-10 nodes 4.88e-10 nnz/row  10.0 time 4.2629 s (vci 0.2474)
+robin           m=4 embedded weak@paper G=96 c=1.25 G=96 n=    9: L2 9.10e-03 nodes 1.19e-02 nnz/row  12.7 time 0.2595 s (vci 0.0000)
+robin           m=4 embedded weak@paper G=96 c=1.25 G=96 n=   17: L2 4.84e-03 nodes 7.09e-03 nnz/row  15.2 time 0.3866 s (vci 0.0000)
+robin           m=4 embedded weak@paper G=96 c=1.25 G=96 n=   33: L2 2.45e-03 nodes 3.88e-03 nnz/row  16.5 time 1.0145 s (vci 0.0000)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=    9: L2 2.38e-04 nodes 2.85e-04 nnz/row   8.2 time 0.0156 s (vci 0.0012)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=   17: L2 1.47e-05 nodes 1.77e-05 nnz/row   9.1 time 0.0263 s (vci 0.0023)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=   33: L2 9.11e-07 nodes 1.10e-06 nnz/row   9.5 time 0.0430 s (vci 0.0035)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=   65: L2 5.67e-08 nodes 6.87e-08 nnz/row   9.8 time 0.0773 s (vci 0.0063)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=  129: L2 3.53e-09 nodes 4.29e-09 nnz/row   9.9 time 0.1507 s (vci 0.0127)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=  257: L2 2.20e-10 nodes 2.67e-10 nnz/row   9.9 time 0.3109 s (vci 0.0247)
+robin           m=4 embedded vci@paper G=4 c=1.25 G= 4 n=  513: L2 9.99e-12 nodes 1.28e-11 nnz/row  10.0 time 0.6550 s (vci 0.0564)
+robin           m=6 hermite  col single   c=3.00 G= 2 n=    9: L2 1.23e-05 nodes 1.70e-05 nnz/row   9.6 time 0.0038 s (vci 0.0000)
+robin           m=6 hermite  col single   c=3.00 G= 2 n=   17: L2 2.28e-07 nodes 3.27e-07 nnz/row  10.7 time 0.0066 s (vci 0.0000)
+robin           m=6 hermite  col single   c=3.00 G= 2 n=   33: L2 3.56e-09 nodes 5.27e-09 nnz/row  11.3 time 0.0118 s (vci 0.0000)
+robin           m=6 hermite  col single   c=3.00 G= 2 n=   65: L2 5.61e-11 nodes 8.37e-11 nnz/row  11.7 time 0.0242 s (vci 0.0000)
+robin           m=6 hermite  col single   c=3.00 G= 2 n=  129: L2 1.94e-11 nodes 2.19e-11 nnz/row  11.8 time 0.0503 s (vci 0.0000)
+robin           m=6 hermite  col single   c=3.00 G= 2 n=  257: L2 1.05e-10 nodes 1.17e-10 nnz/row  11.9 time 0.1079 s (vci 0.0000)
+robin           m=6 hermite  col single   c=3.00 G= 2 n=  513: L2 4.23e-10 nodes 4.70e-10 nnz/row  12.0 time 0.2332 s (vci 0.0000)
+robin           m=6 hermite  col rule     c=3.00 G= 2 n=    9: L2 1.25e-04 nodes 1.71e-04 nnz/row  10.9 time 0.0076 s (vci 0.0000)
+robin           m=6 hermite  col rule     c=3.00 G= 2 n=   17: L2 2.52e-06 nodes 3.42e-06 nnz/row  11.4 time 0.0126 s (vci 0.0000)
+robin           m=6 hermite  col rule     c=3.00 G= 2 n=   33: L2 4.03e-08 nodes 5.52e-08 nnz/row  11.7 time 0.0148 s (vci 0.0000)
+robin           m=6 hermite  col rule     c=3.00 G= 2 n=   65: L2 6.22e-10 nodes 8.56e-10 nnz/row  11.8 time 0.0268 s (vci 0.0000)
+robin           m=6 hermite  col rule     c=3.00 G= 2 n=  129: L2 2.78e-11 nodes 3.11e-11 nnz/row  11.9 time 0.0679 s (vci 0.0000)
+robin           m=6 hermite  col rule     c=3.00 G= 2 n=  257: L2 1.06e-10 nodes 1.17e-10 nnz/row  12.0 time 0.1238 s (vci 0.0000)
+robin           m=6 hermite  col rule     c=3.00 G= 2 n=  513: L2 4.23e-10 nodes 4.70e-10 nnz/row  12.0 time 0.2309 s (vci 0.0000)
+robin           m=6 hermite  weak G=96    c=3.25 G=96 n=    9: L2 8.24e-08 nodes 1.33e-07 nnz/row  15.3 time 0.1627 s (vci 0.0000)
+robin           m=6 hermite  weak G=96    c=3.25 G=96 n=   17: L2 5.96e-10 nodes 1.17e-09 nnz/row  20.4 time 0.3198 s (vci 0.0000)
+robin           m=6 hermite  weak G=96    c=3.25 G=96 n=   33: L2 5.92e-12 nodes 6.74e-12 nnz/row  23.1 time 0.6223 s (vci 0.0000)
+robin           m=6 hermite  weak G=96    c=3.25 G=96 n=   65: L2 1.14e-12 nodes 4.29e-12 nnz/row  24.5 time 1.2808 s (vci 0.0000)
+robin           m=6 hermite  weak G=96    c=3.25 G=96 n=  129: L2 1.22e-12 nodes 2.67e-12 nnz/row  25.3 time 2.5216 s (vci 0.0000)
+robin           m=6 hermite  weak G=96    c=3.25 G=96 n=  257: L2 1.63e-11 nodes 1.90e-11 nnz/row  25.6 time 4.9378 s (vci 0.0000)
+robin           m=6 hermite  weak G*      n=    9: G* = 64, L2 8.28e-08, time 0.0810 s
+robin           m=6 hermite  weak G*      n=   17: G* = 96, L2 5.96e-10, time 0.3198 s
+robin           m=6 hermite  weak G*      n=   33: G* = 96, L2 5.92e-12, time 0.6223 s
+robin           m=6 hermite  weak G*      n=   65: G* = 96, L2 1.14e-12, time 1.2808 s
+robin           m=6 hermite  weak G*      n=  129: G* = 96, L2 1.22e-12, time 2.5216 s
+robin           m=6 hermite  weak G*      n=  257: G* = 96, L2 1.63e-11, time 4.9378 s
+robin           m=6 hermite  vci G=4      c=3.25 G= 4 n=    9: L2 1.80e-07 nodes 1.89e-07 nnz/row  15.3 time 0.0106 s (vci 0.0015)
+robin           m=6 hermite  vci G=4      c=3.25 G= 4 n=   17: L2 2.42e-09 nodes 3.88e-09 nnz/row  20.4 time 0.0190 s (vci 0.0028)
+robin           m=6 hermite  vci G=4      c=3.25 G= 4 n=   33: L2 3.21e-11 nodes 6.61e-11 nnz/row  23.1 time 0.0352 s (vci 0.0052)
+robin           m=6 hermite  vci G=4      c=3.25 G= 4 n=   65: L2 4.99e-13 nodes 1.16e-12 nnz/row  24.5 time 0.0676 s (vci 0.0100)
+robin           m=6 hermite  vci G=4      c=3.25 G= 4 n=  129: L2 2.83e-13 nodes 4.52e-13 nnz/row  25.3 time 0.1179 s (vci 0.0176)
+robin           m=6 hermite  vci G=4      c=3.25 G= 4 n=  257: L2 1.05e-12 nodes 1.69e-12 nnz/row  25.6 time 0.2008 s (vci 0.0287)
+robin           m=6 hermite  vci G=8      c=3.25 G= 8 n=    9: L2 8.33e-08 nodes 1.51e-07 nnz/row  15.3 time 0.0172 s (vci 0.0019)
+robin           m=6 hermite  vci G=8      c=3.25 G= 8 n=   17: L2 5.48e-10 nodes 1.46e-09 nnz/row  20.4 time 0.0319 s (vci 0.0035)
+robin           m=6 hermite  vci G=8      c=3.25 G= 8 n=   33: L2 3.84e-12 nodes 1.28e-11 nnz/row  23.1 time 0.0622 s (vci 0.0067)
+robin           m=6 hermite  vci G=8      c=3.25 G= 8 n=   65: L2 3.02e-13 nodes 4.01e-13 nnz/row  24.5 time 0.1290 s (vci 0.0139)
+robin           m=6 hermite  vci G=8      c=3.25 G= 8 n=  129: L2 8.99e-13 nodes 1.21e-12 nnz/row  25.3 time 0.2362 s (vci 0.0250)
+robin           m=6 hermite  vci G=8      c=3.25 G= 8 n=  257: L2 3.87e-12 nodes 4.66e-12 nnz/row  25.6 time 0.3787 s (vci 0.0449)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=    9: L2 2.50e-02 nodes 3.32e-02 nnz/row  15.3 time 0.3051 s (vci 0.0000)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=   17: L2 1.23e-02 nodes 1.95e-02 nnz/row  20.4 time 0.5585 s (vci 0.0000)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=   33: L2 6.02e-03 nodes 1.04e-02 nnz/row  23.1 time 0.8996 s (vci 0.0000)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=   65: L2 2.96e-03 nodes 5.40e-03 nnz/row  24.5 time 1.7374 s (vci 0.0000)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=  129: L2 1.47e-03 nodes 2.74e-03 nnz/row  25.3 time 3.3863 s (vci 0.0000)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=  257: L2 7.32e-04 nodes 1.38e-03 nnz/row  25.6 time 6.3363 s (vci 0.0000)
+robin           m=6 hermite  weak@paper G=96 c=3.00 G=96 n=  513: L2 3.65e-04 nodes 6.94e-04 nnz/row  25.8 time 12.2311 s (vci 0.0000)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=    9: L2 1.91e-06 nodes 2.76e-06 nnz/row  14.2 time 0.0177 s (vci 0.0017)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=   17: L2 2.02e-08 nodes 3.32e-08 nnz/row  17.9 time 0.0251 s (vci 0.0027)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=   33: L2 1.73e-10 nodes 3.46e-10 nnz/row  19.9 time 0.0361 s (vci 0.0044)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=   65: L2 2.00e-12 nodes 4.37e-12 nnz/row  20.9 time 0.0641 s (vci 0.0084)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=  129: L2 8.03e-13 nodes 9.61e-13 nnz/row  21.5 time 0.1126 s (vci 0.0141)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=  257: L2 3.03e-12 nodes 3.93e-12 nnz/row  21.7 time 0.2516 s (vci 0.0331)
+robin           m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=  513: L2 8.20e-12 nodes 9.20e-12 nnz/row  21.9 time 0.4266 s (vci 0.0620)
+robin           m=6 embedded col single   c=2.00 G= 2 n=    9: L2 1.67e-06 nodes 2.30e-06 nnz/row   6.9 time 0.0044 s (vci 0.0000)
+robin           m=6 embedded col single   c=2.00 G= 2 n=   17: L2 3.14e-08 nodes 4.28e-08 nnz/row   7.4 time 0.0076 s (vci 0.0000)
+robin           m=6 embedded col single   c=2.00 G= 2 n=   33: L2 5.33e-10 nodes 7.23e-10 nnz/row   7.7 time 0.0139 s (vci 0.0000)
+robin           m=6 embedded col single   c=2.00 G= 2 n=   65: L2 8.33e-12 nodes 1.13e-11 nnz/row   7.8 time 0.0235 s (vci 0.0000)
+robin           m=6 embedded col single   c=2.00 G= 2 n=  129: L2 1.59e-12 nodes 1.83e-12 nnz/row   7.9 time 0.0461 s (vci 0.0000)
+robin           m=6 embedded col single   c=2.00 G= 2 n=  257: L2 5.76e-12 nodes 6.37e-12 nnz/row   8.0 time 0.1025 s (vci 0.0000)
+robin           m=6 embedded col single   c=2.00 G= 2 n=  513: L2 8.44e-12 nodes 9.36e-12 nnz/row   8.0 time 0.1864 s (vci 0.0000)
+robin           m=6 embedded col rule     c=2.00 G= 2 n=    9: L2 2.43e-06 nodes 5.07e-06 nnz/row   7.3 time 0.0069 s (vci 0.0000)
+robin           m=6 embedded col rule     c=2.00 G= 2 n=   17: L2 3.41e-08 nodes 7.89e-08 nnz/row   7.6 time 0.0092 s (vci 0.0000)
+robin           m=6 embedded col rule     c=2.00 G= 2 n=   33: L2 4.84e-10 nodes 1.20e-09 nnz/row   7.8 time 0.0155 s (vci 0.0000)
+robin           m=6 embedded col rule     c=2.00 G= 2 n=   65: L2 7.40e-12 nodes 1.88e-11 nnz/row   7.9 time 0.0303 s (vci 0.0000)
+robin           m=6 embedded col rule     c=2.00 G= 2 n=  129: L2 1.37e-12 nodes 1.63e-12 nnz/row   8.0 time 0.0580 s (vci 0.0000)
+robin           m=6 embedded col rule     c=2.00 G= 2 n=  257: L2 5.20e-12 nodes 5.78e-12 nnz/row   8.0 time 0.1007 s (vci 0.0000)
+robin           m=6 embedded col rule     c=2.00 G= 2 n=  513: L2 8.87e-12 nodes 9.86e-12 nnz/row   8.0 time 0.2167 s (vci 0.0000)
+robin           m=6 embedded weak G=96    c=2.25 G=96 n=    9: L2 4.35e-08 nodes 1.19e-07 nnz/row  12.7 time 0.1833 s (vci 0.0000)
+robin           m=6 embedded weak G=96    c=2.25 G=96 n=   17: L2 3.16e-10 nodes 9.39e-10 nnz/row  15.2 time 0.3231 s (vci 0.0000)
+robin           m=6 embedded weak G=96    c=2.25 G=96 n=   33: L2 1.93e-12 nodes 6.78e-12 nnz/row  16.5 time 0.6975 s (vci 0.0000)
+robin           m=6 embedded weak G=96    c=2.25 G=96 n=   65: L2 9.13e-13 nodes 1.38e-12 nnz/row  17.3 time 1.4634 s (vci 0.0000)
+robin           m=6 embedded weak G=96    c=2.25 G=96 n=  129: L2 3.24e-12 nodes 3.67e-12 nnz/row  17.6 time 2.6582 s (vci 0.0000)
+robin           m=6 embedded weak G=96    c=2.25 G=96 n=  257: L2 1.92e-11 nodes 2.23e-11 nnz/row  17.8 time 5.9814 s (vci 0.0000)
+robin           m=6 embedded weak G*      n=    9: G* = 48, L2 4.23e-08, time 0.0671 s
+robin           m=6 embedded weak G*      n=   17: G* = 64, L2 3.25e-10, time 0.2251 s
+robin           m=6 embedded weak G*      n=   33: G* = 96, L2 1.93e-12, time 0.6975 s
+robin           m=6 embedded weak G*      n=   65: G* = 96, L2 9.13e-13, time 1.4634 s
+robin           m=6 embedded weak G*      n=  129: G* = 96, L2 3.24e-12, time 2.6582 s
+robin           m=6 embedded weak G*      n=  257: G* = 64, L2 5.50e-12, time 2.7496 s
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=    9: L2 8.52e-06 nodes 1.00e-05 nnz/row  12.7 time 0.0112 s (vci 0.0014)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=   17: L2 1.67e-07 nodes 1.92e-07 nnz/row  15.2 time 0.0194 s (vci 0.0025)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=   33: L2 2.77e-09 nodes 3.17e-09 nnz/row  16.5 time 0.0453 s (vci 0.0046)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=   65: L2 4.41e-11 nodes 5.04e-11 nnz/row  17.3 time 0.0586 s (vci 0.0074)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=  129: L2 1.03e-12 nodes 1.16e-12 nnz/row  17.6 time 0.1221 s (vci 0.0160)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=  257: L2 8.24e-14 nodes 1.39e-13 nnz/row  17.8 time 0.2649 s (vci 0.0332)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n=  513: L2 3.01e-13 nodes 4.64e-13 nnz/row  17.9 time 0.4494 s (vci 0.0480)
+robin           m=6 embedded vci G=4      c=2.25 G= 4 n= 1025: L2 9.14e-12 nodes 1.05e-11 nnz/row  18.0 time 1.0651 s (vci 0.1267)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=    9: L2 7.72e-07 nodes 8.86e-07 nnz/row  12.7 time 0.0186 s (vci 0.0018)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=   17: L2 1.51e-08 nodes 1.71e-08 nnz/row  15.2 time 0.0298 s (vci 0.0028)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=   33: L2 2.49e-10 nodes 2.83e-10 nnz/row  16.5 time 0.0665 s (vci 0.0058)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=   65: L2 4.58e-12 nodes 5.19e-12 nnz/row  17.3 time 0.1275 s (vci 0.0111)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=  129: L2 1.83e-13 nodes 2.44e-13 nnz/row  17.6 time 0.2557 s (vci 0.0215)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=  257: L2 1.68e-12 nodes 2.13e-12 nnz/row  17.8 time 0.4697 s (vci 0.0343)
+robin           m=6 embedded vci G=8      c=2.25 G= 8 n=  513: L2 5.30e-12 nodes 7.01e-12 nnz/row  17.9 time 0.9769 s (vci 0.0907)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=    9: L2 1.05e-03 nodes 1.19e-03 nnz/row  16.2 time 0.2770 s (vci 0.0000)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=   17: L2 4.51e-04 nodes 6.21e-04 nnz/row  30.2 time 0.4372 s (vci 0.0000)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=   33: L2 2.11e-04 nodes 3.21e-04 nnz/row  39.8 time 0.9639 s (vci 0.0000)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=   65: L2 1.02e-04 nodes 1.63e-04 nnz/row  44.8 time 1.8403 s (vci 0.0000)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=  129: L2 5.05e-05 nodes 8.24e-05 nnz/row  47.4 time 3.8846 s (vci 0.0000)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=  257: L2 2.51e-05 nodes 4.14e-05 nnz/row  48.7 time 7.4656 s (vci 0.0000)
+robin           m=6 embedded weak@paper G=96 c=2.00 G=96 n=  513: L2 1.25e-05 nodes 2.08e-05 nnz/row  49.3 time 15.8334 s (vci 0.0000)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=    9: L2 3.95e-06 nodes 4.76e-06 nnz/row  10.7 time 0.0118 s (vci 0.0012)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=   17: L2 1.02e-07 nodes 1.20e-07 nnz/row  12.2 time 0.0181 s (vci 0.0020)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=   33: L2 1.80e-09 nodes 2.08e-09 nnz/row  13.1 time 0.0294 s (vci 0.0034)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=   65: L2 2.92e-11 nodes 3.36e-11 nnz/row  13.5 time 0.0543 s (vci 0.0063)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=  129: L2 7.26e-13 nodes 8.28e-13 nnz/row  13.8 time 0.1186 s (vci 0.0149)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=  257: L2 4.66e-13 nodes 6.06e-13 nnz/row  13.9 time 0.2726 s (vci 0.0325)
+robin           m=6 embedded vci@paper G=4 c=2.00 G= 4 n=  513: L2 6.03e-13 nodes 1.06e-12 nnz/row  13.9 time 0.4953 s (vci 0.0602)
+layer eps=1e-3  m=4 hermite  col single   c=2.00 G= 2 n=    9: L2 1.41e-02 nodes 1.24e-02 nnz/row   6.8 time 0.0056 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col single   c=2.00 G= 2 n=   17: L2 2.50e-03 nodes 5.84e-03 nnz/row   7.4 time 0.0079 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col single   c=2.00 G= 2 n=   33: L2 2.31e-04 nodes 8.93e-04 nnz/row   7.7 time 0.0146 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col single   c=2.00 G= 2 n=   65: L2 1.27e-05 nodes 6.73e-05 nnz/row   7.8 time 0.0281 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col single   c=2.00 G= 2 n=  129: L2 5.94e-07 nodes 3.35e-06 nnz/row   7.9 time 0.0553 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col single   c=2.00 G= 2 n=  257: L2 3.77e-08 nodes 1.33e-07 nnz/row   8.0 time 0.0992 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col single   c=2.00 G= 2 n=  513: L2 2.75e-09 nodes 8.00e-09 nnz/row   8.0 time 0.2154 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col single   c=2.00 G= 2 n= 1025: L2 1.91e-10 nodes 5.60e-10 nnz/row   8.0 time 0.4317 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col single   c=2.00 G= 2 n= 2049: L2 1.16e-11 nodes 3.62e-11 nnz/row   8.0 time 1.0009 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col single   c=2.00 G= 2 n= 4097: L2 2.64e-11 nodes 5.40e-11 nnz/row   8.0 time 1.7775 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col single   c=2.00 G= 2 n= 8193: L2 6.79e-11 nodes 2.24e-10 nnz/row   8.0 time 3.4951 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col rule     c=2.00 G= 2 n=    9: L2 9.73e-03 nodes 7.24e-03 nnz/row   7.2 time 0.0055 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col rule     c=2.00 G= 2 n=   17: L2 1.35e-03 nodes 2.95e-03 nnz/row   7.6 time 0.0094 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col rule     c=2.00 G= 2 n=   33: L2 1.06e-04 nodes 3.68e-04 nnz/row   7.8 time 0.0150 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col rule     c=2.00 G= 2 n=   65: L2 7.38e-06 nodes 2.30e-05 nnz/row   7.9 time 0.0331 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col rule     c=2.00 G= 2 n=  129: L2 5.94e-07 nodes 1.72e-06 nnz/row   7.9 time 0.0467 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col rule     c=2.00 G= 2 n=  257: L2 4.48e-08 nodes 1.31e-07 nnz/row   8.0 time 0.1110 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col rule     c=2.00 G= 2 n=  513: L2 3.11e-09 nodes 9.10e-09 nnz/row   8.0 time 0.1991 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col rule     c=2.00 G= 2 n= 1025: L2 2.04e-10 nodes 5.99e-10 nnz/row   8.0 time 0.3695 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col rule     c=2.00 G= 2 n= 2049: L2 1.20e-11 nodes 3.75e-11 nnz/row   8.0 time 0.8521 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col rule     c=2.00 G= 2 n= 4097: L2 2.63e-11 nodes 5.32e-11 nnz/row   8.0 time 1.5297 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  col rule     c=2.00 G= 2 n= 8193: L2 6.81e-11 nodes 2.25e-10 nnz/row   8.0 time 3.4236 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=    9: L2 4.96e-03 nodes 6.15e-03 nnz/row  12.6 time 0.1325 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=   17: L2 3.54e-04 nodes 3.76e-04 nnz/row  15.1 time 0.2411 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=   33: L2 1.58e-05 nodes 2.92e-05 nnz/row  16.5 time 0.5405 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=   65: L2 5.54e-07 nodes 1.14e-06 nnz/row  17.2 time 1.2105 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=  129: L2 1.73e-08 nodes 6.85e-08 nnz/row  17.6 time 2.5489 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=  257: L2 5.23e-10 nodes 2.86e-09 nnz/row  17.8 time 5.0009 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n=  513: L2 1.58e-11 nodes 1.03e-10 nnz/row  17.9 time 10.1693 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n= 1025: L2 1.13e-12 nodes 3.46e-12 nnz/row  18.0 time 19.4191 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G=96    c=2.25 G=96 n= 2049: L2 3.68e-12 nodes 8.03e-12 nnz/row  18.0 time 41.6919 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak G*      n=    9: G* = 4, L2 5.09e-03, time 0.0090 s
+layer eps=1e-3  m=4 hermite  weak G*      n=   17: G* = 6, L2 3.49e-04, time 0.0197 s
+layer eps=1e-3  m=4 hermite  weak G*      n=   33: G* = 24, L2 1.58e-05, time 0.1650 s
+layer eps=1e-3  m=4 hermite  weak G*      n=   65: G* = 24, L2 5.69e-07, time 0.3112 s
+layer eps=1e-3  m=4 hermite  weak G*      n=  129: G* = 48, L2 1.74e-08, time 1.2492 s
+layer eps=1e-3  m=4 hermite  weak G*      n=  257: G* = 48, L2 5.26e-10, time 2.6322 s
+layer eps=1e-3  m=4 hermite  weak G*      n=  513: G* = 64, L2 1.57e-11, time 6.3380 s
+layer eps=1e-3  m=4 hermite  vci G=4      c=2.25 G= 4 n=    9: L2 4.97e-03 nodes 6.10e-03 nnz/row  12.6 time 0.0110 s (vci 0.0015)
+layer eps=1e-3  m=4 hermite  vci G=4      c=2.25 G= 4 n=   17: L2 3.67e-04 nodes 5.35e-04 nnz/row  15.1 time 0.0187 s (vci 0.0025)
+layer eps=1e-3  m=4 hermite  vci G=4      c=2.25 G= 4 n=   33: L2 1.88e-05 nodes 3.10e-05 nnz/row  16.5 time 0.0357 s (vci 0.0036)
+layer eps=1e-3  m=4 hermite  vci G=4      c=2.25 G= 4 n=   65: L2 8.22e-07 nodes 1.60e-06 nnz/row  17.2 time 0.0543 s (vci 0.0068)
+layer eps=1e-3  m=4 hermite  vci G=4      c=2.25 G= 4 n=  129: L2 3.85e-08 nodes 7.17e-08 nnz/row  17.6 time 0.1020 s (vci 0.0151)
+layer eps=1e-3  m=4 hermite  vci G=4      c=2.25 G= 4 n=  257: L2 2.39e-09 nodes 6.33e-09 nnz/row  17.8 time 0.2230 s (vci 0.0282)
+layer eps=1e-3  m=4 hermite  vci G=4      c=2.25 G= 4 n=  513: L2 1.64e-10 nodes 4.70e-10 nnz/row  17.9 time 0.5081 s (vci 0.0647)
+layer eps=1e-3  m=4 hermite  vci G=4      c=2.25 G= 4 n= 1025: L2 1.10e-11 nodes 3.22e-11 nnz/row  18.0 time 0.7747 s (vci 0.1220)
+layer eps=1e-3  m=4 hermite  vci G=4      c=2.25 G= 4 n= 2049: L2 1.66e-12 nodes 2.93e-12 nnz/row  18.0 time 1.9269 s (vci 0.2623)
+layer eps=1e-3  m=4 hermite  vci G=4      c=2.25 G= 4 n= 4097: L2 3.75e-12 nodes 6.18e-12 nnz/row  18.0 time 3.7055 s (vci 0.5079)
+layer eps=1e-3  m=4 hermite  vci G=4      c=2.25 G= 4 n= 8193: L2 2.91e-11 nodes 6.31e-11 nnz/row  18.0 time 7.5549 s (vci 1.0896)
+layer eps=1e-3  m=4 hermite  vci G=8      c=2.25 G= 8 n=    9: L2 4.97e-03 nodes 6.13e-03 nnz/row  12.6 time 0.0203 s (vci 0.0018)
+layer eps=1e-3  m=4 hermite  vci G=8      c=2.25 G= 8 n=   17: L2 3.54e-04 nodes 3.72e-04 nnz/row  15.1 time 0.0337 s (vci 0.0030)
+layer eps=1e-3  m=4 hermite  vci G=8      c=2.25 G= 8 n=   33: L2 1.58e-05 nodes 2.68e-05 nnz/row  16.5 time 0.0640 s (vci 0.0057)
+layer eps=1e-3  m=4 hermite  vci G=8      c=2.25 G= 8 n=   65: L2 5.58e-07 nodes 1.29e-06 nnz/row  17.2 time 0.1105 s (vci 0.0094)
+layer eps=1e-3  m=4 hermite  vci G=8      c=2.25 G= 8 n=  129: L2 1.77e-08 nodes 7.84e-08 nnz/row  17.6 time 0.2123 s (vci 0.0180)
+layer eps=1e-3  m=4 hermite  vci G=8      c=2.25 G= 8 n=  257: L2 5.39e-10 nodes 3.32e-09 nnz/row  17.8 time 0.4175 s (vci 0.0362)
+layer eps=1e-3  m=4 hermite  vci G=8      c=2.25 G= 8 n=  513: L2 1.63e-11 nodes 1.20e-10 nnz/row  17.9 time 0.7882 s (vci 0.0665)
+layer eps=1e-3  m=4 hermite  vci G=8      c=2.25 G= 8 n= 1025: L2 6.79e-13 nodes 4.05e-12 nnz/row  18.0 time 1.7331 s (vci 0.1534)
+layer eps=1e-3  m=4 hermite  vci G=8      c=2.25 G= 8 n= 2049: L2 1.41e-12 nodes 2.21e-12 nnz/row  18.0 time 3.5321 s (vci 0.3172)
+layer eps=1e-3  m=4 hermite  vci G=8      c=2.25 G= 8 n= 4097: L2 5.54e-12 nodes 1.08e-11 nnz/row  18.0 time 6.7600 s (vci 0.6160)
+layer eps=1e-3  m=4 hermite  weak@paper G=96 c=2.00 G=96 n=    9: L2 1.06e-02 nodes 6.86e-03 nnz/row  12.6 time 0.2491 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak@paper G=96 c=2.00 G=96 n=   17: L2 1.01e-02 nodes 2.06e-02 nnz/row  15.1 time 0.3300 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  weak@paper G=96 c=2.00 G=96 n=   33: L2 6.53e-03 nodes 2.27e-02 nnz/row  16.5 time 0.6562 s (vci 0.0000)
+layer eps=1e-3  m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=    9: L2 6.02e-03 nodes 4.13e-03 nnz/row  10.6 time 0.0139 s (vci 0.0014)
+layer eps=1e-3  m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=   17: L2 5.92e-04 nodes 6.03e-04 nnz/row  12.2 time 0.0201 s (vci 0.0021)
+layer eps=1e-3  m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=   33: L2 3.81e-05 nodes 4.95e-05 nnz/row  13.1 time 0.0374 s (vci 0.0046)
+layer eps=1e-3  m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=   65: L2 1.70e-06 nodes 2.65e-06 nnz/row  13.5 time 0.0579 s (vci 0.0078)
+layer eps=1e-3  m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=  129: L2 6.67e-08 nodes 1.15e-07 nnz/row  13.8 time 0.1199 s (vci 0.0142)
+layer eps=1e-3  m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=  257: L2 3.15e-09 nodes 7.78e-09 nnz/row  13.9 time 0.2270 s (vci 0.0320)
+layer eps=1e-3  m=4 hermite  vci@paper G=4 c=2.00 G= 4 n=  513: L2 1.86e-10 nodes 5.23e-10 nnz/row  13.9 time 0.4425 s (vci 0.0615)
+layer eps=1e-3  m=4 embedded col single   c=1.25 G= 2 n=    9: L2 2.77e-02 nodes 1.43e-02 nnz/row   5.2 time 0.0046 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col single   c=1.25 G= 2 n=   17: L2 2.56e-03 nodes 4.27e-03 nnz/row   5.6 time 0.0082 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col single   c=1.25 G= 2 n=   33: L2 1.62e-04 nodes 4.15e-04 nnz/row   5.8 time 0.0157 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col single   c=1.25 G= 2 n=   65: L2 9.66e-06 nodes 2.71e-05 nnz/row   5.9 time 0.0307 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col single   c=1.25 G= 2 n=  129: L2 5.93e-07 nodes 1.72e-06 nnz/row   5.9 time 0.0600 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col single   c=1.25 G= 2 n=  257: L2 3.68e-08 nodes 1.08e-07 nnz/row   6.0 time 0.1283 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col single   c=1.25 G= 2 n=  513: L2 2.30e-09 nodes 6.72e-09 nnz/row   6.0 time 0.2318 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col single   c=1.25 G= 2 n= 1025: L2 1.43e-10 nodes 4.21e-10 nnz/row   6.0 time 0.4258 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col single   c=1.25 G= 2 n= 2049: L2 8.03e-12 nodes 2.80e-11 nnz/row   6.0 time 0.6923 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col single   c=1.25 G= 2 n= 4097: L2 2.71e-11 nodes 5.33e-11 nnz/row   6.0 time 1.6121 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col single   c=1.25 G= 2 n= 8193: L2 1.07e-10 nodes 2.60e-10 nnz/row   6.0 time 4.0487 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col rule     c=1.25 G= 2 n=    9: L2 2.89e-02 nodes 1.43e-02 nnz/row   5.4 time 0.0051 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col rule     c=1.25 G= 2 n=   17: L2 2.72e-03 nodes 4.28e-03 nnz/row   5.7 time 0.0097 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col rule     c=1.25 G= 2 n=   33: L2 1.68e-04 nodes 4.18e-04 nnz/row   5.8 time 0.0147 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col rule     c=1.25 G= 2 n=   65: L2 9.81e-06 nodes 2.73e-05 nnz/row   5.9 time 0.0358 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col rule     c=1.25 G= 2 n=  129: L2 5.96e-07 nodes 1.72e-06 nnz/row   6.0 time 0.0602 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col rule     c=1.25 G= 2 n=  257: L2 3.70e-08 nodes 1.08e-07 nnz/row   6.0 time 0.1018 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col rule     c=1.25 G= 2 n=  513: L2 2.30e-09 nodes 6.73e-09 nnz/row   6.0 time 0.2076 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col rule     c=1.25 G= 2 n= 1025: L2 1.43e-10 nodes 4.21e-10 nnz/row   6.0 time 0.3951 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col rule     c=1.25 G= 2 n= 2049: L2 8.02e-12 nodes 2.80e-11 nnz/row   6.0 time 0.9744 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col rule     c=1.25 G= 2 n= 4097: L2 2.71e-11 nodes 5.33e-11 nnz/row   6.0 time 1.9970 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded col rule     c=1.25 G= 2 n= 8193: L2 1.07e-10 nodes 2.60e-10 nnz/row   6.0 time 3.9374 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak G=96    c=1.25 G=96 n=    9: L2 6.06e-03 nodes 1.03e-02 nnz/row   8.1 time 0.1283 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak G=96    c=1.25 G=96 n=   17: L2 3.35e-04 nodes 9.10e-04 nnz/row   9.0 time 0.3353 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak G=96    c=1.25 G=96 n=   33: L2 1.18e-05 nodes 3.54e-05 nnz/row   9.5 time 0.4888 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak G=96    c=1.25 G=96 n=   65: L2 3.66e-07 nodes 8.54e-07 nnz/row   9.7 time 1.3592 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak G=96    c=1.25 G=96 n=  129: L2 1.14e-08 nodes 1.57e-08 nnz/row   9.9 time 3.1922 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak G=96    c=1.25 G=96 n=  257: L2 3.57e-10 nodes 2.71e-10 nnz/row   9.9 time 5.4434 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak G=96    c=1.25 G=96 n=  513: L2 1.12e-11 nodes 5.93e-12 nnz/row  10.0 time 10.7237 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak G=96    c=1.25 G=96 n= 1025: L2 4.54e-12 nodes 6.73e-12 nnz/row  10.0 time 20.4880 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak G=96    c=1.25 G=96 n= 2049: L2 8.88e-12 nodes 1.70e-11 nnz/row  10.0 time 40.8435 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak G*      n=    9: G* = 8, L2 5.78e-03, time 0.0123 s
+layer eps=1e-3  m=4 embedded weak G*      n=   17: G* = 16, L2 3.49e-04, time 0.0486 s
+layer eps=1e-3  m=4 embedded weak G*      n=   33: G* = 32, L2 1.26e-05, time 0.2190 s
+layer eps=1e-3  m=4 embedded weak G*      n=   65: G* = 64, L2 3.66e-07, time 0.7359 s
+layer eps=1e-3  m=4 embedded weak G*      n=  129: G* = 64, L2 1.14e-08, time 1.7949 s
+layer eps=1e-3  m=4 embedded weak G*      n=  257: G* = 64, L2 3.65e-10, time 3.4062 s
+layer eps=1e-3  m=4 embedded weak G*      n=  513: G* = 96, L2 1.12e-11, time 9.3104 s
+layer eps=1e-3  m=4 embedded vci G=4      c=1.25 G= 4 n=    9: L2 1.26e-02 nodes 5.53e-03 nnz/row   8.1 time 0.0093 s (vci 0.0011)
+layer eps=1e-3  m=4 embedded vci G=4      c=1.25 G= 4 n=   17: L2 1.40e-03 nodes 2.43e-03 nnz/row   9.0 time 0.0175 s (vci 0.0020)
+layer eps=1e-3  m=4 embedded vci G=4      c=1.25 G= 4 n=   33: L2 9.87e-05 nodes 2.45e-04 nnz/row   9.5 time 0.0307 s (vci 0.0032)
+layer eps=1e-3  m=4 embedded vci G=4      c=1.25 G= 4 n=   65: L2 6.42e-06 nodes 1.79e-05 nnz/row   9.7 time 0.0678 s (vci 0.0077)
+layer eps=1e-3  m=4 embedded vci G=4      c=1.25 G= 4 n=  129: L2 4.12e-07 nodes 1.19e-06 nnz/row   9.9 time 0.1336 s (vci 0.0149)
+layer eps=1e-3  m=4 embedded vci G=4      c=1.25 G= 4 n=  257: L2 2.61e-08 nodes 7.62e-08 nnz/row   9.9 time 0.2450 s (vci 0.0316)
+layer eps=1e-3  m=4 embedded vci G=4      c=1.25 G= 4 n=  513: L2 1.64e-09 nodes 4.80e-09 nnz/row  10.0 time 0.4540 s (vci 0.0472)
+layer eps=1e-3  m=4 embedded vci G=4      c=1.25 G= 4 n= 1025: L2 1.03e-10 nodes 3.01e-10 nnz/row  10.0 time 0.8842 s (vci 0.1022)
+layer eps=1e-3  m=4 embedded vci G=4      c=1.25 G= 4 n= 2049: L2 6.26e-12 nodes 1.89e-11 nnz/row  10.0 time 1.8269 s (vci 0.1985)
+layer eps=1e-3  m=4 embedded vci G=4      c=1.25 G= 4 n= 4097: L2 1.05e-12 nodes 3.54e-12 nnz/row  10.0 time 3.4058 s (vci 0.4702)
+layer eps=1e-3  m=4 embedded vci G=4      c=1.25 G= 4 n= 8193: L2 8.88e-12 nodes 1.48e-11 nnz/row  10.0 time 8.3557 s (vci 0.9459)
+layer eps=1e-3  m=4 embedded vci G=8      c=1.25 G= 8 n=    9: L2 5.41e-03 nodes 7.14e-03 nnz/row   8.1 time 0.0174 s (vci 0.0016)
+layer eps=1e-3  m=4 embedded vci G=8      c=1.25 G= 8 n=   17: L2 2.85e-04 nodes 5.08e-04 nnz/row   9.0 time 0.0322 s (vci 0.0024)
+layer eps=1e-3  m=4 embedded vci G=8      c=1.25 G= 8 n=   33: L2 1.10e-05 nodes 9.77e-06 nnz/row   9.5 time 0.0615 s (vci 0.0046)
+layer eps=1e-3  m=4 embedded vci G=8      c=1.25 G= 8 n=   65: L2 4.00e-07 nodes 3.97e-07 nnz/row   9.7 time 0.1107 s (vci 0.0074)
+layer eps=1e-3  m=4 embedded vci G=8      c=1.25 G= 8 n=  129: L2 1.41e-08 nodes 3.65e-08 nnz/row   9.9 time 0.2116 s (vci 0.0213)
+layer eps=1e-3  m=4 embedded vci G=8      c=1.25 G= 8 n=  257: L2 4.69e-10 nodes 1.69e-09 nnz/row   9.9 time 0.3992 s (vci 0.0239)
+layer eps=1e-3  m=4 embedded vci G=8      c=1.25 G= 8 n=  513: L2 1.47e-11 nodes 6.34e-11 nnz/row  10.0 time 0.9289 s (vci 0.0645)
+layer eps=1e-3  m=4 embedded vci G=8      c=1.25 G= 8 n= 1025: L2 9.07e-13 nodes 2.21e-12 nnz/row  10.0 time 1.7942 s (vci 0.1196)
+layer eps=1e-3  m=4 embedded vci G=8      c=1.25 G= 8 n= 2049: L2 2.97e-12 nodes 7.34e-12 nnz/row  10.0 time 3.9340 s (vci 0.2624)
+layer eps=1e-3  m=4 embedded vci G=8      c=1.25 G= 8 n= 4097: L2 5.44e-12 nodes 1.47e-11 nnz/row  10.0 time 7.7848 s (vci 0.5425)
+layer eps=1e-3  m=4 embedded weak@paper G=96 c=1.25 G=96 n=    9: L2 1.57e-02 nodes 5.70e-03 nnz/row  12.6 time 0.2510 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak@paper G=96 c=1.25 G=96 n=   17: L2 7.05e-03 nodes 1.23e-02 nnz/row  15.1 time 0.4518 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak@paper G=96 c=1.25 G=96 n=   33: L2 4.64e-03 nodes 1.26e-02 nnz/row  16.5 time 1.0690 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak@paper G=96 c=1.25 G=96 n=   65: L2 2.25e-03 nodes 8.71e-03 nnz/row  17.2 time 2.1186 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak@paper G=96 c=1.25 G=96 n=  129: L2 9.42e-04 nodes 5.15e-03 nnz/row  17.6 time 3.9173 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak@paper G=96 c=1.25 G=96 n=  257: L2 3.73e-04 nodes 2.81e-03 nnz/row  17.8 time 7.9523 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded weak@paper G=96 c=1.25 G=96 n=  513: L2 1.48e-04 nodes 1.46e-03 nnz/row  17.9 time 16.2801 s (vci 0.0000)
+layer eps=1e-3  m=4 embedded vci@paper G=4 c=1.25 G= 4 n=    9: L2 9.57e-03 nodes 7.93e-03 nnz/row   8.1 time 0.0162 s (vci 0.0014)
+layer eps=1e-3  m=4 embedded vci@paper G=4 c=1.25 G= 4 n=   17: L2 1.11e-03 nodes 1.76e-03 nnz/row   9.0 time 0.0283 s (vci 0.0022)
+layer eps=1e-3  m=4 embedded vci@paper G=4 c=1.25 G= 4 n=   33: L2 9.31e-05 nodes 2.59e-04 nnz/row   9.5 time 0.0488 s (vci 0.0043)
+layer eps=1e-3  m=4 embedded vci@paper G=4 c=1.25 G= 4 n=   65: L2 6.37e-06 nodes 1.89e-05 nnz/row   9.7 time 0.0908 s (vci 0.0076)
+layer eps=1e-3  m=4 embedded vci@paper G=4 c=1.25 G= 4 n=  129: L2 4.82e-07 nodes 1.36e-06 nnz/row   9.9 time 0.1804 s (vci 0.0152)
+layer eps=1e-3  m=4 embedded vci@paper G=4 c=1.25 G= 4 n=  257: L2 3.61e-08 nodes 1.05e-07 nnz/row   9.9 time 0.3192 s (vci 0.0277)
+layer eps=1e-3  m=4 embedded vci@paper G=4 c=1.25 G= 4 n=  513: L2 2.52e-09 nodes 7.37e-09 nnz/row  10.0 time 0.6267 s (vci 0.0500)
+layer eps=1e-3  m=6 hermite  col single   c=3.00 G= 2 n=    9: L2 4.83e-03 nodes 1.92e-03 nnz/row   9.4 time 0.0041 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col single   c=3.00 G= 2 n=   17: L2 3.50e-04 nodes 7.33e-04 nnz/row  10.6 time 0.0109 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col single   c=3.00 G= 2 n=   33: L2 1.73e-05 nodes 7.10e-05 nnz/row  11.3 time 0.0177 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col single   c=3.00 G= 2 n=   65: L2 5.25e-07 nodes 2.60e-06 nnz/row  11.6 time 0.0303 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col single   c=3.00 G= 2 n=  129: L2 8.36e-09 nodes 4.90e-08 nnz/row  11.8 time 0.0605 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col single   c=3.00 G= 2 n=  257: L2 8.90e-11 nodes 6.13e-10 nnz/row  11.9 time 0.1416 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col single   c=3.00 G= 2 n=  513: L2 1.15e-12 nodes 6.04e-12 nnz/row  12.0 time 0.2033 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col single   c=3.00 G= 2 n= 1025: L2 1.82e-12 nodes 4.97e-12 nnz/row  12.0 time 0.4496 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col single   c=3.00 G= 2 n= 2049: L2 3.75e-12 nodes 6.37e-12 nnz/row  12.0 time 0.8504 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col rule     c=3.00 G= 2 n=    9: L2 7.56e-03 nodes 8.03e-03 nnz/row  10.8 time 0.0088 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col rule     c=3.00 G= 2 n=   17: L2 1.25e-03 nodes 3.01e-03 nnz/row  11.4 time 0.0125 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col rule     c=3.00 G= 2 n=   33: L2 1.09e-04 nodes 3.42e-04 nnz/row  11.7 time 0.0201 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col rule     c=3.00 G= 2 n=   65: L2 3.52e-06 nodes 1.41e-05 nnz/row  11.8 time 0.0335 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col rule     c=3.00 G= 2 n=  129: L2 5.86e-08 nodes 2.81e-07 nnz/row  11.9 time 0.0488 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col rule     c=3.00 G= 2 n=  257: L2 6.64e-10 nodes 3.62e-09 nnz/row  12.0 time 0.0949 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col rule     c=3.00 G= 2 n=  513: L2 6.00e-12 nodes 3.64e-11 nnz/row  12.0 time 0.2374 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col rule     c=3.00 G= 2 n= 1025: L2 1.81e-12 nodes 5.00e-12 nnz/row  12.0 time 0.4603 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col rule     c=3.00 G= 2 n= 2049: L2 3.78e-12 nodes 6.47e-12 nnz/row  12.0 time 0.8762 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  col rule     c=3.00 G= 2 n= 4097: L2 4.20e-11 nodes 8.29e-11 nnz/row  12.0 time 1.5259 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  weak G=96    c=3.25 G=96 n=    9: L2 2.75e-03 nodes 5.19e-03 nnz/row  15.2 time 0.1815 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  weak G=96    c=3.25 G=96 n=   17: L2 1.15e-04 nodes 3.45e-04 nnz/row  20.3 time 0.2508 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  weak G=96    c=3.25 G=96 n=   33: L2 2.25e-06 nodes 9.50e-06 nnz/row  23.1 time 0.6115 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  weak G=96    c=3.25 G=96 n=   65: L2 2.73e-08 nodes 1.50e-07 nnz/row  24.5 time 1.2753 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  weak G=96    c=3.25 G=96 n=  129: L2 2.47e-10 nodes 1.86e-09 nnz/row  25.2 time 2.6881 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  weak G=96    c=3.25 G=96 n=  257: L2 1.90e-12 nodes 1.72e-11 nnz/row  25.6 time 4.8491 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  weak G=96    c=3.25 G=96 n=  513: L2 5.15e-13 nodes 1.53e-12 nnz/row  25.8 time 10.6209 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  weak G=96    c=3.25 G=96 n= 1025: L2 1.81e-12 nodes 2.76e-12 nnz/row  25.9 time 21.0980 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  weak G=96    c=3.25 G=96 n= 2049: L2 7.18e-12 nodes 1.70e-11 nnz/row  26.0 time 43.4667 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  weak G*      n=    9: G* = 6, L2 2.75e-03, time 0.0111 s
+layer eps=1e-3  m=6 hermite  weak G*      n=   17: G* = 8, L2 1.11e-04, time 0.0269 s
+layer eps=1e-3  m=6 hermite  weak G*      n=   33: G* = 24, L2 2.41e-06, time 0.1807 s
+layer eps=1e-3  m=6 hermite  weak G*      n=   65: G* = 64, L2 2.72e-08, time 0.8775 s
+layer eps=1e-3  m=6 hermite  weak G*      n=  129: G* = 64, L2 2.66e-10, time 1.6519 s
+layer eps=1e-3  m=6 hermite  weak G*      n=  257: G* = 96, L2 1.90e-12, time 4.8190 s
+layer eps=1e-3  m=6 hermite  weak G*      n=  513: G* = 96, L2 5.15e-13, time 10.7102 s
+layer eps=1e-3  m=6 hermite  vci G=4      c=3.25 G= 4 n=    9: L2 2.88e-03 nodes 5.09e-03 nnz/row  15.2 time 0.0120 s (vci 0.0016)
+layer eps=1e-3  m=6 hermite  vci G=4      c=3.25 G= 4 n=   17: L2 1.21e-04 nodes 3.20e-04 nnz/row  20.3 time 0.0191 s (vci 0.0025)
+layer eps=1e-3  m=6 hermite  vci G=4      c=3.25 G= 4 n=   33: L2 2.43e-06 nodes 8.07e-06 nnz/row  23.1 time 0.0275 s (vci 0.0039)
+layer eps=1e-3  m=6 hermite  vci G=4      c=3.25 G= 4 n=   65: L2 3.35e-08 nodes 1.03e-07 nnz/row  24.5 time 0.0511 s (vci 0.0076)
+layer eps=1e-3  m=6 hermite  vci G=4      c=3.25 G= 4 n=  129: L2 3.94e-10 nodes 8.40e-10 nnz/row  25.2 time 0.1195 s (vci 0.0176)
+layer eps=1e-3  m=6 hermite  vci G=4      c=3.25 G= 4 n=  257: L2 5.04e-12 nodes 1.08e-11 nnz/row  25.6 time 0.2128 s (vci 0.0333)
+layer eps=1e-3  m=6 hermite  vci G=4      c=3.25 G= 4 n=  513: L2 1.67e-13 nodes 3.89e-13 nnz/row  25.8 time 0.4539 s (vci 0.0698)
+layer eps=1e-3  m=6 hermite  vci G=4      c=3.25 G= 4 n= 1025: L2 3.36e-13 nodes 6.75e-13 nnz/row  25.9 time 1.0710 s (vci 0.1464)
+layer eps=1e-3  m=6 hermite  vci G=4      c=3.25 G= 4 n= 2049: L2 4.84e-13 nodes 9.44e-13 nnz/row  26.0 time 1.6780 s (vci 0.2768)
+layer eps=1e-3  m=6 hermite  vci G=8      c=3.25 G= 8 n=    9: L2 2.75e-03 nodes 5.20e-03 nnz/row  15.2 time 0.0176 s (vci 0.0019)
+layer eps=1e-3  m=6 hermite  vci G=8      c=3.25 G= 8 n=   17: L2 1.16e-04 nodes 3.43e-04 nnz/row  20.3 time 0.0329 s (vci 0.0036)
+layer eps=1e-3  m=6 hermite  vci G=8      c=3.25 G= 8 n=   33: L2 2.30e-06 nodes 9.17e-06 nnz/row  23.1 time 0.0657 s (vci 0.0071)
+layer eps=1e-3  m=6 hermite  vci G=8      c=3.25 G= 8 n=   65: L2 2.86e-08 nodes 1.53e-07 nnz/row  24.5 time 0.1239 s (vci 0.0132)
+layer eps=1e-3  m=6 hermite  vci G=8      c=3.25 G= 8 n=  129: L2 2.74e-10 nodes 2.22e-09 nnz/row  25.2 time 0.2306 s (vci 0.0240)
+layer eps=1e-3  m=6 hermite  vci G=8      c=3.25 G= 8 n=  257: L2 2.31e-12 nodes 2.45e-11 nnz/row  25.6 time 0.5081 s (vci 0.0537)
+layer eps=1e-3  m=6 hermite  vci G=8      c=3.25 G= 8 n=  513: L2 9.69e-14 nodes 2.21e-13 nnz/row  25.8 time 1.0148 s (vci 0.1095)
+layer eps=1e-3  m=6 hermite  vci G=8      c=3.25 G= 8 n= 1025: L2 4.18e-13 nodes 7.39e-13 nnz/row  25.9 time 2.0107 s (vci 0.1876)
+layer eps=1e-3  m=6 hermite  vci G=8      c=3.25 G= 8 n= 2049: L2 1.85e-12 nodes 2.83e-12 nnz/row  26.0 time 4.2212 s (vci 0.4077)
+layer eps=1e-3  m=6 hermite  weak@paper G=96 c=3.00 G=96 n=    9: L2 7.78e-03 nodes 1.38e-03 nnz/row  15.2 time 0.3062 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  weak@paper G=96 c=3.00 G=96 n=   17: L2 1.01e-02 nodes 1.42e-02 nnz/row  20.3 time 0.4358 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  weak@paper G=96 c=3.00 G=96 n=   33: L2 7.47e-03 nodes 1.82e-02 nnz/row  23.1 time 0.9478 s (vci 0.0000)
+layer eps=1e-3  m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=    9: L2 6.72e-03 nodes 7.78e-03 nnz/row  14.1 time 0.0199 s (vci 0.0017)
+layer eps=1e-3  m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=   17: L2 6.51e-04 nodes 1.37e-03 nnz/row  17.8 time 0.0279 s (vci 0.0031)
+layer eps=1e-3  m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=   33: L2 2.71e-05 nodes 9.32e-05 nnz/row  19.8 time 0.0440 s (vci 0.0052)
+layer eps=1e-3  m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=   65: L2 6.18e-07 nodes 2.72e-06 nnz/row  20.9 time 0.0655 s (vci 0.0085)
+layer eps=1e-3  m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=  129: L2 8.98e-09 nodes 4.44e-08 nnz/row  21.4 time 0.1406 s (vci 0.0198)
+layer eps=1e-3  m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=  257: L2 9.56e-11 nodes 5.16e-10 nnz/row  21.7 time 0.2354 s (vci 0.0334)
+layer eps=1e-3  m=6 hermite  vci@paper G=4 c=3.00 G= 4 n=  513: L2 8.32e-13 nodes 5.20e-12 nnz/row  21.9 time 0.4654 s (vci 0.0679)
+layer eps=1e-3  m=6 embedded col single   c=2.00 G= 2 n=    9: L2 1.08e-02 nodes 7.71e-03 nnz/row   6.8 time 0.0048 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col single   c=2.00 G= 2 n=   17: L2 5.97e-04 nodes 1.33e-03 nnz/row   7.4 time 0.0086 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col single   c=2.00 G= 2 n=   33: L2 1.63e-05 nodes 6.09e-05 nnz/row   7.7 time 0.0157 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col single   c=2.00 G= 2 n=   65: L2 2.65e-07 nodes 1.21e-06 nnz/row   7.8 time 0.0315 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col single   c=2.00 G= 2 n=  129: L2 4.25e-09 nodes 1.52e-08 nnz/row   7.9 time 0.0545 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col single   c=2.00 G= 2 n=  257: L2 7.87e-11 nodes 2.26e-10 nnz/row   8.0 time 0.1243 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col single   c=2.00 G= 2 n=  513: L2 1.40e-12 nodes 4.12e-12 nnz/row   8.0 time 0.2450 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col single   c=2.00 G= 2 n= 1025: L2 5.56e-13 nodes 9.18e-13 nnz/row   8.0 time 0.4492 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col single   c=2.00 G= 2 n= 2049: L2 2.53e-12 nodes 4.54e-12 nnz/row   8.0 time 0.8680 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col single   c=2.00 G= 2 n= 4097: L2 7.06e-12 nodes 1.57e-11 nnz/row   8.0 time 1.9779 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col rule     c=2.00 G= 2 n=    9: L2 1.20e-02 nodes 1.14e-02 nnz/row   7.2 time 0.0067 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col rule     c=2.00 G= 2 n=   17: L2 7.99e-04 nodes 2.01e-03 nnz/row   7.6 time 0.0104 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col rule     c=2.00 G= 2 n=   33: L2 2.44e-05 nodes 9.75e-05 nnz/row   7.8 time 0.0183 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col rule     c=2.00 G= 2 n=   65: L2 3.84e-07 nodes 2.04e-06 nnz/row   7.9 time 0.0327 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col rule     c=2.00 G= 2 n=  129: L2 4.66e-09 nodes 2.65e-08 nnz/row   7.9 time 0.0587 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col rule     c=2.00 G= 2 n=  257: L2 7.18e-11 nodes 2.69e-10 nnz/row   8.0 time 0.1154 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col rule     c=2.00 G= 2 n=  513: L2 1.29e-12 nodes 3.78e-12 nnz/row   8.0 time 0.2122 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col rule     c=2.00 G= 2 n= 1025: L2 5.44e-13 nodes 9.21e-13 nnz/row   8.0 time 0.4709 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col rule     c=2.00 G= 2 n= 2049: L2 2.53e-12 nodes 4.54e-12 nnz/row   8.0 time 1.0162 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded col rule     c=2.00 G= 2 n= 4097: L2 7.07e-12 nodes 1.58e-11 nnz/row   8.0 time 2.1804 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak G=96    c=2.25 G=96 n=    9: L2 2.15e-03 nodes 3.64e-03 nnz/row  12.6 time 0.1740 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak G=96    c=2.25 G=96 n=   17: L2 7.55e-05 nodes 2.40e-04 nnz/row  15.1 time 0.2877 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak G=96    c=2.25 G=96 n=   33: L2 1.31e-06 nodes 6.08e-06 nnz/row  16.5 time 0.5200 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak G=96    c=2.25 G=96 n=   65: L2 1.40e-08 nodes 8.70e-08 nnz/row  17.2 time 1.4744 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak G=96    c=2.25 G=96 n=  129: L2 1.20e-10 nodes 9.24e-10 nnz/row  17.6 time 2.8392 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak G=96    c=2.25 G=96 n=  257: L2 9.64e-13 nodes 8.65e-12 nnz/row  17.8 time 5.6301 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak G=96    c=2.25 G=96 n=  513: L2 1.40e-12 nodes 2.55e-12 nnz/row  17.9 time 11.0222 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak G=96    c=2.25 G=96 n= 1025: L2 5.31e-12 nodes 8.18e-12 nnz/row  18.0 time 23.1469 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak G*      n=    9: G* = 8, L2 2.17e-03, time 0.0178 s
+layer eps=1e-3  m=6 embedded weak G*      n=   17: G* = 12, L2 7.95e-05, time 0.0372 s
+layer eps=1e-3  m=6 embedded weak G*      n=   33: G* = 32, L2 1.26e-06, time 0.1703 s
+layer eps=1e-3  m=6 embedded weak G*      n=   65: G* = 48, L2 1.38e-08, time 0.5077 s
+layer eps=1e-3  m=6 embedded weak G*      n=  129: G* = 64, L2 1.17e-10, time 1.7283 s
+layer eps=1e-3  m=6 embedded weak G*      n=  257: G* = 96, L2 9.64e-13, time 6.3549 s
+layer eps=1e-3  m=6 embedded weak G*      n=  513: G* = 96, L2 1.40e-12, time 10.8989 s
+layer eps=1e-3  m=6 embedded vci G=4      c=2.25 G= 4 n=    9: L2 4.64e-03 nodes 3.16e-03 nnz/row  12.6 time 0.0111 s (vci 0.0014)
+layer eps=1e-3  m=6 embedded vci G=4      c=2.25 G= 4 n=   17: L2 3.26e-04 nodes 5.93e-04 nnz/row  15.1 time 0.0196 s (vci 0.0025)
+layer eps=1e-3  m=6 embedded vci G=4      c=2.25 G= 4 n=   33: L2 1.13e-05 nodes 2.84e-05 nnz/row  16.5 time 0.0362 s (vci 0.0046)
+layer eps=1e-3  m=6 embedded vci G=4      c=2.25 G= 4 n=   65: L2 3.09e-07 nodes 8.85e-07 nnz/row  17.2 time 0.0565 s (vci 0.0067)
+layer eps=1e-3  m=6 embedded vci G=4      c=2.25 G= 4 n=  129: L2 6.65e-09 nodes 1.94e-08 nnz/row  17.6 time 0.1116 s (vci 0.0141)
+layer eps=1e-3  m=6 embedded vci G=4      c=2.25 G= 4 n=  257: L2 1.21e-10 nodes 3.53e-10 nnz/row  17.8 time 0.2586 s (vci 0.0290)
+layer eps=1e-3  m=6 embedded vci G=4      c=2.25 G= 4 n=  513: L2 2.01e-12 nodes 5.89e-12 nnz/row  17.9 time 0.5130 s (vci 0.0653)
+layer eps=1e-3  m=6 embedded vci G=4      c=2.25 G= 4 n= 1025: L2 1.63e-13 nodes 3.30e-13 nnz/row  18.0 time 1.1511 s (vci 0.1447)
+layer eps=1e-3  m=6 embedded vci G=4      c=2.25 G= 4 n= 2049: L2 8.93e-13 nodes 1.77e-12 nnz/row  18.0 time 2.2601 s (vci 0.2718)
+layer eps=1e-3  m=6 embedded vci G=4      c=2.25 G= 4 n= 4097: L2 1.17e-12 nodes 2.08e-12 nnz/row  18.0 time 4.0252 s (vci 0.4946)
+layer eps=1e-3  m=6 embedded vci G=8      c=2.25 G= 8 n=    9: L2 1.89e-03 nodes 2.50e-03 nnz/row  12.6 time 0.0148 s (vci 0.0014)
+layer eps=1e-3  m=6 embedded vci G=8      c=2.25 G= 8 n=   17: L2 5.92e-05 nodes 1.51e-04 nnz/row  15.1 time 0.0268 s (vci 0.0023)
+layer eps=1e-3  m=6 embedded vci G=8      c=2.25 G= 8 n=   33: L2 1.23e-06 nodes 3.92e-06 nnz/row  16.5 time 0.0564 s (vci 0.0046)
+layer eps=1e-3  m=6 embedded vci G=8      c=2.25 G= 8 n=   65: L2 2.65e-08 nodes 6.58e-08 nnz/row  17.2 time 0.1001 s (vci 0.0084)
+layer eps=1e-3  m=6 embedded vci G=8      c=2.25 G= 8 n=  129: L2 5.33e-10 nodes 1.51e-09 nnz/row  17.6 time 0.2313 s (vci 0.0192)
+layer eps=1e-3  m=6 embedded vci G=8      c=2.25 G= 8 n=  257: L2 9.39e-12 nodes 2.73e-11 nnz/row  17.8 time 0.4511 s (vci 0.0375)
+layer eps=1e-3  m=6 embedded vci G=8      c=2.25 G= 8 n=  513: L2 1.27e-13 nodes 4.47e-13 nnz/row  17.9 time 0.9051 s (vci 0.0875)
+layer eps=1e-3  m=6 embedded vci G=8      c=2.25 G= 8 n= 1025: L2 3.59e-13 nodes 8.49e-13 nnz/row  18.0 time 2.0938 s (vci 0.1387)
+layer eps=1e-3  m=6 embedded vci G=8      c=2.25 G= 8 n= 2049: L2 3.71e-12 nodes 8.23e-12 nnz/row  18.0 time 3.9343 s (vci 0.2571)
+layer eps=1e-3  m=6 embedded weak@paper G=96 c=2.00 G=96 n=    9: L2 3.42e-03 nodes 6.84e-03 nnz/row  16.1 time 0.2924 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak@paper G=96 c=2.00 G=96 n=   17: L2 1.82e-03 nodes 3.72e-03 nnz/row  30.2 time 0.5148 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak@paper G=96 c=2.00 G=96 n=   33: L2 8.25e-04 nodes 2.24e-03 nnz/row  39.8 time 0.9031 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak@paper G=96 c=2.00 G=96 n=   65: L2 3.07e-04 nodes 1.15e-03 nnz/row  44.8 time 1.7817 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak@paper G=96 c=2.00 G=96 n=  129: L2 1.08e-04 nodes 5.62e-04 nnz/row  47.4 time 3.6008 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak@paper G=96 c=2.00 G=96 n=  257: L2 3.79e-05 nodes 2.75e-04 nnz/row  48.7 time 8.1502 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded weak@paper G=96 c=2.00 G=96 n=  513: L2 1.33e-05 nodes 1.35e-04 nnz/row  49.3 time 15.7940 s (vci 0.0000)
+layer eps=1e-3  m=6 embedded vci@paper G=4 c=2.00 G= 4 n=    9: L2 4.77e-03 nodes 2.97e-03 nnz/row  10.6 time 0.0157 s (vci 0.0015)
+layer eps=1e-3  m=6 embedded vci@paper G=4 c=2.00 G= 4 n=   17: L2 3.46e-04 nodes 6.01e-04 nnz/row  12.2 time 0.0242 s (vci 0.0026)
+layer eps=1e-3  m=6 embedded vci@paper G=4 c=2.00 G= 4 n=   33: L2 8.57e-06 nodes 2.65e-05 nnz/row  13.1 time 0.0356 s (vci 0.0043)
+layer eps=1e-3  m=6 embedded vci@paper G=4 c=2.00 G= 4 n=   65: L2 1.75e-07 nodes 4.86e-07 nnz/row  13.5 time 0.0702 s (vci 0.0082)
+layer eps=1e-3  m=6 embedded vci@paper G=4 c=2.00 G= 4 n=  129: L2 4.18e-09 nodes 1.20e-08 nnz/row  13.8 time 0.1336 s (vci 0.0161)
+layer eps=1e-3  m=6 embedded vci@paper G=4 c=2.00 G= 4 n=  257: L2 8.39e-11 nodes 2.45e-10 nnz/row  13.9 time 0.2597 s (vci 0.0307)
+layer eps=1e-3  m=6 embedded vci@paper G=4 c=2.00 G= 4 n=  513: L2 1.47e-12 nodes 4.32e-12 nnz/row  13.9 time 0.4873 s (vci 0.0710)
+
+==== summary: time [s] / n / nnz per row to reach err_L2 ====
+
+-- robin, m = 4, hermite (c paper 2.0, c_weak 2.25) --
+  1e-06: col single: 0.0116 s, n 29, nnz/row 7.7 | col rule: 0.0143 s, n 28, nnz/row 7.8 | weak G=96: 0.146 s, n 10, nnz/row 15.2 | weak G*: 0.0623 s, n 10, nnz/row 15.2 | vci G=4: 0.0139 s, n 13, nnz/row 15.2 | vci G=8: 0.0186 s, n 10, nnz/row 15.2 | weak@paper G=96: not reached | vci@paper G=4: 0.0182 s, n 13, nnz/row 12.2
+  1e-08: col single: 0.0344 s, n 86, nnz/row 7.9 | col rule: 0.0358 s, n 81, nnz/row 8.0 | weak G=96: 0.358 s, n 23, nnz/row 16.5 | weak G*: 0.204 s, n 23, nnz/row 16.5 | vci G=4: 0.0364 s, n 37, nnz/row 17.3 | vci G=8: 0.0413 s, n 23, nnz/row 16.5 | weak@paper G=96: not reached | vci@paper G=4: 0.0437 s, n 38, nnz/row 13.5
+  1e-10: col single: not reached | col rule: 0.0802 s, n 244, nnz/row 8.0 | weak G=96: 1.02 s, n 55, nnz/row 17.3 | weak G*: 0.63 s, n 54, nnz/row 17.3 | vci G=4: 0.108 s, n 116, nnz/row 17.6 | vci G=8: 0.0978 s, n 56, nnz/row 17.3 | weak@paper G=96: not reached | vci@paper G=4: 0.115 s, n 120, nnz/row 13.8
+
+-- robin, m = 4, embedded (c paper 1.25, c_weak 1.25) --
+  1e-06: col single: 0.0111 s, n 23, nnz/row 5.8 | col rule: 0.0108 s, n 23, nnz/row 5.9 | weak G=96: 0.123 s, n 9, nnz/row 9.1 | weak G*: 0.11 s, n 9, nnz/row 9.1 | vci G=4: 0.0253 s, n 25, nnz/row 9.5 | vci G=8: 0.0248 s, n 17, nnz/row 9.1 | weak@paper G=96: not reached | vci@paper G=4: 0.0423 s, n 32, nnz/row 9.5
+  1e-08: col single: 0.0322 s, n 69, nnz/row 6.0 | col rule: 0.0365 s, n 71, nnz/row 6.0 | weak G=96: 0.391 s, n 21, nnz/row 9.5 | weak G*: 0.271 s, n 21, nnz/row 9.5 | vci G=4: 0.0724 s, n 76, nnz/row 9.9 | vci G=8: 0.0819 s, n 51, nnz/row 9.8 | weak@paper G=96: not reached | vci@paper G=4: 0.117 s, n 100, nnz/row 9.9
+  1e-10: col single: 0.115 s, n 248, nnz/row 6.0 | col rule: not reached | weak G=96: 0.929 s, n 51, nnz/row 9.8 | weak G*: 0.779 s, n 51, nnz/row 9.8 | vci G=4: 0.21 s, n 238, nnz/row 9.9 | vci G=8: 0.287 s, n 161, nnz/row 9.9 | weak@paper G=96: not reached | vci@paper G=4: 0.376 s, n 307, nnz/row 10.0
+
+-- robin, m = 6, hermite (c paper 3.0, c_weak 3.25) --
+  1e-06: col single: 0.00535 s, n 13, nnz/row 10.7 | col rule: 0.013 s, n 20, nnz/row 11.7 | weak G=96: 0.163 s, n 9, nnz/row 15.3 | weak G*: 0.081 s, n 9, nnz/row 15.3 | vci G=4: 0.0106 s, n 9, nnz/row 15.3 | vci G=8: 0.0172 s, n 9, nnz/row 15.3 | weak@paper G=96: not reached | vci@paper G=4: 0.0186 s, n 10, nnz/row 17.9
+  1e-08: col single: 0.0102 s, n 28, nnz/row 11.3 | col rule: 0.0181 s, n 41, nnz/row 11.8 | weak G=96: 0.217 s, n 12, nnz/row 20.4 | weak G*: 0.146 s, n 12, nnz/row 20.4 | vci G=4: 0.0157 s, n 14, nnz/row 20.4 | vci G=8: 0.0223 s, n 12, nnz/row 20.4 | weak@paper G=96: not reached | vci@paper G=4: 0.0265 s, n 19, nnz/row 19.9
+  1e-10: col single: 0.0218 s, n 59, nnz/row 11.7 | col rule: 0.0463 s, n 97, nnz/row 11.9 | weak G=96: 0.414 s, n 22, nnz/row 23.1 | weak G*: 0.414 s, n 22, nnz/row 23.1 | vci G=4: 0.0299 s, n 28, nnz/row 23.1 | vci G=8: 0.0402 s, n 21, nnz/row 23.1 | weak@paper G=96: not reached | vci@paper G=4: 0.0388 s, n 36, nnz/row 20.9
+
+-- robin, m = 6, embedded (c paper 2.0, c_weak 2.25) --
+  1e-06: col single: 0.00471 s, n 10, nnz/row 7.4 | col rule: 0.00733 s, n 10, nnz/row 7.6 | weak G=96: 0.183 s, n 9, nnz/row 12.7 | weak G*: 0.0671 s, n 9, nnz/row 12.7 | vci G=4: 0.0151 s, n 13, nnz/row 15.2 | vci G=8: 0.0186 s, n 9, nnz/row 12.7 | weak@paper G=96: not reached | vci@paper G=4: 0.0139 s, n 11, nnz/row 12.2
+  1e-08: col single: 0.00902 s, n 20, nnz/row 7.7 | col rule: 0.0107 s, n 21, nnz/row 7.8 | weak G=96: 0.217 s, n 11, nnz/row 15.2 | weak G*: 0.096 s, n 11, nnz/row 15.2 | vci G=4: 0.0347 s, n 27, nnz/row 16.5 | vci G=8: 0.0322 s, n 18, nnz/row 16.5 | weak@paper G=96: not reached | vci@paper G=4: 0.0239 s, n 25, nnz/row 13.1
+  1e-10: col single: 0.0172 s, n 43, nnz/row 7.8 | col rule: 0.0199 s, n 43, nnz/row 7.9 | weak G=96: 0.384 s, n 20, nnz/row 16.5 | weak G*: 0.292 s, n 20, nnz/row 16.5 | vci G=4: 0.0557 s, n 57, nnz/row 17.3 | vci G=8: 0.0772 s, n 39, nnz/row 17.3 | weak@paper G=96: not reached | vci@paper G=4: 0.0452 s, n 53, nnz/row 13.5
+
+-- layer eps=1e-3, m = 4, hermite (c paper 2.0, c_weak 2.25) --
+  1e-06: col single: 0.0492 s, n 115, nnz/row 7.9 | col rule: 0.0435 s, n 112, nnz/row 7.9 | weak G=96: 1.05 s, n 58, nnz/row 17.2 | weak G*: 0.279 s, n 58, nnz/row 17.2 | vci G=4: 0.0529 s, n 62, nnz/row 17.2 | vci G=8: 0.1 s, n 58, nnz/row 17.2 | weak@paper G=96: not reached | vci@paper G=4: 0.0652 s, n 73, nnz/row 13.8
+  1e-08: col single: 0.147 s, n 365, nnz/row 8.0 | col rule: 0.154 s, n 379, nnz/row 8.0 | weak G=96: 2.83 s, n 144, nnz/row 17.8 | weak G*: 1.4 s, n 144, nnz/row 17.8 | vci G=4: 0.149 s, n 180, nnz/row 17.8 | vci G=8: 0.237 s, n 144, nnz/row 17.8 | weak@paper G=96: not reached | vci@paper G=4: 0.178 s, n 198, nnz/row 13.9
+  1e-10: col single: 0.525 s, n 1203, nnz/row 8.0 | col rule: 0.456 s, n 1221, nnz/row 8.0 | weak G=96: 6.99 s, n 356, nnz/row 17.9 | weak G*: 3.99 s, n 356, nnz/row 17.9 | vci G=4: 0.549 s, n 582, nnz/row 18.0 | vci G=8: 0.567 s, n 358, nnz/row 17.9 | weak@paper G=96: not reached | vci@paper G=4: not reached
+
+-- layer eps=1e-3, m = 4, embedded (c paper 1.25, c_weak 1.25) --
+  1e-06: col single: 0.0529 s, n 113, nnz/row 5.9 | col rule: 0.0547 s, n 114, nnz/row 6.0 | weak G=96: 1.01 s, n 53, nnz/row 9.7 | weak G*: 0.522 s, n 54, nnz/row 9.7 | vci G=4: 0.107 s, n 103, nnz/row 9.9 | vci G=8: 0.0941 s, n 54, nnz/row 9.7 | weak@paper G=96: not reached | vci@paper G=4: 0.149 s, n 106, nnz/row 9.9
+  1e-08: col single: 0.169 s, n 356, nnz/row 6.0 | col rule: 0.142 s, n 356, nnz/row 6.0 | weak G=96: 3.26 s, n 132, nnz/row 9.9 | weak G*: 1.84 s, n 132, nnz/row 9.9 | vci G=4: 0.303 s, n 327, nnz/row 10.0 | vci G=8: 0.226 s, n 138, nnz/row 9.9 | weak@paper G=96: not reached | vci@paper G=4: 0.442 s, n 359, nnz/row 10.0
+  1e-10: col single: 0.452 s, n 1117, nnz/row 6.0 | col rule: 0.442 s, n 1117, nnz/row 6.0 | weak G=96: 6.99 s, n 331, nnz/row 10.0 | weak G*: 4.95 s, n 332, nnz/row 10.0 | vci G=4: 0.891 s, n 1032, nnz/row 10.0 | vci G=8: 0.582 s, n 350, nnz/row 10.0 | weak@paper G=96: not reached | vci@paper G=4: not reached
+
+-- layer eps=1e-3, m = 6, hermite (c paper 3.0, c_weak 3.25) --
+  1e-06: col single: 0.0275 s, n 57, nnz/row 11.6 | col rule: 0.0376 s, n 80, nnz/row 11.9 | weak G=96: 0.7 s, n 37, nnz/row 24.5 | weak G*: 0.246 s, n 38, nnz/row 24.5 | vci G=4: 0.0313 s, n 38, nnz/row 24.5 | vci G=8: 0.0741 s, n 38, nnz/row 24.5 | weak@paper G=96: not reached | vci@paper G=4: 0.0622 s, n 60, nnz/row 20.9
+  1e-08: col single: 0.0587 s, n 125, nnz/row 11.8 | col rule: 0.0634 s, n 169, nnz/row 12.0 | weak G=96: 1.5 s, n 75, nnz/row 25.2 | weak G*: 1.01 s, n 75, nnz/row 25.2 | vci G=4: 0.0644 s, n 78, nnz/row 25.2 | vci G=8: 0.143 s, n 76, nnz/row 25.2 | weak@paper G=96: not reached | vci@paper G=4: 0.138 s, n 127, nnz/row 21.4
+  1e-10: col single: 0.139 s, n 253, nnz/row 11.9 | col rule: 0.137 s, n 339, nnz/row 12.0 | weak G=96: 3 s, n 147, nnz/row 25.6 | weak G*: 2.04 s, n 148, nnz/row 25.6 | vci G=4: 0.143 s, n 160, nnz/row 25.6 | vci G=8: 0.272 s, n 149, nnz/row 25.6 | weak@paper G=96: not reached | vci@paper G=4: 0.234 s, n 255, nnz/row 21.7
+
+-- layer eps=1e-3, m = 6, embedded (c paper 2.0, c_weak 2.25) --
+  1e-06: col single: 0.0252 s, n 52, nnz/row 7.8 | col rule: 0.0286 s, n 56, nnz/row 7.9 | weak G=96: 0.553 s, n 34, nnz/row 17.2 | weak G*: 0.18 s, n 34, nnz/row 17.2 | vci G=4: 0.0489 s, n 52, nnz/row 17.2 | vci G=8: 0.0582 s, n 34, nnz/row 17.2 | weak@paper G=96: not reached | vci@paper G=4: 0.0518 s, n 48, nnz/row 13.5
+  1e-08: col single: 0.0486 s, n 112, nnz/row 7.9 | col rule: 0.053 s, n 115, nnz/row 7.9 | weak G=96: 1.54 s, n 68, nnz/row 17.6 | weak G*: 0.552 s, n 68, nnz/row 17.6 | vci G=4: 0.104 s, n 120, nnz/row 17.6 | vci G=8: 0.123 s, n 77, nnz/row 17.6 | weak@paper G=96: not reached | vci@paper G=4: 0.115 s, n 110, nnz/row 13.8
+  1e-10: col single: 0.118 s, n 247, nnz/row 8.0 | col rule: 0.109 s, n 243, nnz/row 8.0 | weak G=96: 2.91 s, n 132, nnz/row 17.8 | weak G*: 1.8 s, n 132, nnz/row 17.8 | vci G=4: 0.267 s, n 265, nnz/row 17.9 | vci G=8: 0.305 s, n 172, nnz/row 17.8 | weak@paper G=96: not reached | vci@paper G=4: 0.252 s, n 249, nnz/row 13.9

@@ -1,0 +1,14 @@
+% Square, +PDE m=6, tensor bump: strong-form Galerkin G=4 vs collocation (E7d, E7, E6)
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+method & $t_{10^{-8}}$ (s) & unknowns & nnz/row & factor & $t_{10^{-10}}$ (s) & unknowns & nnz/row & factor & best error & $t_\text{best}$ (s) \\
+\midrule
+\multicolumn{11}{l}{\emph{single support $3.0h$}} \\
+strong form, $G=4$ & 2.3 & 295 & 211 & 79k & 13 & 1\,580 & 283 & 1.1M & $1.7\cdot10^{-13}$ & 140 \\
+collocation & 0.91 & 375 & 74 & 51k & 4.6 & 1\,979 & 94 & 688k & $2.4\cdot10^{-14}$ & 111 \\
+\midrule
+\multicolumn{11}{l}{\emph{$2.25h$ + boundary rule (the paper's setting)}} \\
+strong form, $G=4$ & 1.6 & 252 & 158 & 54k & 6.5 & 979 & 199 & 453k & $2.6\cdot10^{-12}$ & 56 \\
+collocation & 0.55 & 280 & 45 & 25k & 2.1 & 1\,131 & 52 & 218k & $3.8\cdot10^{-14}$ & 28 \\
+\bottomrule
+\end{tabular}

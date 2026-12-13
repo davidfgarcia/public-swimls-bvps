@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the paper it accompanies."
+title: "public-swimls-bvps: SWIMLS collocation for boundary value problems"
+authors:
+  - family-names: "Figueiras-Garcia"
+    given-names: "David"
+repository-code: "https://github.com/davidfgarcia/public-swimls-bvps"
+license: "LicenseRef-PolyForm-Noncommercial-1.0.0"

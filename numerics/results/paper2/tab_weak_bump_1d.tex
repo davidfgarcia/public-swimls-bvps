@@ -1,0 +1,16 @@
+\begin{tabular}{llrrrlrrrrrrl}
+\toprule
+problem & $m$ & target & \multicolumn{2}{c}{collocation, embedded, single} & \multicolumn{3}{c}{best collocation} & \multicolumn{2}{c}{best Galerkin} & \multicolumn{2}{c}{ratio G/C} & equal $n$: VCI\,$G{=}4$ / exact \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}
+ & & & time [s] & nnz/row & variant & time [s] & nnz/row & time [s] & nnz/row & emb.\ single & best & error ratio \\
+\midrule
+smooth (Robin) & 4 & $10^{-8}$ & 0.032 & 6.0 & single (emb) & 0.032 & 6.0 & 0.036 & 17.3 & 1.13 & 1.13 & 0.081--0.085 / 0.0015--0.034 \\
+smooth (Robin) & 4 & $10^{-10}$ & 0.115 & 6.0 & rule (her) & 0.080 & 8.0 & 0.098 & 17.3 & 0.85 & 1.22 & 0.081--0.085 / 0.0015--0.034 \\
+smooth (Robin) & 6 & $10^{-8}$ & 0.009 & 7.7 & single (emb) & 0.009 & 7.7 & 0.016 & 20.4 & 1.74 & 1.74 & 0.06--0.18 / 0.0036--2 \\
+smooth (Robin) & 6 & $10^{-10}$ & 0.017 & 7.8 & single (emb) & 0.017 & 7.8 & 0.030 & 23.1 & 1.74 & 1.74 & 0.06--0.18 / 0.0036--2 \\
+layer $\varepsilon = 10^{-3}$ & 4 & $10^{-8}$ & 0.169 & 6.0 & rule (emb) & 0.142 & 6.0 & 0.149 & 17.8 & 0.88 & 1.05 & 0.065--0.18 / 0.019--0.22 \\
+layer $\varepsilon = 10^{-3}$ & 4 & $10^{-10}$ & 0.452 & 6.0 & rule (emb) & 0.442 & 6.0 & 0.549 & 18.0 & 1.21 & 1.24 & 0.065--0.18 / 0.019--0.22 \\
+layer $\varepsilon = 10^{-3}$ & 6 & $10^{-8}$ & 0.049 & 7.9 & single (emb) & 0.049 & 7.9 & 0.064 & 25.2 & 1.33 & 1.33 & 0.093--0.27 / 0.028--0.25 \\
+layer $\varepsilon = 10^{-3}$ & 6 & $10^{-10}$ & 0.118 & 8.0 & rule (emb) & 0.109 & 8.0 & 0.143 & 25.6 & 1.21 & 1.31 & 0.093--0.27 / 0.028--0.25 \\
+\bottomrule
+\end{tabular}

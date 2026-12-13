@@ -1,0 +1,20 @@
+n= 25 strong G=4, rule 2.25h     err 1.56e-11  nnz/row 199
+n= 25 strong G=4, no rule 3.0h   err 8.43e-11  nnz/row 283
+n= 25 strong G=2, no rule 3.0h   err 1.60e-10  nnz/row 283
+n= 25 collocation, no rule 3.0h  err 1.60e-10  nnz/row 89
+n= 25 collocation, rule 2.25h    err 2.66e-11  nnz/row 52
+n= 33 strong G=4, rule 2.25h     err 3.15e-12  nnz/row 209
+n= 33 strong G=4, no rule 3.0h   err 1.58e-11  nnz/row 302
+n= 33 strong G=2, no rule 3.0h   err 2.99e-11  nnz/row 302
+n= 33 collocation, no rule 3.0h  err 3.01e-11  nnz/row 94
+n= 33 collocation, rule 2.25h    err 3.93e-12  nnz/row 54
+n= 49 strong G=4, rule 2.25h     err 2.57e-12  nnz/row 220
+n= 49 strong G=4, no rule 3.0h   err 8.22e-13  nnz/row 322
+n= 49 strong G=2, no rule 3.0h   err 2.57e-12  nnz/row 322
+n= 49 collocation, no rule 3.0h  err 2.77e-12  nnz/row 98
+n= 49 collocation, rule 2.25h    err 3.89e-13  nnz/row 56
+n= 65 strong G=4, rule 2.25h     err 4.76e-12  nnz/row 226
+n= 65 strong G=4, no rule 3.0h   err 1.73e-13  nnz/row 332
+n= 65 strong G=2, no rule 3.0h   err 4.53e-13  nnz/row 332
+n= 65 collocation, no rule 3.0h  err 4.72e-13  nnz/row 101
+n= 65 collocation, rule 2.25h    err 3.80e-14  nnz/row 57

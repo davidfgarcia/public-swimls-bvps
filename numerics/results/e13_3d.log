@@ -1,0 +1,44 @@
+cube Hermite {u, grad u} m=4          n=  5 h=0.2500: nodal 1.11e-04  points 1.60e-04  unknowns     162  nnz/row    70  factor     0.0M  rows     2.7 s  solve    0.0 s  peak 0.09 GB  rule: max 1.32, 56.1 % of points
+cube Hermite {u, grad u} m=4          n=  7 h=0.1667: nodal 2.04e-05  points 3.05e-05  unknowns     650  nnz/row    76  factor     0.1M  rows     6.7 s  solve    0.1 s  peak 0.10 GB  rule: max 1.32, 51.3 % of points
+cube Hermite {u, grad u} m=4          n=  9 h=0.1250: nodal 5.48e-06  points 5.94e-06  unknowns    1666  nnz/row    81  factor     0.6M  rows    15.6 s  solve    0.3 s  peak 0.14 GB  rule: max 1.32, 46.5 % of points
+cube Hermite {u, grad u} m=4          n= 11 h=0.1000: nodal 1.92e-06  points 2.03e-06  unknowns    3402  nnz/row    85  factor     1.9M  rows    30.2 s  solve    1.0 s  peak 0.20 GB  rule: max 1.32, 41.5 % of points
+cube Hermite {u, grad u} m=4          n= 13 h=0.0833: nodal 8.08e-07  points 9.63e-07  unknowns    6050  nnz/row    88  factor     4.8M  rows    47.2 s  solve    2.5 s  peak 0.31 GB  rule: max 1.32, 37.0 % of points
+cube Hermite {u, grad u} m=4          n= 17 h=0.0625: nodal 2.02e-07  points 2.40e-07  unknowns   14850  nnz/row    92  factor    19.5M  rows   107.8 s  solve   14.6 s  peak 0.80 GB  rule: max 1.32, 30.1 % of points
+cube Hermite {u, grad u} m=4          n= 21 h=0.0500: nodal 6.82e-08  points 8.22e-08  unknowns   29602  nnz/row    94  factor    54.7M  rows   202.1 s  solve   52.2 s  peak 1.65 GB  rule: max 1.32, 25.2 % of points
+cube Hermite {u, grad u} m=4          n= 25 h=0.0417: nodal 2.80e-08  points 3.09e-08  unknowns   51842  nnz/row    96  factor   126.7M  rows   325.4 s  solve  169.5 s  peak 3.06 GB  rule: max 1.32, 21.7 % of points
+cube Hermite {u, grad u} m=4          n= 29 h=0.0357: nodal 1.31e-08  points 1.43e-08  unknowns   83106  nnz/row    98  factor   256.4M  rows   507.6 s  solve  450.9 s  peak 5.43 GB  rule: max 1.32, 18.9 % of points
+cube embedded {u, grad u, lap u} m=6  n=  5 h=0.2500: nodal 2.04e-06  points 5.79e-06  unknowns     162  nnz/row   109  factor     0.0M  rows    12.2 s  solve    0.0 s  peak 0.09 GB  rule: max 1.52, 46.7 % of points
+cube embedded {u, grad u, lap u} m=6  n=  7 h=0.1667: nodal 2.96e-07  points 5.16e-07  unknowns     650  nnz/row   156  factor     0.2M  rows    31.0 s  solve    0.2 s  peak 0.12 GB  rule: max 1.52, 30.9 % of points
+cube embedded {u, grad u, lap u} m=6  n=  9 h=0.1250: nodal 5.07e-08  points 8.07e-08  unknowns    1666  nnz/row   185  factor     1.1M  rows    64.9 s  solve    1.0 s  peak 0.21 GB  rule: max 1.52, 21.3 % of points
+cube embedded {u, grad u, lap u} m=6  n= 11 h=0.1000: nodal 1.19e-08  points 1.40e-08  unknowns    3402  nnz/row   208  factor     4.0M  rows   118.1 s  solve    3.7 s  peak 0.39 GB  rule: max 1.52, 15.4 % of points
+cube embedded {u, grad u, lap u} m=6  n= 13 h=0.0833: nodal 3.52e-09  points 3.71e-09  unknowns    6050  nnz/row   225  factor    11.0M  rows   197.5 s  solve   11.7 s  peak 0.74 GB  rule: max 1.52, 11.6 % of points
+cube embedded {u, grad u, lap u} m=6  n= 17 h=0.0625: nodal 4.99e-10  points 5.19e-10  unknowns   14850  nnz/row   250  factor    43.3M  rows   465.2 s  solve   68.0 s  peak 1.87 GB  rule: max 1.32, 7.2 % of points
+cube embedded {u, grad u, lap u} m=6  n= 21 h=0.0500: nodal 1.08e-10  points 1.25e-10  unknowns   29602  nnz/row   267  factor   137.5M  rows   902.4 s  solve  313.8 s  peak 4.14 GB  rule: max 1.32, 4.9 % of points
+cube embedded {u, grad u, lap u} m=6  n=25: skipped (predicted memory 8.9 GB / time 2628 s over the limit)
+ball Hermite {u, grad u} m=4          n=  7 h=0.3333: nodal 3.75e-03  points 4.64e-03  unknowns     438  nnz/row    69  factor     0.1M  rows     2.3 s  solve    0.1 s  peak 0.09 GB  rule: max 1.00, 0.0 % of points
+ball Hermite {u, grad u} m=4          n=  9 h=0.2500: nodal 1.80e-03  points 2.07e-03  unknowns    1014  nnz/row    76  factor     0.4M  rows     5.2 s  solve    0.2 s  peak 0.11 GB  rule: max 1.00, 0.0 % of points
+ball Hermite {u, grad u} m=4          n= 11 h=0.2000: nodal 6.16e-04  points 5.97e-04  unknowns    2159  nnz/row    87  factor     1.5M  rows     9.9 s  solve    0.7 s  peak 0.16 GB  rule: max 1.00, 0.0 % of points
+ball Hermite {u, grad u} m=4          n= 13 h=0.1667: nodal 3.56e-04  points 2.83e-04  unknowns    3457  nnz/row    86  factor     3.2M  rows    17.1 s  solve    1.5 s  peak 0.21 GB  rule: max 1.00, 0.0 % of points
+ball Hermite {u, grad u} m=4          n= 17 h=0.1250: nodal 6.43e-05  points 6.75e-05  unknowns    8545  nnz/row    93  factor    13.2M  rows    42.3 s  solve    9.3 s  peak 0.54 GB  rule: max 1.00, 0.0 % of points
+ball Hermite {u, grad u} m=4          n= 21 h=0.1000: nodal 2.74e-05  points 2.21e-05  unknowns   16805  nnz/row    97  factor    37.4M  rows    83.2 s  solve   35.7 s  peak 1.09 GB  rule: max 1.00, 0.0 % of points
+ball Hermite {u, grad u} m=4          n= 25 h=0.0833: nodal 9.30e-06  points 8.20e-06  unknowns   28478  nnz/row    97  factor    78.1M  rows   145.2 s  solve   94.3 s  peak 1.94 GB  rule: max 1.00, 0.0 % of points
+ball Hermite {u, grad u} m=4          n= 29 h=0.0714: nodal 7.05e-06  points 5.20e-06  unknowns   45772  nnz/row    99  factor   155.9M  rows   235.7 s  solve  258.4 s  peak 3.38 GB  rule: max 1.00, 0.0 % of points
+ball Hermite {u, grad u} m=4          n= 33 h=0.0625: nodal 3.52e-06  points 2.31e-06  unknowns   68333  nnz/row   100  factor   276.1M  rows   340.9 s  solve  750.8 s  peak 5.48 GB  rule: max 1.00, 0.0 % of points
+ball embedded {u, grad u, lap u} m=6  n=  7 h=0.3333: nodal 7.72e-05  points 1.34e-04  unknowns     438  nnz/row   134  factor     0.1M  rows    10.0 s  solve    0.1 s  peak 0.10 GB  rule: max 1.00, 0.0 % of points
+ball embedded {u, grad u, lap u} m=6  n=  9 h=0.2500: nodal 1.71e-05  points 2.42e-05  unknowns    1014  nnz/row   156  factor     0.5M  rows    21.8 s  solve    0.3 s  peak 0.13 GB  rule: max 1.15, 0.0 % of points
+ball embedded {u, grad u, lap u} m=6  n= 11 h=0.2000: nodal 5.41e-06  points 5.42e-06  unknowns    2159  nnz/row   185  factor     1.9M  rows    46.1 s  solve    1.6 s  peak 0.23 GB  rule: max 4.05, 0.1 % of points
+ball embedded {u, grad u, lap u} m=6  n= 13 h=0.1667: nodal 1.28e-06  points 1.38e-06  unknowns    3457  nnz/row   186  factor     4.3M  rows    75.9 s  solve    3.3 s  peak 0.33 GB  rule: max 1.52, 0.0 % of points
+ball embedded {u, grad u, lap u} m=6  n= 17 h=0.1250: nodal 1.99e-07  points 2.15e-07  unknowns    8545  nnz/row   207  factor    20.4M  rows   185.3 s  solve   22.1 s  peak 0.88 GB  rule: max 2.31, 0.0 % of points
+ball embedded {u, grad u, lap u} m=6  n= 21 h=0.1000: nodal 4.26e-08  points 4.65e-08  unknowns   16805  nnz/row   217  factor    62.1M  rows   365.6 s  solve  109.4 s  peak 2.00 GB  rule: max 4.05, 0.0 % of points
+ball embedded {u, grad u, lap u} m=6  n= 25 h=0.0833: nodal 1.51e-08  points 1.65e-08  unknowns   28478  nnz/row   221  factor   137.2M  rows   632.5 s  solve  351.6 s  peak 3.55 GB  rule: max 4.05, 0.0 % of points
+ball embedded {u, grad u, lap u} m=6  n=29: skipped (predicted memory 6.8 GB / time 1888 s over the limit)
+
+== Observed orders (log err ratio / log h ratio between consecutive runs) ==
+cube Hermite {u, grad u} m=4          err_nodes :  4.16  4.57  4.69  4.76  4.82  4.86  4.89  4.91
+cube Hermite {u, grad u} m=4          err_points:  4.09  5.69  4.81  4.08  4.83  4.80  5.37  4.99
+cube embedded {u, grad u, lap u} m=6  err_nodes :  4.76  6.13  6.51  6.67  6.79  6.87
+cube embedded {u, grad u, lap u} m=6  err_points:  5.96  6.45  7.84  7.29  6.84  6.39
+ball Hermite {u, grad u} m=4          err_nodes :  2.56  4.80  3.01  5.94  3.83  5.92  1.80  5.20
+ball Hermite {u, grad u} m=4          err_points:  2.81  5.57  4.10  4.98  5.00  5.44  2.96  6.06
+ball embedded {u, grad u, lap u} m=6  err_nodes :  5.23  5.17  7.89  6.48  6.91  5.68
+ball embedded {u, grad u, lap u} m=6  err_points:  5.94  6.70  7.50  6.47  6.87  5.67

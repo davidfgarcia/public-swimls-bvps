@@ -1,0 +1,10 @@
+% Disk, +PDE m=6: error on two collocation clouds (E6b) and interior consistency error over point offsets (E6c)
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+weight & $n=49$, $h/2$ & $h/3$ & spread & $n=73$, $h/2$ & $h/3$ & spread & consistency, median & max & max/median \\
+\midrule
+tensor bump $2.25h$ + rule & $2.4\cdot10^{-10}$ & $2.5\cdot10^{-10}$ & 1.0 & $1.5\cdot10^{-11}$ & $1.8\cdot10^{-11}$ & 1.1 & $7.9\cdot10^{-9}$ & $4.5\cdot10^{-8}$ & 5.7 \\
+circular bump $2.0h$ + rule & $2.4\cdot10^{-8}$ & $1.1\cdot10^{-9}$ & 21.5 & $2.3\cdot10^{-9}$ & $1.1\cdot10^{-10}$ & 21.6 & $3.9\cdot10^{-8}$ & $1.5\cdot10^{-6}$ & 38.5 \\
+Gaussian, $c=0.875$ & $4.9\cdot10^{-11}$ & $1.8\cdot10^{-10}$ & 3.7 & $2.0\cdot10^{-12}$ & $1.6\cdot10^{-11}$ & 8.1 & $4.6\cdot10^{-9}$ & $1.4\cdot10^{-8}$ & 3.0 \\
+\bottomrule
+\end{tabular}

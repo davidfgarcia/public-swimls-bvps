@@ -1,0 +1,53 @@
+hermite  k=1 alpha=2 gauss=2x2 c=1.25 n=  5 unknowns=    39 nodal err 1.44e-02 (0 s)
+hermite  k=1 alpha=2 gauss=2x2 c=1.25 n=  9 unknowns=   175 nodal err 1.85e-02 (0 s)
+hermite  k=1 alpha=2 gauss=2x2 c=1.25 n= 17 unknowns=   735 nodal err 1.93e-02 (0 s)
+hermite  k=1 alpha=2 gauss=2x2 c=1.25 n= 33 unknowns=  3007 nodal err 1.97e-02 (16 s)
+    orders: -0.36 -0.06 -0.03
+hermite  k=1 alpha=2 gauss=2x2 c=1.75 n=  5 unknowns=    39 nodal err 6.52e-02 (0 s)
+hermite  k=1 alpha=2 gauss=2x2 c=1.75 n=  9 unknowns=   175 nodal err 8.23e-02 (0 s)
+hermite  k=1 alpha=2 gauss=2x2 c=1.75 n= 17 unknowns=   735 nodal err 8.91e-02 (1 s)
+hermite  k=1 alpha=2 gauss=2x2 c=1.75 n= 33 unknowns=  3007 nodal err 9.15e-02 (16 s)
+    orders: -0.34 -0.11 -0.04
+hermite  k=1 alpha=2 gauss=2x2 c=2.25 n=  5 unknowns=    39 nodal err 2.94e-02 (0 s)
+hermite  k=1 alpha=2 gauss=2x2 c=2.25 n=  9 unknowns=   175 nodal err 5.75e-02 (0 s)
+hermite  k=1 alpha=2 gauss=2x2 c=2.25 n= 17 unknowns=   735 nodal err 6.76e-02 (0 s)
+hermite  k=1 alpha=2 gauss=2x2 c=2.25 n= 33 unknowns=  3007 nodal err 7.06e-02 (15 s)
+    orders: -0.97 -0.23 -0.06
+hermite  k=1 alpha=2 gauss=2x2 c=3.00 n=  5 unknowns=    39 nodal err 1.98e-02 (0 s)
+hermite  k=1 alpha=2 gauss=2x2 c=3.00 n=  9 unknowns=   175 nodal err 5.74e-02 (0 s)
+hermite  k=1 alpha=2 gauss=2x2 c=3.00 n= 17 unknowns=   735 nodal err 6.93e-02 (0 s)
+hermite  k=1 alpha=2 gauss=2x2 c=3.00 n= 33 unknowns=  3007 nodal err 7.32e-02 (16 s)
+    orders: -1.54 -0.27 -0.08
+embedded k=1 alpha=4 gauss=2x2 c=1.25 n=  5 unknowns=    39 nodal err 8.53e-03 (0 s)
+embedded k=1 alpha=4 gauss=2x2 c=1.25 n=  9 unknowns=   175 nodal err 2.46e-02 (0 s)
+embedded k=1 alpha=4 gauss=2x2 c=1.25 n= 17 unknowns=   735 nodal err 2.84e-02 (0 s)
+embedded k=1 alpha=4 gauss=2x2 c=1.25 n= 33 unknowns=  3007 nodal err 2.94e-02 (15 s)
+    orders: -1.53 -0.20 -0.05
+embedded k=1 alpha=4 gauss=2x2 c=1.75 n=  5 unknowns=    39 nodal err 1.03e-02 (0 s)
+embedded k=1 alpha=4 gauss=2x2 c=1.75 n=  9 unknowns=   175 nodal err 2.15e-02 (0 s)
+embedded k=1 alpha=4 gauss=2x2 c=1.75 n= 17 unknowns=   735 nodal err 2.42e-02 (0 s)
+embedded k=1 alpha=4 gauss=2x2 c=1.75 n= 33 unknowns=  3007 nodal err 2.49e-02 (16 s)
+    orders: -1.06 -0.17 -0.05
+embedded k=1 alpha=4 gauss=2x2 c=2.25 n=  5 unknowns=    39 nodal err 8.28e-03 (0 s)
+embedded k=1 alpha=4 gauss=2x2 c=2.25 n=  9 unknowns=   175 nodal err 1.53e-02 (0 s)
+embedded k=1 alpha=4 gauss=2x2 c=2.25 n= 17 unknowns=   735 nodal err 1.76e-02 (0 s)
+embedded k=1 alpha=4 gauss=2x2 c=2.25 n= 33 unknowns=  3007 nodal err 1.83e-02 (15 s)
+    orders: -0.89 -0.21 -0.05
+embedded k=1 alpha=4 gauss=2x2 c=3.00 n=  5 unknowns=    39 nodal err 8.22e-03 (0 s)
+embedded k=1 alpha=4 gauss=2x2 c=3.00 n=  9 unknowns=   175 nodal err 1.08e-02 (0 s)
+embedded k=1 alpha=4 gauss=2x2 c=3.00 n= 17 unknowns=   735 nodal err 1.29e-02 (0 s)
+embedded k=1 alpha=4 gauss=2x2 c=3.00 n= 33 unknowns=  3007 nodal err 1.36e-02 (15 s)
+    orders: -0.39 -0.26 -0.07
+full     k=4 alpha=6 gauss=6x6 c=1.25 n=  5 unknowns=   339 nodal err 4.53e-05 (0 s)
+full     k=4 alpha=6 gauss=6x6 c=1.25 n=  9 unknowns=  1147 nodal err 2.61e-06 (2 s)
+full     k=4 alpha=6 gauss=6x6 c=1.25 n= 17 unknowns=  4203 nodal err 1.65e-07 (8 s)
+    orders: 4.12 3.98
+full     k=4 alpha=6 gauss=6x6 c=1.75 n=  5 unknowns=   339 nodal err 3.96e-05 (1 s)
+full     k=4 alpha=6 gauss=6x6 c=1.75 n=  9 unknowns=  1147 nodal err 2.82e-06 (2 s)
+full     k=4 alpha=6 gauss=6x6 c=1.75 n= 17 unknowns=  4203 nodal err 1.95e-07 (10 s)
+    orders: 3.81 3.85
+full     k=4 alpha=6 gauss=6x6 c=2.25 n=  5 unknowns=   339 nodal err 2.50e-05 (1 s)
+full     k=4 alpha=6 gauss=6x6 c=2.25 n=  9 unknowns=  1147 nodal err 2.15e-06 (2 s)
+full     k=4 alpha=6 gauss=6x6 c=2.25 n= 17 unknowns=  4203 nodal err 1.56e-07 (12 s)
+    orders: 3.54 3.79
+full     k=4 alpha=6 gauss=6x6 c=1.75 n= 33 unknowns= 16075 nodal err 1.26e-08 (64 s)

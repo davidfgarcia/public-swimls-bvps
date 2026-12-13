@@ -1,0 +1,385 @@
+problem,grid,points,method,n,err_nodes
+robin,uniform,"symmetric (1/3, 2/3)",osc,9,0.013494666501989938
+robin,uniform,"symmetric (1/3, 2/3)",osc,17,0.0033708264924949827
+robin,uniform,"symmetric (1/3, 2/3)",osc,33,0.0008425236471807374
+robin,uniform,"symmetric (1/3, 2/3)",osc,65,0.00021069572827236982
+robin,uniform,"symmetric (1/3, 2/3)",osc,129,5.267386327001411e-05
+robin,uniform,"symmetric (1/3, 2/3)",osc,257,1.3168977951227845e-05
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=3,9,0.01349466650198905
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=3,17,0.0033708264924685594
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=3,33,0.0008425236472624498
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=3,65,0.00021069572918452906
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=3,129,5.2673863071062144e-05
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=3,257,1.3168970919963385e-05
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=4,9,0.00021766590696126187
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=4,17,1.1859198398411763e-05
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=4,33,7.134222987925654e-07
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=4,65,4.3614404643399496e-08
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=4,129,2.693261169639527e-09
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=4,257,1.6686058090797928e-10
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=5,9,6.053789976667723e-05
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=5,17,2.6759533428566407e-06
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=5,33,1.1069796795881715e-07
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=5,65,4.815515930456371e-09
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=5,129,2.4173796298043726e-10
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=5,257,2.5688340343776872e-11
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=6,9,3.884541750187598e-05
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=6,17,6.967903746213366e-07
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=6,33,1.131470572790505e-08
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=6,65,1.7943235786077594e-10
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=6,129,1.361710744163247e-11
+robin,uniform,"symmetric (1/3, 2/3)",hermite m=6,257,1.0213052625829278e-11
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=4,9,3.625995711187269e-05
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=4,17,2.25269754333679e-06
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=4,33,1.405798787379453e-07
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=4,65,8.780624893844902e-09
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=4,129,5.228474875274003e-10
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=4,257,7.462264139945773e-11
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=5,9,9.062632296708006e-05
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=5,17,5.645886809735323e-06
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=5,33,3.4717328056821373e-07
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=5,65,2.144954919236497e-08
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=5,129,1.3640814588988803e-09
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=5,257,1.5048073898071834e-10
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=6,9,1.3318243732296509e-06
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=6,17,2.1952104134470574e-08
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=6,33,3.46803696871234e-10
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=6,65,6.019185150307749e-12
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=6,129,2.276445698612406e-11
+robin,uniform,"symmetric (1/3, 2/3)",embedded m=6,257,1.8808732349384627e-11
+robin,uniform,"asymmetric (0.15, 0.55)",osc,9,0.016703238057443892
+robin,uniform,"asymmetric (0.15, 0.55)",osc,17,0.004087892192818021
+robin,uniform,"asymmetric (0.15, 0.55)",osc,33,0.0010103197191058122
+robin,uniform,"asymmetric (0.15, 0.55)",osc,65,0.00025108955620312123
+robin,uniform,"asymmetric (0.15, 0.55)",osc,129,6.259870003599843e-05
+robin,uniform,"asymmetric (0.15, 0.55)",osc,257,1.562726187831487e-05
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=3,9,0.012717131116001368
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=3,17,0.002644532967581603
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=3,33,0.000598889807845504
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=3,65,0.00014292594463416464
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=3,129,3.492983756414603e-05
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=3,257,8.636183137289422e-06
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=4,9,0.0029638224855290662
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=4,17,0.0004378882015545482
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=4,33,5.780423593582107e-05
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=4,65,7.372997301358097e-06
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=4,129,9.294418472638455e-07
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=4,257,1.1658368936906527e-07
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=5,9,0.00011347645913373228
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=5,17,5.884514001408547e-06
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=5,33,3.397534625859677e-07
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=5,65,2.0469622885599392e-08
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=5,129,1.260664406199652e-09
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=5,257,7.66900987159147e-11
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=6,9,0.00022913008270153412
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=6,17,9.134737015692451e-06
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=6,33,3.131942061251891e-07
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=6,65,1.0188991872439601e-08
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=6,129,3.202642595567795e-10
+robin,uniform,"asymmetric (0.15, 0.55)",hermite m=6,257,6.886224923619011e-11
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=4,9,0.007831953659826363
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=4,17,0.000987094808266864
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=4,33,0.00012361727311627213
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=4,65,1.5462540339905573e-05
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=4,129,1.933072118598389e-06
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=4,257,2.4166462275765355e-07
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=5,9,5.7988811676845664e-05
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=5,17,4.563711487381994e-06
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=5,33,3.084637217876107e-07
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=5,65,1.9907599346780103e-08
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=5,129,1.2491950251991568e-09
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=5,257,6.5598637633002e-11
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=6,9,3.845532906177063e-05
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=6,17,1.43683796327565e-06
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=6,33,4.815190446372242e-08
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=6,65,1.5537653386132888e-09
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=6,129,6.128253460246924e-11
+robin,uniform,"asymmetric (0.15, 0.55)",embedded m=6,257,5.793010515731112e-11
+robin,jittered,"symmetric (1/3, 2/3)",osc,9,0.020118000262234093
+robin,jittered,"symmetric (1/3, 2/3)",osc,17,0.0038651829621414446
+robin,jittered,"symmetric (1/3, 2/3)",osc,33,0.001010963796079789
+robin,jittered,"symmetric (1/3, 2/3)",osc,65,0.00026550037219053024
+robin,jittered,"symmetric (1/3, 2/3)",osc,129,6.185780002176955e-05
+robin,jittered,"symmetric (1/3, 2/3)",osc,257,1.5266248648115877e-05
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=3,9,0.0693301262477124
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=3,17,0.011637756817641787
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=3,33,0.00481961273338527
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=3,65,0.0009704673453485579
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=3,129,0.00021923257269321206
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=3,257,9.795776286192215e-05
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=4,9,0.009301939829121197
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=4,17,0.00039613260286541774
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=4,33,2.4838959622908163e-05
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=4,65,4.527147449362445e-06
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=4,129,4.889836855426211e-07
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=4,257,1.7170573851643667e-09
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=5,9,0.0001850511839981972
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=5,17,3.6193732403377865e-05
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=5,33,2.1756600878664045e-06
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=5,65,2.100468246002407e-07
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=5,129,3.0394342376283134e-08
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=5,257,5.983082917992988e-10
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=6,9,0.00039418839385385596
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=6,17,7.020293408155354e-06
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=6,33,2.0964207259055456e-07
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=6,65,1.6887879983329412e-09
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=6,129,6.966882626358029e-11
+robin,jittered,"symmetric (1/3, 2/3)",hermite m=6,257,4.6282977450573526e-12
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=4,9,0.008355149555728358
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=4,17,0.001990412362636418
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=4,33,1.5356135854016628e-06
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=4,65,4.0780400722972843e-07
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=4,129,1.6113191092514967e-07
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=4,257,1.2341994093389985e-09
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=5,9,0.0004484044366854789
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=5,17,2.5631942960790965e-05
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=5,33,8.123798198589327e-07
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=5,65,1.0632388525166903e-07
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=5,129,6.085891846030478e-09
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=5,257,4.407898490654816e-10
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=6,9,2.094104007066555e-05
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=6,17,1.2205289885436343e-06
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=6,33,2.2026013679621315e-08
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=6,65,9.289636837550574e-10
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=6,129,6.927347584451127e-12
+robin,jittered,"symmetric (1/3, 2/3)",embedded m=6,257,5.052624985069087e-13
+robin,jittered,"asymmetric (0.15, 0.55)",osc,9,0.025245261221575443
+robin,jittered,"asymmetric (0.15, 0.55)",osc,17,0.004688629948304324
+robin,jittered,"asymmetric (0.15, 0.55)",osc,33,0.0012150821753329488
+robin,jittered,"asymmetric (0.15, 0.55)",osc,65,0.0003166326580179568
+robin,jittered,"asymmetric (0.15, 0.55)",osc,129,7.355170010781009e-05
+robin,jittered,"asymmetric (0.15, 0.55)",osc,257,1.8119955661477505e-05
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=3,9,0.03555343378210413
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=3,17,0.0338842035179131
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=3,33,0.022431783638271918
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=3,65,0.3952713519950156
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=3,129,0.0011970326510459817
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=3,257,0.00023695165941339802
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=4,9,0.016536058666395625
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=4,17,0.0004235220251898042
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=4,33,0.00037706166492479376
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=4,65,4.688268773134219e-05
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=4,129,5.385537777957694e-06
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=4,257,6.991384646770626e-07
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=5,9,0.0006823117028664782
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=5,17,1.1021742323147343e-05
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=5,33,4.561712353190472e-06
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=5,65,0.00048242345501003925
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=5,129,2.2472124949768357e-07
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=5,257,6.980792832678162e-09
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=6,9,7.691613611759962e-05
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=6,17,1.0618146107699289e-05
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=6,33,5.154584730160394e-07
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=6,65,1.4723759544921222e-08
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=6,129,4.871105740988924e-10
+robin,jittered,"asymmetric (0.15, 0.55)",hermite m=6,257,2.2857271630982723e-11
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=4,9,0.013801587316489394
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=4,17,0.0002949320290597246
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=4,33,0.0005118838471336318
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=4,65,6.716199216327823e-05
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=4,129,7.855760459252181e-06
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=4,257,1.092923414436342e-06
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=5,9,0.0011986779136000658
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=5,17,4.938700024903486e-05
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=5,33,9.441065911608426e-06
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=5,65,5.96402276564767e-07
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=5,129,4.1399219274929067e-08
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=5,257,2.0902370945208304e-09
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=6,9,0.008109268100749523
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=6,17,4.994127053237207e-06
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=6,33,1.0260573330977962e-06
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=6,65,3.2088700141486015e-08
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=6,129,9.355649588371762e-10
+robin,jittered,"asymmetric (0.15, 0.55)",embedded m=6,257,4.7388260975847665e-11
+layer,uniform,"symmetric (1/3, 2/3)",osc,9,0.04215490150422341
+layer,uniform,"symmetric (1/3, 2/3)",osc,17,0.01874970735303494
+layer,uniform,"symmetric (1/3, 2/3)",osc,33,0.005274752580600284
+layer,uniform,"symmetric (1/3, 2/3)",osc,65,0.0012654916761780655
+layer,uniform,"symmetric (1/3, 2/3)",osc,129,0.0003130445017018868
+layer,uniform,"symmetric (1/3, 2/3)",osc,257,7.805314538389396e-05
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=3,9,0.04215490150422341
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=3,17,0.01874970735303516
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=3,33,0.005274752580600506
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=3,65,0.0012654916761771773
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=3,129,0.0003130445017058836
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=3,257,7.805314541187158e-05
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=4,9,0.005625512188946358
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=4,17,0.0023436511627398238
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=4,33,0.00039386921168427236
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=4,65,3.386804746630112e-05
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=4,129,2.3754091500460817e-06
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=4,257,1.832609086704906e-07
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=5,9,0.010149221762153937
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=5,17,0.001775290626569559
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=5,33,0.00013790928276924408
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=5,65,6.833918890114532e-06
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=5,129,3.9683999264461534e-07
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=5,257,2.4318311808713133e-08
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=6,9,0.011183408846626275
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=6,17,0.001722098299004493
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=6,33,0.00010336431940938251
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=6,65,3.1371362945176173e-06
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=6,129,5.8917921763601555e-08
+layer,uniform,"symmetric (1/3, 2/3)",hermite m=6,257,7.301275140036978e-10
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=4,9,0.013952787100798614
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=4,17,0.0019575393488456827
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=4,33,0.00014424315665573229
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=4,65,8.713876398669385e-06
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=4,129,5.399403201211683e-07
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=4,257,3.367343359705899e-08
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=5,9,0.016208130534415055
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=5,17,0.003358715712088012
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=5,33,0.000350787011046072
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=5,65,3.052359584587716e-05
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=5,129,2.066709397174904e-06
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=5,257,1.3190969105902894e-07
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=6,9,0.0036281776629167872
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=6,17,0.00032089128772627706
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=6,33,1.1519031240525557e-05
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=6,65,2.157797174273668e-07
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=6,129,4.78003903126023e-09
+layer,uniform,"symmetric (1/3, 2/3)",embedded m=6,257,9.09918806968335e-11
+layer,uniform,"asymmetric (0.15, 0.55)",osc,9,0.11991902465060467
+layer,uniform,"asymmetric (0.15, 0.55)",osc,17,0.038966498598675514
+layer,uniform,"asymmetric (0.15, 0.55)",osc,33,0.008558546550012203
+layer,uniform,"asymmetric (0.15, 0.55)",osc,65,0.0017706048063363955
+layer,uniform,"asymmetric (0.15, 0.55)",osc,129,0.0004039330331788715
+layer,uniform,"asymmetric (0.15, 0.55)",osc,257,9.656636023502863e-05
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=3,9,0.11318597098719574
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=3,17,0.024966237513428968
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=3,33,0.005801020797479017
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=3,65,0.0012341120047394405
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=3,129,0.000268422829775794
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=3,257,5.9808818539730524e-05
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=4,9,0.04625607694086242
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=4,17,0.011761827950199644
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=4,33,0.001977001682003099
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=4,65,0.00029933618092825576
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=4,129,3.931993852734905e-05
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=4,257,4.993294412614091e-06
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=5,9,0.018664854902220473
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=5,17,0.0027500919561612713
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=5,33,0.00035268090038531597
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=5,65,2.8079210533382692e-05
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=5,129,1.9758083429355366e-06
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=5,257,1.2677985217202092e-07
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=6,9,0.020384485420680276
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=6,17,0.0029573506103787173
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=6,33,0.00041548896205656494
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=6,65,2.808060845627125e-05
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=6,129,1.2253493576475094e-06
+layer,uniform,"asymmetric (0.15, 0.55)",hermite m=6,257,4.2469108563203406e-08
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=4,9,0.07810828305457174
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=4,17,0.025792338702955275
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=4,33,0.004526311186849874
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=4,65,0.0006907995849521065
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=4,129,8.704933800385284e-05
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=4,257,1.0713003098850038e-05
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=5,9,0.04839775503467625
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=5,17,0.004302357959351744
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=5,33,0.00047830194674280957
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=5,65,3.1304638609119806e-05
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=5,129,1.988655557561003e-06
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=5,257,1.29189563047305e-07
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=6,9,0.011376711656045368
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=6,17,0.0014009926595981437
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=6,33,0.00011311065383168284
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=6,65,5.24788221500927e-06
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=6,129,1.9608568679885252e-07
+layer,uniform,"asymmetric (0.15, 0.55)",embedded m=6,257,6.477639979962646e-09
+layer,jittered,"symmetric (1/3, 2/3)",osc,9,0.04575004495520352
+layer,jittered,"symmetric (1/3, 2/3)",osc,17,0.022673888001402687
+layer,jittered,"symmetric (1/3, 2/3)",osc,33,0.006758728838534012
+layer,jittered,"symmetric (1/3, 2/3)",osc,65,0.002033987042607599
+layer,jittered,"symmetric (1/3, 2/3)",osc,129,0.00039464374294007065
+layer,jittered,"symmetric (1/3, 2/3)",osc,257,9.328294097743495e-05
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=3,9,0.16167801322144915
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=3,17,0.3587548785300343
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=3,33,0.017296612339404827
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=3,65,0.008801923977210802
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=3,129,0.017358021331755902
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=3,257,0.0005037909141412111
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=4,9,0.028757262274420325
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=4,17,0.010088762074798363
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=4,33,0.0032061677537462696
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=4,65,0.0012640852342149511
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=4,129,5.816413034254175e-05
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=4,257,7.414565568464315e-06
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=5,9,0.014321854985671956
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=5,17,0.00488315072671941
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=5,33,0.0013254978696128905
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=5,65,0.00043037707584492324
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=5,129,1.3197396835695763e-05
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=5,257,1.692380697582152e-06
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=6,9,0.010950204831101318
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=6,17,0.004414599247665518
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=6,33,0.03963513730347945
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=6,65,0.0001788260951356424
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=6,129,1.90876794237127e-06
+layer,jittered,"symmetric (1/3, 2/3)",hermite m=6,257,6.420749609770127e-08
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=4,9,4.2509537408289875
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=4,17,2.750908426456448
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=4,33,0.0041287334709237955
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=4,65,0.0004821193499560117
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=4,129,3.008493058409556e-05
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=4,257,9.037400283684605e-07
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=5,9,0.028024842114504622
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=5,17,0.005133428887754032
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=5,33,0.007662338667618451
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=5,65,0.0001671946884278519
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=5,129,1.06247323052866e-05
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=5,257,6.322054348917305e-07
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=6,9,0.02357723169199888
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=6,17,0.003993910217833685
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=6,33,0.00044072522540794523
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=6,65,1.9897033294857813e-05
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=6,129,2.441886128856652e-07
+layer,jittered,"symmetric (1/3, 2/3)",embedded m=6,257,2.05213490644951e-09
+layer,jittered,"asymmetric (0.15, 0.55)",osc,9,0.13211500928617526
+layer,jittered,"asymmetric (0.15, 0.55)",osc,17,0.05373890842251394
+layer,jittered,"asymmetric (0.15, 0.55)",osc,33,0.009352709279812021
+layer,jittered,"asymmetric (0.15, 0.55)",osc,65,0.001953355910563337
+layer,jittered,"asymmetric (0.15, 0.55)",osc,129,0.0005176656904337662
+layer,jittered,"asymmetric (0.15, 0.55)",osc,257,0.00010727232502860673
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=3,9,0.14422258234870877
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=3,17,0.07399075752453221
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=3,33,0.03985462235094639
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=3,65,0.02720804431875501
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=3,129,0.005947931686006935
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=3,257,0.005127154522338945
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=4,9,0.03325773187291736
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=4,17,1.0856680970165191
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=4,33,0.006491879952695068
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=4,65,0.0015128781608053088
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=4,129,0.0002449546172296202
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=4,257,3.5944778694840807e-05
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=5,9,0.029228844779003227
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=5,17,0.018532243079808053
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=5,33,0.005267944230401889
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=5,65,0.001194446286455264
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=5,129,6.80886792581159e-05
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=5,257,5.147131800609106e-06
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=6,9,0.019818053267228297
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=6,17,0.0028986672402777636
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=6,33,0.00045808363292110243
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=6,65,5.264862536757953e-05
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=6,129,1.9311568499658094e-05
+layer,jittered,"asymmetric (0.15, 0.55)",hermite m=6,257,9.24866661033974e-08
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=4,9,0.07212161433146036
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=4,17,0.08379900778811
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=4,33,0.3998135325153891
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=4,65,0.005714902805439459
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=4,129,0.0005510669205399665
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=4,257,4.756978961650837e-05
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=5,9,2.076481494018158
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=5,17,0.038798585354433146
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=5,33,0.011029827156429417
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=5,65,0.0008400072147884963
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=5,129,4.0663991627054585e-05
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=5,257,3.007384376418898e-06
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=6,9,1.1827450097289518
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=6,17,0.06536938029385564
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=6,33,0.009316952298949355
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=6,65,0.0002486856941927851
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=6,129,5.371501304085591e-06
+layer,jittered,"asymmetric (0.15, 0.55)",embedded m=6,257,1.6235048361235016e-07

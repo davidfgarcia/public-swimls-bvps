@@ -1,0 +1,384 @@
+robin  m=4 embedded single c        c=1.25 n=    9: L2 5.39e-05 nodes 7.29e-05  nnz/row   5.3 grown 1.00  time   0.0079 s
+robin  m=4 embedded single c        c=1.25 n=   17: L2 3.34e-06 nodes 4.54e-06  nnz/row   5.6 grown 1.00  time   0.0102 s
+robin  m=4 embedded single c        c=1.25 n=   33: L2 2.08e-07 nodes 2.84e-07  nnz/row   5.8 grown 1.00  time   0.0217 s
+robin  m=4 embedded single c        c=1.25 n=   65: L2 1.30e-08 nodes 1.78e-08  nnz/row   5.9 grown 1.00  time   0.0446 s
+robin  m=4 embedded single c        c=1.25 n=  129: L2 8.01e-10 nodes 1.08e-09  nnz/row   6.0 grown 1.00  time   0.0626 s
+robin  m=4 embedded single c        c=1.25 n=  257: L2 8.94e-11 nodes 1.43e-10  nnz/row   6.0 grown 1.00  time   0.1210 s
+robin  m=4 embedded single c        c=1.25 n=  513: L2 2.36e-10 nodes 2.57e-10  nnz/row   6.0 grown 1.00  time   0.3409 s
+robin  m=4 embedded single c        c=1.25 n= 1025: L2 3.26e-10 nodes 3.61e-10  nnz/row   6.0 grown 1.00  time   0.6722 s
+robin  m=4 embedded rule, single c  c=1.25 n=    9: L2 7.25e-05 nodes 1.44e-04  nnz/row   5.6 grown 1.52  time   0.0083 s
+robin  m=4 embedded rule, single c  c=1.25 n=   17: L2 4.01e-06 nodes 7.86e-06  nnz/row   5.8 grown 1.52  time   0.0103 s
+robin  m=4 embedded rule, single c  c=1.25 n=   33: L2 2.33e-07 nodes 4.45e-07  nnz/row   5.9 grown 1.52  time   0.0228 s
+robin  m=4 embedded rule, single c  c=1.25 n=   65: L2 1.40e-08 nodes 2.62e-08  nnz/row   5.9 grown 1.52  time   0.0522 s
+robin  m=4 embedded rule, single c  c=1.25 n=  129: L2 8.63e-10 nodes 1.62e-09  nnz/row   6.0 grown 1.52  time   0.0642 s
+robin  m=4 embedded rule, single c  c=1.25 n=  257: L2 1.11e-10 nodes 1.76e-10  nnz/row   6.0 grown 1.52  time   0.1329 s
+robin  m=4 embedded rule, single c  c=1.25 n=  513: L2 2.37e-10 nodes 2.59e-10  nnz/row   6.0 grown 1.52  time   0.2507 s
+robin  m=4 embedded rule, single c  c=1.25 n= 1025: L2 3.22e-10 nodes 3.56e-10  nnz/row   6.0 grown 1.52  time   0.5487 s
+robin  m=4 hermite  single c        c=2.00 n=    9: L2 1.77e-04 nodes 3.13e-04  nnz/row   6.9 grown 1.00  time   0.0062 s
+robin  m=4 hermite  single c        c=2.00 n=   17: L2 9.75e-06 nodes 1.79e-05  nnz/row   7.4 grown 1.00  time   0.0095 s
+robin  m=4 hermite  single c        c=2.00 n=   33: L2 5.48e-07 nodes 1.02e-06  nnz/row   7.7 grown 1.00  time   0.0171 s
+robin  m=4 hermite  single c        c=2.00 n=   65: L2 3.20e-08 nodes 6.02e-08  nnz/row   7.8 grown 1.00  time   0.0326 s
+robin  m=4 hermite  single c        c=2.00 n=  129: L2 1.93e-09 nodes 3.64e-09  nnz/row   7.9 grown 1.00  time   0.0726 s
+robin  m=4 hermite  single c        c=2.00 n=  257: L2 1.26e-10 nodes 2.28e-10  nnz/row   8.0 grown 1.00  time   0.1642 s
+robin  m=4 hermite  single c        c=2.00 n=  513: L2 1.41e-10 nodes 1.58e-10  nnz/row   8.0 grown 1.00  time   0.2965 s
+robin  m=4 hermite  single c        c=2.00 n= 1025: L2 2.57e-10 nodes 3.46e-10  nnz/row   8.0 grown 1.00  time   0.5929 s
+robin  m=4 hermite  rule, c_int     c=1.75 n=    9: L2 3.97e-04 nodes 6.33e-04  nnz/row   7.3 grown 1.75  time   0.0130 s
+robin  m=4 hermite  rule, c_int     c=1.75 n=   17: L2 1.92e-05 nodes 2.79e-05  nnz/row   7.6 grown 1.75  time   0.0224 s
+robin  m=4 hermite  rule, c_int     c=1.75 n=   33: L2 9.37e-07 nodes 1.21e-06  nnz/row   7.8 grown 1.75  time   0.0418 s
+robin  m=4 hermite  rule, c_int     c=1.75 n=   65: L2 4.92e-08 nodes 5.68e-08  nnz/row   7.9 grown 1.75  time   0.0555 s
+robin  m=4 hermite  rule, c_int     c=1.75 n=  129: L2 2.77e-09 nodes 3.05e-09  nnz/row   8.0 grown 1.75  time   0.1101 s
+robin  m=4 hermite  rule, c_int     c=1.75 n=  257: L2 1.75e-10 nodes 1.94e-10  nnz/row   8.0 grown 1.75  time   0.2382 s
+robin  m=4 hermite  rule, c_int     c=1.75 n=  513: L2 1.07e-11 nodes 1.45e-11  nnz/row   8.0 grown 1.75  time   0.4818 s
+robin  m=4 hermite  rule, c_int     c=1.75 n= 1025: L2 6.69e-10 nodes 7.70e-10  nnz/row   8.0 grown 1.75  time   0.9499 s
+robin  m=4 hermite  rule, c_int     c=1.75 n= 2049: L2 2.76e-09 nodes 3.05e-09  nnz/row   8.0 grown 1.75  time   2.4492 s
+robin  m=4 hermite  rule, single c  c=2.00 n=    9: L2 2.04e-04 nodes 3.20e-04  nnz/row   7.3 grown 1.52  time   0.0061 s
+robin  m=4 hermite  rule, single c  c=2.00 n=   17: L2 9.66e-06 nodes 1.19e-05  nnz/row   7.6 grown 1.52  time   0.0114 s
+robin  m=4 hermite  rule, single c  c=2.00 n=   33: L2 4.74e-07 nodes 5.84e-07  nnz/row   7.8 grown 1.52  time   0.0174 s
+robin  m=4 hermite  rule, single c  c=2.00 n=   65: L2 2.56e-08 nodes 3.44e-08  nnz/row   7.9 grown 1.52  time   0.0346 s
+robin  m=4 hermite  rule, single c  c=2.00 n=  129: L2 1.47e-09 nodes 2.08e-09  nnz/row   8.0 grown 1.52  time   0.0726 s
+robin  m=4 hermite  rule, single c  c=2.00 n=  257: L2 7.99e-11 nodes 1.18e-10  nnz/row   8.0 grown 1.52  time   0.1297 s
+robin  m=4 hermite  rule, single c  c=2.00 n=  513: L2 1.33e-10 nodes 1.52e-10  nnz/row   8.0 grown 1.52  time   0.2407 s
+robin  m=4 hermite  rule, single c  c=2.00 n= 1025: L2 2.60e-10 nodes 3.49e-10  nnz/row   8.0 grown 1.52  time   0.5575 s
+robin  m=6 embedded single c        c=2.00 n=    9: L2 1.67e-06 nodes 2.30e-06  nnz/row   6.9 grown 1.00  time   0.0055 s
+robin  m=6 embedded single c        c=2.00 n=   17: L2 3.14e-08 nodes 4.28e-08  nnz/row   7.4 grown 1.00  time   0.0096 s
+robin  m=6 embedded single c        c=2.00 n=   33: L2 5.33e-10 nodes 7.23e-10  nnz/row   7.7 grown 1.00  time   0.0171 s
+robin  m=6 embedded single c        c=2.00 n=   65: L2 8.33e-12 nodes 1.13e-11  nnz/row   7.8 grown 1.00  time   0.0353 s
+robin  m=6 embedded single c        c=2.00 n=  129: L2 1.59e-12 nodes 1.83e-12  nnz/row   7.9 grown 1.00  time   0.0660 s
+robin  m=6 embedded single c        c=2.00 n=  257: L2 5.76e-12 nodes 6.37e-12  nnz/row   8.0 grown 1.00  time   0.1295 s
+robin  m=6 embedded single c        c=2.00 n=  513: L2 8.44e-12 nodes 9.36e-12  nnz/row   8.0 grown 1.00  time   0.3382 s
+robin  m=6 embedded rule, c_int     c=1.75 n=    9: L2 4.60e-06 nodes 8.27e-06  nnz/row   7.3 grown 1.75  time   0.0122 s
+robin  m=6 embedded rule, c_int     c=1.75 n=   17: L2 6.75e-08 nodes 1.31e-07  nnz/row   7.6 grown 1.75  time   0.0191 s
+robin  m=6 embedded rule, c_int     c=1.75 n=   33: L2 9.70e-10 nodes 1.99e-09  nnz/row   7.8 grown 1.75  time   0.0340 s
+robin  m=6 embedded rule, c_int     c=1.75 n=   65: L2 1.32e-11 nodes 2.93e-11  nnz/row   7.9 grown 1.75  time   0.0669 s
+robin  m=6 embedded rule, c_int     c=1.75 n=  129: L2 5.57e-12 nodes 6.30e-12  nnz/row   8.0 grown 1.75  time   0.1683 s
+robin  m=6 embedded rule, c_int     c=1.75 n=  257: L2 7.33e-12 nodes 8.83e-12  nnz/row   8.0 grown 1.75  time   0.2616 s
+robin  m=6 embedded rule, c_int     c=1.75 n=  513: L2 1.19e-11 nodes 1.50e-11  nnz/row   8.0 grown 1.75  time   0.6545 s
+robin  m=6 embedded rule, single c  c=2.00 n=    9: L2 2.43e-06 nodes 5.07e-06  nnz/row   7.3 grown 1.52  time   0.0079 s
+robin  m=6 embedded rule, single c  c=2.00 n=   17: L2 3.41e-08 nodes 7.89e-08  nnz/row   7.6 grown 1.52  time   0.0123 s
+robin  m=6 embedded rule, single c  c=2.00 n=   33: L2 4.84e-10 nodes 1.20e-09  nnz/row   7.8 grown 1.52  time   0.0206 s
+robin  m=6 embedded rule, single c  c=2.00 n=   65: L2 7.40e-12 nodes 1.88e-11  nnz/row   7.9 grown 1.52  time   0.0350 s
+robin  m=6 embedded rule, single c  c=2.00 n=  129: L2 1.37e-12 nodes 1.63e-12  nnz/row   8.0 grown 1.52  time   0.0672 s
+robin  m=6 embedded rule, single c  c=2.00 n=  257: L2 5.20e-12 nodes 5.78e-12  nnz/row   8.0 grown 1.52  time   0.1414 s
+robin  m=6 embedded rule, single c  c=2.00 n=  513: L2 8.87e-12 nodes 9.86e-12  nnz/row   8.0 grown 1.52  time   0.2950 s
+robin  m=6 hermite  single c        c=3.00 n=    9: L2 1.23e-05 nodes 1.70e-05  nnz/row   9.6 grown 1.00  time   0.0049 s
+robin  m=6 hermite  single c        c=3.00 n=   17: L2 2.28e-07 nodes 3.27e-07  nnz/row  10.7 grown 1.00  time   0.0097 s
+robin  m=6 hermite  single c        c=3.00 n=   33: L2 3.56e-09 nodes 5.27e-09  nnz/row  11.3 grown 1.00  time   0.0167 s
+robin  m=6 hermite  single c        c=3.00 n=   65: L2 5.61e-11 nodes 8.37e-11  nnz/row  11.7 grown 1.00  time   0.0652 s
+robin  m=6 hermite  single c        c=3.00 n=  129: L2 1.94e-11 nodes 2.19e-11  nnz/row  11.8 grown 1.00  time   0.1251 s
+robin  m=6 hermite  single c        c=3.00 n=  257: L2 1.05e-10 nodes 1.17e-10  nnz/row  11.9 grown 1.00  time   0.1333 s
+robin  m=6 hermite  single c        c=3.00 n=  513: L2 4.23e-10 nodes 4.70e-10  nnz/row  12.0 grown 1.00  time   0.2560 s
+robin  m=6 hermite  rule, c_int     c=2.50 n=    9: L2 4.65e-04 nodes 6.99e-04  nnz/row  10.9 grown 2.01  time   0.0201 s
+robin  m=6 hermite  rule, c_int     c=2.50 n=   17: L2 9.41e-06 nodes 1.33e-05  nnz/row  11.4 grown 2.01  time   0.0209 s
+robin  m=6 hermite  rule, c_int     c=2.50 n=   33: L2 1.52e-07 nodes 2.11e-07  nnz/row  11.7 grown 2.01  time   0.0374 s
+robin  m=6 hermite  rule, c_int     c=2.50 n=   65: L2 2.35e-09 nodes 3.25e-09  nnz/row  11.8 grown 2.01  time   0.0648 s
+robin  m=6 hermite  rule, c_int     c=2.50 n=  129: L2 3.28e-11 nodes 4.78e-11  nnz/row  11.9 grown 2.01  time   0.1194 s
+robin  m=6 hermite  rule, c_int     c=2.50 n=  257: L2 5.13e-11 nodes 5.76e-11  nnz/row  12.0 grown 2.01  time   0.2623 s
+robin  m=6 hermite  rule, c_int     c=2.50 n=  513: L2 2.80e-11 nodes 3.51e-11  nnz/row  12.0 grown 2.01  time   0.5017 s
+robin  m=6 hermite  rule, single c  c=3.00 n=    9: L2 1.25e-04 nodes 1.71e-04  nnz/row  10.9 grown 1.75  time   0.0093 s
+robin  m=6 hermite  rule, single c  c=3.00 n=   17: L2 2.52e-06 nodes 3.42e-06  nnz/row  11.4 grown 1.75  time   0.0133 s
+robin  m=6 hermite  rule, single c  c=3.00 n=   33: L2 4.03e-08 nodes 5.52e-08  nnz/row  11.7 grown 1.75  time   0.0209 s
+robin  m=6 hermite  rule, single c  c=3.00 n=   65: L2 6.22e-10 nodes 8.56e-10  nnz/row  11.8 grown 1.75  time   0.0358 s
+robin  m=6 hermite  rule, single c  c=3.00 n=  129: L2 2.78e-11 nodes 3.11e-11  nnz/row  11.9 grown 1.75  time   0.0669 s
+robin  m=6 hermite  rule, single c  c=3.00 n=  257: L2 1.06e-10 nodes 1.17e-10  nnz/row  12.0 grown 1.75  time   0.1282 s
+robin  m=6 hermite  rule, single c  c=3.00 n=  513: L2 4.23e-10 nodes 4.70e-10  nnz/row  12.0 grown 1.75  time   0.2452 s
+layer eps=1e-3 m=4 embedded single c        c=1.25 n=    9: L2 2.77e-02 nodes 1.43e-02  nnz/row   5.2 grown 1.00  time   0.0052 s
+layer eps=1e-3 m=4 embedded single c        c=1.25 n=   17: L2 2.56e-03 nodes 4.27e-03  nnz/row   5.6 grown 1.00  time   0.0087 s
+layer eps=1e-3 m=4 embedded single c        c=1.25 n=   33: L2 1.62e-04 nodes 4.15e-04  nnz/row   5.8 grown 1.00  time   0.0164 s
+layer eps=1e-3 m=4 embedded single c        c=1.25 n=   65: L2 9.66e-06 nodes 2.71e-05  nnz/row   5.9 grown 1.00  time   0.0308 s
+layer eps=1e-3 m=4 embedded single c        c=1.25 n=  129: L2 5.93e-07 nodes 1.72e-06  nnz/row   5.9 grown 1.00  time   0.0699 s
+layer eps=1e-3 m=4 embedded single c        c=1.25 n=  257: L2 3.68e-08 nodes 1.08e-07  nnz/row   6.0 grown 1.00  time   0.1268 s
+layer eps=1e-3 m=4 embedded single c        c=1.25 n=  513: L2 2.30e-09 nodes 6.72e-09  nnz/row   6.0 grown 1.00  time   0.2920 s
+layer eps=1e-3 m=4 embedded single c        c=1.25 n= 1025: L2 1.43e-10 nodes 4.21e-10  nnz/row   6.0 grown 1.00  time   0.4851 s
+layer eps=1e-3 m=4 embedded single c        c=1.25 n= 2049: L2 8.03e-12 nodes 2.80e-11  nnz/row   6.0 grown 1.00  time   1.4092 s
+layer eps=1e-3 m=4 embedded single c        c=1.25 n= 4097: L2 2.71e-11 nodes 5.33e-11  nnz/row   6.0 grown 1.00  time   2.3987 s
+layer eps=1e-3 m=4 embedded single c        c=1.25 n= 8193: L2 1.07e-10 nodes 2.60e-10  nnz/row   6.0 grown 1.00  time   4.8638 s
+layer eps=1e-3 m=4 embedded rule, single c  c=1.25 n=    9: L2 2.89e-02 nodes 1.43e-02  nnz/row   5.4 grown 1.52  time   0.0062 s
+layer eps=1e-3 m=4 embedded rule, single c  c=1.25 n=   17: L2 2.72e-03 nodes 4.28e-03  nnz/row   5.7 grown 1.52  time   0.0099 s
+layer eps=1e-3 m=4 embedded rule, single c  c=1.25 n=   33: L2 1.68e-04 nodes 4.18e-04  nnz/row   5.8 grown 1.52  time   0.0176 s
+layer eps=1e-3 m=4 embedded rule, single c  c=1.25 n=   65: L2 9.81e-06 nodes 2.73e-05  nnz/row   5.9 grown 1.52  time   0.0352 s
+layer eps=1e-3 m=4 embedded rule, single c  c=1.25 n=  129: L2 5.96e-07 nodes 1.72e-06  nnz/row   6.0 grown 1.52  time   0.0738 s
+layer eps=1e-3 m=4 embedded rule, single c  c=1.25 n=  257: L2 3.70e-08 nodes 1.08e-07  nnz/row   6.0 grown 1.52  time   0.1330 s
+layer eps=1e-3 m=4 embedded rule, single c  c=1.25 n=  513: L2 2.30e-09 nodes 6.73e-09  nnz/row   6.0 grown 1.52  time   0.2407 s
+layer eps=1e-3 m=4 embedded rule, single c  c=1.25 n= 1025: L2 1.43e-10 nodes 4.21e-10  nnz/row   6.0 grown 1.52  time   0.5936 s
+layer eps=1e-3 m=4 embedded rule, single c  c=1.25 n= 2049: L2 8.02e-12 nodes 2.80e-11  nnz/row   6.0 grown 1.52  time   1.2162 s
+layer eps=1e-3 m=4 embedded rule, single c  c=1.25 n= 4097: L2 2.71e-11 nodes 5.33e-11  nnz/row   6.0 grown 1.52  time   2.3780 s
+layer eps=1e-3 m=4 embedded rule, single c  c=1.25 n= 8193: L2 1.07e-10 nodes 2.60e-10  nnz/row   6.0 grown 1.52  time   4.9623 s
+layer eps=1e-3 m=4 hermite  single c        c=2.00 n=    9: L2 1.41e-02 nodes 1.24e-02  nnz/row   6.8 grown 1.00  time   0.0046 s
+layer eps=1e-3 m=4 hermite  single c        c=2.00 n=   17: L2 2.50e-03 nodes 5.84e-03  nnz/row   7.4 grown 1.00  time   0.0082 s
+layer eps=1e-3 m=4 hermite  single c        c=2.00 n=   33: L2 2.31e-04 nodes 8.93e-04  nnz/row   7.7 grown 1.00  time   0.0156 s
+layer eps=1e-3 m=4 hermite  single c        c=2.00 n=   65: L2 1.27e-05 nodes 6.73e-05  nnz/row   7.8 grown 1.00  time   0.0291 s
+layer eps=1e-3 m=4 hermite  single c        c=2.00 n=  129: L2 5.94e-07 nodes 3.35e-06  nnz/row   7.9 grown 1.00  time   0.0858 s
+layer eps=1e-3 m=4 hermite  single c        c=2.00 n=  257: L2 3.77e-08 nodes 1.33e-07  nnz/row   8.0 grown 1.00  time   0.1175 s
+layer eps=1e-3 m=4 hermite  single c        c=2.00 n=  513: L2 2.75e-09 nodes 8.00e-09  nnz/row   8.0 grown 1.00  time   0.2468 s
+layer eps=1e-3 m=4 hermite  single c        c=2.00 n= 1025: L2 1.91e-10 nodes 5.60e-10  nnz/row   8.0 grown 1.00  time   0.5115 s
+layer eps=1e-3 m=4 hermite  single c        c=2.00 n= 2049: L2 1.16e-11 nodes 3.62e-11  nnz/row   8.0 grown 1.00  time   1.3659 s
+layer eps=1e-3 m=4 hermite  single c        c=2.00 n= 4097: L2 2.64e-11 nodes 5.40e-11  nnz/row   8.0 grown 1.00  time   2.1028 s
+layer eps=1e-3 m=4 hermite  single c        c=2.00 n= 8193: L2 6.79e-11 nodes 2.24e-10  nnz/row   8.0 grown 1.00  time   4.6997 s
+layer eps=1e-3 m=4 hermite  rule, c_int     c=1.75 n=    9: L2 7.97e-03 nodes 3.63e-03  nnz/row   7.2 grown 1.75  time   0.0100 s
+layer eps=1e-3 m=4 hermite  rule, c_int     c=1.75 n=   17: L2 8.03e-04 nodes 1.59e-03  nnz/row   7.6 grown 1.75  time   0.0179 s
+layer eps=1e-3 m=4 hermite  rule, c_int     c=1.75 n=   33: L2 9.43e-05 nodes 2.85e-04  nnz/row   7.8 grown 1.75  time   0.0333 s
+layer eps=1e-3 m=4 hermite  rule, c_int     c=1.75 n=   65: L2 1.02e-05 nodes 2.94e-05  nnz/row   7.9 grown 1.75  time   0.0605 s
+layer eps=1e-3 m=4 hermite  rule, c_int     c=1.75 n=  129: L2 7.85e-07 nodes 2.29e-06  nnz/row   7.9 grown 1.75  time   0.1401 s
+layer eps=1e-3 m=4 hermite  rule, c_int     c=1.75 n=  257: L2 5.21e-08 nodes 1.52e-07  nnz/row   8.0 grown 1.75  time   0.2925 s
+layer eps=1e-3 m=4 hermite  rule, c_int     c=1.75 n=  513: L2 3.30e-09 nodes 9.64e-09  nnz/row   8.0 grown 1.75  time   0.4804 s
+layer eps=1e-3 m=4 hermite  rule, c_int     c=1.75 n= 1025: L2 2.06e-10 nodes 6.03e-10  nnz/row   8.0 grown 1.75  time   1.0862 s
+layer eps=1e-3 m=4 hermite  rule, c_int     c=1.75 n= 2049: L2 1.40e-11 nodes 4.03e-11  nnz/row   8.0 grown 1.75  time   2.1899 s
+layer eps=1e-3 m=4 hermite  rule, c_int     c=1.75 n= 4097: L2 1.19e-11 nodes 3.56e-11  nnz/row   8.0 grown 1.75  time   4.9805 s
+layer eps=1e-3 m=4 hermite  rule, c_int     c=1.75 n= 8193: L2 1.10e-10 nodes 1.78e-10  nnz/row   8.0 grown 1.75  time  10.7874 s
+layer eps=1e-3 m=4 hermite  rule, single c  c=2.00 n=    9: L2 9.73e-03 nodes 7.24e-03  nnz/row   7.2 grown 1.52  time   0.0073 s
+layer eps=1e-3 m=4 hermite  rule, single c  c=2.00 n=   17: L2 1.35e-03 nodes 2.95e-03  nnz/row   7.6 grown 1.52  time   0.0104 s
+layer eps=1e-3 m=4 hermite  rule, single c  c=2.00 n=   33: L2 1.06e-04 nodes 3.68e-04  nnz/row   7.8 grown 1.52  time   0.0257 s
+layer eps=1e-3 m=4 hermite  rule, single c  c=2.00 n=   65: L2 7.38e-06 nodes 2.30e-05  nnz/row   7.9 grown 1.52  time   0.0421 s
+layer eps=1e-3 m=4 hermite  rule, single c  c=2.00 n=  129: L2 5.94e-07 nodes 1.72e-06  nnz/row   7.9 grown 1.52  time   0.0655 s
+layer eps=1e-3 m=4 hermite  rule, single c  c=2.00 n=  257: L2 4.48e-08 nodes 1.31e-07  nnz/row   8.0 grown 1.52  time   0.1163 s
+layer eps=1e-3 m=4 hermite  rule, single c  c=2.00 n=  513: L2 3.11e-09 nodes 9.10e-09  nnz/row   8.0 grown 1.52  time   0.2356 s
+layer eps=1e-3 m=4 hermite  rule, single c  c=2.00 n= 1025: L2 2.04e-10 nodes 5.99e-10  nnz/row   8.0 grown 1.52  time   0.4894 s
+layer eps=1e-3 m=4 hermite  rule, single c  c=2.00 n= 2049: L2 1.20e-11 nodes 3.75e-11  nnz/row   8.0 grown 1.52  time   0.9568 s
+layer eps=1e-3 m=4 hermite  rule, single c  c=2.00 n= 4097: L2 2.63e-11 nodes 5.32e-11  nnz/row   8.0 grown 1.52  time   2.8527 s
+layer eps=1e-3 m=4 hermite  rule, single c  c=2.00 n= 8193: L2 6.81e-11 nodes 2.25e-10  nnz/row   8.0 grown 1.52  time   5.1623 s
+layer eps=1e-3 m=6 embedded single c        c=2.00 n=    9: L2 1.08e-02 nodes 7.71e-03  nnz/row   6.8 grown 1.00  time   0.0060 s
+layer eps=1e-3 m=6 embedded single c        c=2.00 n=   17: L2 5.97e-04 nodes 1.33e-03  nnz/row   7.4 grown 1.00  time   0.0092 s
+layer eps=1e-3 m=6 embedded single c        c=2.00 n=   33: L2 1.63e-05 nodes 6.09e-05  nnz/row   7.7 grown 1.00  time   0.0175 s
+layer eps=1e-3 m=6 embedded single c        c=2.00 n=   65: L2 2.65e-07 nodes 1.21e-06  nnz/row   7.8 grown 1.00  time   0.0362 s
+layer eps=1e-3 m=6 embedded single c        c=2.00 n=  129: L2 4.25e-09 nodes 1.52e-08  nnz/row   7.9 grown 1.00  time   0.0688 s
+layer eps=1e-3 m=6 embedded single c        c=2.00 n=  257: L2 7.87e-11 nodes 2.26e-10  nnz/row   8.0 grown 1.00  time   0.1282 s
+layer eps=1e-3 m=6 embedded single c        c=2.00 n=  513: L2 1.40e-12 nodes 4.12e-12  nnz/row   8.0 grown 1.00  time   0.2460 s
+layer eps=1e-3 m=6 embedded single c        c=2.00 n= 1025: L2 5.56e-13 nodes 9.18e-13  nnz/row   8.0 grown 1.00  time   0.5109 s
+layer eps=1e-3 m=6 embedded single c        c=2.00 n= 2049: L2 2.53e-12 nodes 4.54e-12  nnz/row   8.0 grown 1.00  time   1.2653 s
+layer eps=1e-3 m=6 embedded single c        c=2.00 n= 4097: L2 7.06e-12 nodes 1.57e-11  nnz/row   8.0 grown 1.00  time   2.5942 s
+layer eps=1e-3 m=6 embedded rule, c_int     c=1.75 n=    9: L2 1.30e-02 nodes 1.36e-02  nnz/row   7.2 grown 1.75  time   0.0107 s
+layer eps=1e-3 m=6 embedded rule, c_int     c=1.75 n=   17: L2 9.36e-04 nodes 2.43e-03  nnz/row   7.6 grown 1.75  time   0.0253 s
+layer eps=1e-3 m=6 embedded rule, c_int     c=1.75 n=   33: L2 3.01e-05 nodes 1.21e-04  nnz/row   7.8 grown 1.75  time   0.0326 s
+layer eps=1e-3 m=6 embedded rule, c_int     c=1.75 n=   65: L2 4.85e-07 nodes 2.58e-06  nnz/row   7.9 grown 1.75  time   0.0800 s
+layer eps=1e-3 m=6 embedded rule, c_int     c=1.75 n=  129: L2 5.42e-09 nodes 3.40e-08  nnz/row   7.9 grown 1.75  time   0.1436 s
+layer eps=1e-3 m=6 embedded rule, c_int     c=1.75 n=  257: L2 6.98e-11 nodes 3.46e-10  nnz/row   8.0 grown 1.75  time   0.2574 s
+layer eps=1e-3 m=6 embedded rule, c_int     c=1.75 n=  513: L2 1.20e-12 nodes 3.52e-12  nnz/row   8.0 grown 1.75  time   0.6872 s
+layer eps=1e-3 m=6 embedded rule, c_int     c=1.75 n= 1025: L2 2.78e-13 nodes 7.39e-13  nnz/row   8.0 grown 1.75  time   1.1947 s
+layer eps=1e-3 m=6 embedded rule, c_int     c=1.75 n= 2049: L2 6.78e-13 nodes 1.78e-12  nnz/row   8.0 grown 1.75  time   2.1261 s
+layer eps=1e-3 m=6 embedded rule, c_int     c=1.75 n= 4097: L2 2.90e-12 nodes 9.35e-12  nnz/row   8.0 grown 1.75  time   4.5083 s
+layer eps=1e-3 m=6 embedded rule, single c  c=2.00 n=    9: L2 1.20e-02 nodes 1.14e-02  nnz/row   7.2 grown 1.52  time   0.0067 s
+layer eps=1e-3 m=6 embedded rule, single c  c=2.00 n=   17: L2 7.99e-04 nodes 2.01e-03  nnz/row   7.6 grown 1.52  time   0.0187 s
+layer eps=1e-3 m=6 embedded rule, single c  c=2.00 n=   33: L2 2.44e-05 nodes 9.75e-05  nnz/row   7.8 grown 1.52  time   0.0197 s
+layer eps=1e-3 m=6 embedded rule, single c  c=2.00 n=   65: L2 3.84e-07 nodes 2.04e-06  nnz/row   7.9 grown 1.52  time   0.0369 s
+layer eps=1e-3 m=6 embedded rule, single c  c=2.00 n=  129: L2 4.66e-09 nodes 2.65e-08  nnz/row   7.9 grown 1.52  time   0.0647 s
+layer eps=1e-3 m=6 embedded rule, single c  c=2.00 n=  257: L2 7.18e-11 nodes 2.69e-10  nnz/row   8.0 grown 1.52  time   0.1508 s
+layer eps=1e-3 m=6 embedded rule, single c  c=2.00 n=  513: L2 1.29e-12 nodes 3.78e-12  nnz/row   8.0 grown 1.52  time   0.2492 s
+layer eps=1e-3 m=6 embedded rule, single c  c=2.00 n= 1025: L2 5.44e-13 nodes 9.21e-13  nnz/row   8.0 grown 1.52  time   0.5749 s
+layer eps=1e-3 m=6 embedded rule, single c  c=2.00 n= 2049: L2 2.53e-12 nodes 4.54e-12  nnz/row   8.0 grown 1.52  time   1.4036 s
+layer eps=1e-3 m=6 embedded rule, single c  c=2.00 n= 4097: L2 7.07e-12 nodes 1.58e-11  nnz/row   8.0 grown 1.52  time   2.4850 s
+layer eps=1e-3 m=6 hermite  single c        c=3.00 n=    9: L2 4.83e-03 nodes 1.92e-03  nnz/row   9.4 grown 1.00  time   0.0046 s
+layer eps=1e-3 m=6 hermite  single c        c=3.00 n=   17: L2 3.50e-04 nodes 7.33e-04  nnz/row  10.6 grown 1.00  time   0.0082 s
+layer eps=1e-3 m=6 hermite  single c        c=3.00 n=   33: L2 1.73e-05 nodes 7.10e-05  nnz/row  11.3 grown 1.00  time   0.0158 s
+layer eps=1e-3 m=6 hermite  single c        c=3.00 n=   65: L2 5.25e-07 nodes 2.60e-06  nnz/row  11.6 grown 1.00  time   0.0340 s
+layer eps=1e-3 m=6 hermite  single c        c=3.00 n=  129: L2 8.36e-09 nodes 4.90e-08  nnz/row  11.8 grown 1.00  time   0.0993 s
+layer eps=1e-3 m=6 hermite  single c        c=3.00 n=  257: L2 8.90e-11 nodes 6.13e-10  nnz/row  11.9 grown 1.00  time   0.1252 s
+layer eps=1e-3 m=6 hermite  single c        c=3.00 n=  513: L2 1.15e-12 nodes 6.04e-12  nnz/row  12.0 grown 1.00  time   0.3129 s
+layer eps=1e-3 m=6 hermite  single c        c=3.00 n= 1025: L2 1.82e-12 nodes 4.97e-12  nnz/row  12.0 grown 1.00  time   0.5534 s
+layer eps=1e-3 m=6 hermite  single c        c=3.00 n= 2049: L2 3.75e-12 nodes 6.37e-12  nnz/row  12.0 grown 1.00  time   1.4717 s
+layer eps=1e-3 m=6 hermite  rule, c_int     c=2.50 n=    9: L2 3.61e-02 nodes 9.02e-03  nnz/row  10.8 grown 2.01  time   0.0220 s
+layer eps=1e-3 m=6 hermite  rule, c_int     c=2.50 n=   17: L2 5.42e-03 nodes 6.73e-03  nnz/row  11.4 grown 2.01  time   0.0369 s
+layer eps=1e-3 m=6 hermite  rule, c_int     c=2.50 n=   33: L2 2.74e-04 nodes 7.07e-04  nnz/row  11.7 grown 2.01  time   0.0373 s
+layer eps=1e-3 m=6 hermite  rule, c_int     c=2.50 n=   65: L2 6.37e-06 nodes 2.35e-05  nnz/row  11.8 grown 2.01  time   0.0642 s
+layer eps=1e-3 m=6 hermite  rule, c_int     c=2.50 n=  129: L2 8.98e-08 nodes 3.95e-07  nnz/row  11.9 grown 2.01  time   0.1318 s
+layer eps=1e-3 m=6 hermite  rule, c_int     c=2.50 n=  257: L2 9.49e-10 nodes 4.58e-09  nnz/row  12.0 grown 2.01  time   0.2609 s
+layer eps=1e-3 m=6 hermite  rule, c_int     c=2.50 n=  513: L2 8.52e-12 nodes 4.54e-11  nnz/row  12.0 grown 2.01  time   0.5008 s
+layer eps=1e-3 m=6 hermite  rule, c_int     c=2.50 n= 1025: L2 6.48e-13 nodes 1.28e-12  nnz/row  12.0 grown 2.01  time   1.1567 s
+layer eps=1e-3 m=6 hermite  rule, c_int     c=2.50 n= 2049: L2 3.25e-12 nodes 5.08e-12  nnz/row  12.0 grown 2.01  time   2.5259 s
+layer eps=1e-3 m=6 hermite  rule, c_int     c=2.50 n= 4097: L2 1.82e-11 nodes 3.28e-11  nnz/row  12.0 grown 2.01  time   4.6803 s
+layer eps=1e-3 m=6 hermite  rule, single c  c=3.00 n=    9: L2 7.56e-03 nodes 8.03e-03  nnz/row  10.8 grown 1.75  time   0.0088 s
+layer eps=1e-3 m=6 hermite  rule, single c  c=3.00 n=   17: L2 1.25e-03 nodes 3.01e-03  nnz/row  11.4 grown 1.75  time   0.0127 s
+layer eps=1e-3 m=6 hermite  rule, single c  c=3.00 n=   33: L2 1.09e-04 nodes 3.42e-04  nnz/row  11.7 grown 1.75  time   0.0218 s
+layer eps=1e-3 m=6 hermite  rule, single c  c=3.00 n=   65: L2 3.52e-06 nodes 1.41e-05  nnz/row  11.8 grown 1.75  time   0.0380 s
+layer eps=1e-3 m=6 hermite  rule, single c  c=3.00 n=  129: L2 5.86e-08 nodes 2.81e-07  nnz/row  11.9 grown 1.75  time   0.0861 s
+layer eps=1e-3 m=6 hermite  rule, single c  c=3.00 n=  257: L2 6.64e-10 nodes 3.62e-09  nnz/row  12.0 grown 1.75  time   0.1476 s
+layer eps=1e-3 m=6 hermite  rule, single c  c=3.00 n=  513: L2 6.00e-12 nodes 3.64e-11  nnz/row  12.0 grown 1.75  time   0.2609 s
+layer eps=1e-3 m=6 hermite  rule, single c  c=3.00 n= 1025: L2 1.81e-12 nodes 5.00e-12  nnz/row  12.0 grown 1.75  time   0.6185 s
+layer eps=1e-3 m=6 hermite  rule, single c  c=3.00 n= 2049: L2 3.78e-12 nodes 6.47e-12  nnz/row  12.0 grown 1.75  time   1.2692 s
+layer eps=1e-3 m=6 hermite  rule, single c  c=3.00 n= 4097: L2 4.20e-11 nodes 8.29e-11  nnz/row  12.0 grown 1.75  time   2.1691 s
+
+== robin, m = 4, embedded ==
+  err_L2 at equal n:  n         single c   rule, single c
+                       9         5.39e-05         7.25e-05
+                      17         3.34e-06         4.01e-06
+                      33         2.08e-07         2.33e-07
+                      65         1.30e-08         1.40e-08
+                     129         8.01e-10         8.63e-10
+                     257         8.94e-11         1.11e-10
+                     513         2.36e-10         2.37e-10
+                    1025         3.26e-10         3.22e-10
+  to err_L2 1e-08: time, n, nnz per row
+    single c           0.0460 s  n      69  nnz/row   6.0
+    rule, single c     0.0535 s  n      71  nnz/row   6.0
+  to err_L2 1e-10: time, n, nnz per row
+    single c           0.1170 s  n     248  nnz/row   6.0
+    rule, single c  not reached (best 1.1e-10)
+  best err_L2 (n, time), largest support factor:
+    single c        8.94e-11 (n = 257, 0.121 s), grown 1.00
+    rule, single c  1.11e-10 (n = 257, 0.133 s), grown 1.52
+
+== robin, m = 4, hermite ==
+  err_L2 at equal n:  n         single c      rule, c_int   rule, single c
+                       9         1.77e-04         3.97e-04         2.04e-04
+                      17         9.75e-06         1.92e-05         9.66e-06
+                      33         5.48e-07         9.37e-07         4.74e-07
+                      65         3.20e-08         4.92e-08         2.56e-08
+                     129         1.93e-09         2.77e-09         1.47e-09
+                     257         1.26e-10         1.75e-10         7.99e-11
+                     513         1.41e-10         1.07e-11         1.33e-10
+                    1025         2.57e-10         6.69e-10         2.60e-10
+                    2049                -         2.76e-09                -
+  to err_L2 1e-08: time, n, nnz per row
+    single c           0.0454 s  n      86  nnz/row   7.9
+    rule, c_int        0.0811 s  n      95  nnz/row   8.0
+    rule, single c     0.0441 s  n      81  nnz/row   8.0
+  to err_L2 1e-10: time, n, nnz per row
+    single c        not reached (best 1.3e-10)
+    rule, c_int        0.2742 s  n     295  nnz/row   8.0
+    rule, single c     0.1241 s  n     244  nnz/row   8.0
+  best err_L2 (n, time), largest support factor:
+    single c        1.26e-10 (n = 257, 0.164 s), grown 1.00
+    rule, c_int     1.07e-11 (n = 513, 0.482 s), grown 1.75
+    rule, single c  7.99e-11 (n = 257, 0.130 s), grown 1.52
+
+== robin, m = 6, embedded ==
+  err_L2 at equal n:  n         single c      rule, c_int   rule, single c
+                       9         1.67e-06         4.60e-06         2.43e-06
+                      17         3.14e-08         6.75e-08         3.41e-08
+                      33         5.33e-10         9.70e-10         4.84e-10
+                      65         8.33e-12         1.32e-11         7.40e-12
+                     129         1.59e-12         5.57e-12         1.37e-12
+                     257         5.76e-12         7.33e-12         5.20e-12
+                     513         8.44e-12         1.19e-11         8.87e-12
+  to err_L2 1e-08: time, n, nnz per row
+    single c           0.0113 s  n      20  nnz/row   7.7
+    rule, c_int        0.0247 s  n      23  nnz/row   7.8
+    rule, single c     0.0143 s  n      21  nnz/row   7.8
+  to err_L2 1e-10: time, n, nnz per row
+    single c           0.0229 s  n      43  nnz/row   7.8
+    rule, c_int        0.0486 s  n      47  nnz/row   7.9
+    rule, single c     0.0252 s  n      43  nnz/row   7.9
+  best err_L2 (n, time), largest support factor:
+    single c        1.59e-12 (n = 129, 0.066 s), grown 1.00
+    rule, c_int     5.57e-12 (n = 129, 0.168 s), grown 1.75
+    rule, single c  1.37e-12 (n = 129, 0.067 s), grown 1.52
+
+== robin, m = 6, hermite ==
+  err_L2 at equal n:  n         single c      rule, c_int   rule, single c
+                       9         1.23e-05         4.65e-04         1.25e-04
+                      17         2.28e-07         9.41e-06         2.52e-06
+                      33         3.56e-09         1.52e-07         4.03e-08
+                      65         5.61e-11         2.35e-09         6.22e-10
+                     129         1.94e-11         3.28e-11         2.78e-11
+                     257         1.05e-10         5.13e-11         1.06e-10
+                     513         4.23e-10         2.80e-11         4.23e-10
+  to err_L2 1e-08: time, n, nnz per row
+    single c           0.0146 s  n      28  nnz/row  11.3
+    rule, c_int        0.0535 s  n      51  nnz/row  11.8
+    rule, single c     0.0250 s  n      41  nnz/row  11.8
+  to err_L2 1e-10: time, n, nnz per row
+    single c           0.0540 s  n      59  nnz/row  11.7
+    rule, c_int        0.1018 s  n     108  nnz/row  11.9
+    rule, single c     0.0518 s  n      97  nnz/row  11.9
+  best err_L2 (n, time), largest support factor:
+    single c        1.94e-11 (n = 129, 0.125 s), grown 1.00
+    rule, c_int     2.80e-11 (n = 513, 0.502 s), grown 2.01
+    rule, single c  2.78e-11 (n = 129, 0.067 s), grown 1.75
+
+== layer eps=1e-3, m = 4, embedded ==
+  err_L2 at equal n:  n         single c   rule, single c
+                       9         2.77e-02         2.89e-02
+                      17         2.56e-03         2.72e-03
+                      33         1.62e-04         1.68e-04
+                      65         9.66e-06         9.81e-06
+                     129         5.93e-07         5.96e-07
+                     257         3.68e-08         3.70e-08
+                     513         2.30e-09         2.30e-09
+                    1025         1.43e-10         1.43e-10
+                    2049         8.03e-12         8.02e-12
+                    4097         2.71e-11         2.71e-11
+                    8193         1.07e-10         1.07e-10
+  to err_L2 1e-08: time, n, nnz per row
+    single c           0.1877 s  n     356  nnz/row   6.0
+    rule, single c     0.1759 s  n     356  nnz/row   6.0
+  to err_L2 1e-10: time, n, nnz per row
+    single c           0.5534 s  n    1117  nnz/row   6.0
+    rule, single c     0.6487 s  n    1117  nnz/row   6.0
+  best err_L2 (n, time), largest support factor:
+    single c        8.03e-12 (n = 2049, 1.409 s), grown 1.00
+    rule, single c  8.02e-12 (n = 2049, 1.216 s), grown 1.52
+
+== layer eps=1e-3, m = 4, hermite ==
+  err_L2 at equal n:  n         single c      rule, c_int   rule, single c
+                       9         1.41e-02         7.97e-03         9.73e-03
+                      17         2.50e-03         8.03e-04         1.35e-03
+                      33         2.31e-04         9.43e-05         1.06e-04
+                      65         1.27e-05         1.02e-05         7.38e-06
+                     129         5.94e-07         7.85e-07         5.94e-07
+                     257         3.77e-08         5.21e-08         4.48e-08
+                     513         2.75e-09         3.30e-09         3.11e-09
+                    1025         1.91e-10         2.06e-10         2.04e-10
+                    2049         1.16e-11         1.40e-11         1.20e-11
+                    4097         2.64e-11         1.19e-11         2.63e-11
+                    8193         6.79e-11         1.10e-10         6.81e-11
+  to err_L2 1e-08: time, n, nnz per row
+    single c           0.1712 s  n     365  nnz/row   8.0
+    rule, c_int        0.3935 s  n     389  nnz/row   8.0
+    rule, single c     0.1730 s  n     379  nnz/row   8.0
+  to err_L2 1e-10: time, n, nnz per row
+    single c           0.6421 s  n    1203  nnz/row   8.0
+    rule, c_int        1.3115 s  n    1235  nnz/row   8.0
+    rule, single c     0.5796 s  n    1221  nnz/row   8.0
+  best err_L2 (n, time), largest support factor:
+    single c        1.16e-11 (n = 2049, 1.366 s), grown 1.00
+    rule, c_int     1.19e-11 (n = 4097, 4.981 s), grown 1.75
+    rule, single c  1.20e-11 (n = 2049, 0.957 s), grown 1.52
+
+== layer eps=1e-3, m = 6, embedded ==
+  err_L2 at equal n:  n         single c      rule, c_int   rule, single c
+                       9         1.08e-02         1.30e-02         1.20e-02
+                      17         5.97e-04         9.36e-04         7.99e-04
+                      33         1.63e-05         3.01e-05         2.44e-05
+                      65         2.65e-07         4.85e-07         3.84e-07
+                     129         4.25e-09         5.42e-09         4.66e-09
+                     257         7.87e-11         6.98e-11         7.18e-11
+                     513         1.40e-12         1.20e-12         1.29e-12
+                    1025         5.56e-13         2.78e-13         5.44e-13
+                    2049         2.53e-12         6.78e-13         2.53e-12
+                    4097         7.06e-12         2.90e-12         7.07e-12
+  to err_L2 1e-08: time, n, nnz per row
+    single c           0.0603 s  n     112  nnz/row   7.9
+    rule, c_int        0.1326 s  n     118  nnz/row   7.9
+    rule, single c     0.0587 s  n     115  nnz/row   7.9
+  to err_L2 1e-10: time, n, nnz per row
+    single c           0.1235 s  n     247  nnz/row   8.0
+    rule, c_int        0.2453 s  n     243  nnz/row   8.0
+    rule, single c     0.1411 s  n     243  nnz/row   8.0
+  best err_L2 (n, time), largest support factor:
+    single c        5.56e-13 (n = 1025, 0.511 s), grown 1.00
+    rule, c_int     2.78e-13 (n = 1025, 1.195 s), grown 1.75
+    rule, single c  5.44e-13 (n = 1025, 0.575 s), grown 1.52
+
+== layer eps=1e-3, m = 6, hermite ==
+  err_L2 at equal n:  n         single c      rule, c_int   rule, single c
+                       9         4.83e-03         3.61e-02         7.56e-03
+                      17         3.50e-04         5.42e-03         1.25e-03
+                      33         1.73e-05         2.74e-04         1.09e-04
+                      65         5.25e-07         6.37e-06         3.52e-06
+                     129         8.36e-09         8.98e-08         5.86e-08
+                     257         8.90e-11         9.49e-10         6.64e-10
+                     513         1.15e-12         8.52e-12         6.00e-12
+                    1025         1.82e-12         6.48e-13         1.81e-12
+                    2049         3.75e-12         3.25e-12         3.78e-12
+                    4097                -         1.82e-11         4.20e-11
+  to err_L2 1e-08: time, n, nnz per row
+    single c           0.0948 s  n     125  nnz/row  11.8
+    rule, c_int        0.1832 s  n     180  nnz/row  12.0
+    rule, single c     0.1065 s  n     169  nnz/row  12.0
+  to err_L2 1e-10: time, n, nnz per row
+    single c           0.1244 s  n     253  nnz/row  11.9
+    rule, c_int        0.3562 s  n     357  nnz/row  12.0
+    rule, single c     0.1856 s  n     339  nnz/row  12.0
+  best err_L2 (n, time), largest support factor:
+    single c        1.15e-12 (n = 513, 0.313 s), grown 1.00
+    rule, c_int     6.48e-13 (n = 1025, 1.157 s), grown 2.01
+    rule, single c  1.81e-12 (n = 1025, 0.618 s), grown 1.75

@@ -1,0 +1,5 @@
+Galerkin square G=3, {u, grad u} m=4|161|killed (out of memory)
+Galerkin square G=4, {u, grad u} m=4|161|skipped, predicted peak 7.6 GB
+Galerkin lsq G=3, {u, grad u} m=4|161|killed (out of memory)
+Galerkin lsq G=4, {u, grad u} m=4|161|skipped, predicted time 1185 s
+Galerkin lsq G=4, {u, grad u} m=4|161|skipped, predicted time 1173 s

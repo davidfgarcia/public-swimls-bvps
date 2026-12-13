@@ -1,0 +1,21 @@
+(A) spurious roots (|Re theta|, kappa); kappa < 0 lives at the right end
+  hermite  m=5 (0.1, 0.3)     lam=  0.00: (0.000, -0.733), (0.000, -1.578), (3.142, -2.564), (3.142, +3.504)
+  hermite  m=5 (0.1, 0.3)     lam= -1.00: (0.000, -0.714), (0.000, +0.996), (0.000, -1.144), (0.000, -1.402), (3.142, -2.601), (3.142, +3.463)
+  hermite  m=5 (0.15, 0.55)   lam=  0.00: (3.142, +2.316), (1.038, -3.776)
+  hermite  m=5 (0.15, 0.55)   lam= -3.91: (0.000, -1.984), (0.000, +2.110), (3.142, +3.003)
+  embedded m=5 (0.15, 0.55)   lam=  0.00: (3.142, +2.794)
+  embedded m=5 (0.15, 0.55)   lam= -3.91: (0.000, -2.018), (0.000, +2.094)
+  embedded m=4 (0.15, 0.55)   lam=  0.00: 
+  embedded m=4 (0.15, 0.55)   lam= -1.82: (0.000, +1.277), (0.000, -1.389), (3.142, +2.795)
+swimls_bvp/symbol.py:49: RuntimeWarning: overflow encountered in exp
+  ph = np.exp(1j * theta * self.j)
+swimls_bvp/symbol.py:51: RuntimeWarning: invalid value encountered in matmul
+  Tq = T @ ph                                                     # (k, q)
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2406: RuntimeWarning: invalid value encountered in det
+  r = _umath_linalg.det(a, signature=signature)
+  hermite  m=4 (0.333, 0.667) lam=  0.00: (2.080, +3.398), (2.080, -3.398)
+  embedded m=6 (0.333, 0.667) lam=  0.00: (3.142, +3.231), (3.142, -3.231)
+(B) Hermite m=5, (0.1, 0.3): right-end mode, predicted vs measured decay rate
+  predicted |kappa| = 0.7330;  sigma_min/sigma_max decays at 0.5706 per node (n = 9..41)
+(C) Embedded m=5, (0.15, 0.55), layer n = 17 (lam = -3.91): right-end mode
+  right-end roots |kappa| = 2.018;  near-null vector decays at 1.673 per node from the right end

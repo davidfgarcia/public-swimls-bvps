@@ -1,0 +1,12 @@
+alpha=2  t=1e-01  max |Lu - f| near nodes = 1.78e-04
+alpha=2  t=1e-02  max |Lu - f| near nodes = 7.45e-07
+alpha=2  t=1e-03  max |Lu - f| near nodes = 7.35e-07
+alpha=2  t=1e-04  max |Lu - f| near nodes = 7.34e-07
+alpha=2  t=1e-06  max |Lu - f| near nodes = 7.34e-07
+alpha=2  t=1e-08  max |Lu - f| near nodes = 7.34e-07
+alpha=4  t=1e-01  max |Lu - f| near nodes = 3.14e-06
+alpha=4  t=1e-02  max |Lu - f| near nodes = 4.00e-07
+alpha=4  t=1e-03  max |Lu - f| near nodes = 4.06e-08
+alpha=4  t=1e-04  max |Lu - f| near nodes = 4.07e-09
+alpha=4  t=1e-06  max |Lu - f| near nodes = 4.07e-11
+alpha=4  t=1e-08  max |Lu - f| near nodes = 4.12e-13

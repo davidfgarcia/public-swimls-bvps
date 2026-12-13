@@ -1,0 +1,5 @@
+Hermite m=5, points (0.1, 0.3), bump weight: sigma_min(A_N) (least squares: of the rectangular matrix)
+  no closure                   N=8: 2.7e-03  N=16: 9.1e-06  N=32: 3.0e-09  N=64: 1.7e-10  N=128: 5.5e-12
+  extra point, first interval  N=8: 2.7e-03  N=16: 9.1e-06  N=32: 3.9e-09  N=64: 2.1e-10  N=128: 1.3e-11
+  extra point, last interval   N=8: 5.4e-01  N=16: 4.1e-01  N=32: 3.3e-01  N=64: 2.4e-01  N=128: 1.8e-01
+  reference: Gauss points      N=8: 6.7e-01  N=16: 4.9e-01  N=32: 3.5e-01  N=64: 2.5e-01  N=128: 1.8e-01

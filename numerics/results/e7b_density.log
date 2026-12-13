@@ -1,0 +1,33 @@
+n = 17: unknowns 606, nnz/row 529, nodes 236, h = 0.1250, quadrature points 13312
+  support half-width / h: median 2.25, max 9.10; enlarged at 26 points (0.2%), at the cap at 0.1%
+  nodes seen by a point: median 19, max 134 (57% of the nodes)
+  distance to the nearest node / h: all points median 0.394; enlarged points median 0.025, max 0.411; nearest node on the boundary for 12, interior for 14
+  why the rule fires at the enlarged points (initial support): too few rows 8, rank deficient 0, cond G > 1e+08 only 18
+    cond G only   :   18 points, radius median 0.791, distance to node / h median 0.014, half-width / h median 9.10 max 9.10, nodes seen median 54 max 134
+    too few rows  :    8 points, radius median 0.996, distance to node / h median 0.248, half-width / h median 2.59 max 2.59, nodes seen median 14 max 14
+  node graph, all points                  :    45512 stored entries (diagonal included), mean  192.85 per node (82% of the nodes)
+  node graph, without the cond-only points:    14382 stored entries (diagonal included), mean   60.94 per node (26% of the nodes)
+  node graph, without any enlarged point  :    14382 stored entries (diagonal included), mean   60.94 per node (26% of the nodes)
+  node pairs added by the too-few-rows points (unordered, zero-based node indices): 0
+n = 25: unknowns 1363, nnz/row 1215, nodes 505, h = 0.0833, quadrature points 53248
+  support half-width / h: median 2.25, max 9.10; enlarged at 208 points (0.4%), at the cap at 0.1%
+  nodes seen by a point: median 20, max 291 (58% of the nodes)
+  distance to the nearest node / h: all points median 0.395; enlarged points median 0.025, max 0.510; nearest node on the boundary for 80, interior for 128
+  why the rule fires at the enlarged points (initial support): too few rows 76, rank deficient 0, cond G > 1e+08 only 132
+    cond G only   :  132 points, radius median 0.712, distance to node / h median 0.019, half-width / h median 2.98 max 9.10, nodes seen median 25 max 291
+    too few rows  :   76 points, radius median 0.990, distance to node / h median 0.431, half-width / h median 2.59 max 2.59, nodes seen median 14 max 14
+  node graph, all points                  :   214253 stored entries (diagonal included), mean  424.26 per node (84% of the nodes)
+  node graph, without the cond-only points:    33953 stored entries (diagonal included), mean   67.23 per node (13% of the nodes)
+  node graph, without any enlarged point  :    33953 stored entries (diagonal included), mean   67.23 per node (13% of the nodes)
+  node pairs added by the too-few-rows points (unordered, zero-based node indices): 0
+n = 33: unknowns 2432, nnz/row 1306, nodes 878, h = 0.0625, quadrature points 53248
+  support half-width / h: median 2.25, max 9.10; enlarged at 98 points (0.2%), at the cap at 0.1%
+  nodes seen by a point: median 20, max 291 (33% of the nodes)
+  distance to the nearest node / h: all points median 0.396; enlarged points median 0.018, max 0.443; nearest node on the boundary for 29, interior for 69
+  why the rule fires at the enlarged points (initial support): too few rows 29, rank deficient 0, cond G > 1e+08 only 69
+    cond G only   :   69 points, radius median 0.713, distance to node / h median 0.017, half-width / h median 4.53 max 9.10, nodes seen median 77 max 291
+    too few rows  :   29 points, radius median 0.998, distance to node / h median 0.342, half-width / h median 2.59 max 2.59, nodes seen median 14 max 20
+  node graph, all points                  :   381134 stored entries (diagonal included), mean  434.09 per node (49% of the nodes)
+  node graph, without the cond-only points:    61980 stored entries (diagonal included), mean   70.59 per node (8% of the nodes)
+  node graph, without any enlarged point  :    61976 stored entries (diagonal included), mean   70.59 per node (8% of the nodes)
+  node pairs added by the too-few-rows points (unordered, zero-based node indices): 2: [(788, 794), (861, 867)]

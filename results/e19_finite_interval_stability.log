@@ -1,0 +1,159 @@
+(A) symbol b = S D^{-1}: det b(0) vs d0, min |det b|, winding number of det b
+  hermite  gauss        m=3: w=+0 min=5.3 rel=3e-08  m=4: w=+0 min=11 rel=3e-08  m=5: w=+0 min=11 rel=2e-08  m=6: w=+0 min=9.2 rel=7e-08  m=7: w=+0 min=9.2 rel=7e-08  m=8: w=+0 min=9.4 rel=2e-07
+  hermite  (1/3,2/3)    m=3: w=+0 min=4 rel=1e-09  m=4: w=+0 min=14 rel=2e-08  m=5: w=+0 min=8.7 rel=4e-08  m=6: w=+0 min=12 rel=4e-08  m=7: w=+0 min=7.4 rel=7e-08  m=8: w=+0 min=10 rel=6e-08
+  hermite  (0.15,0.55)  m=3: w=+0 min=46 rel=1e-08  m=4: w=+0 min=7 rel=2e-08  m=5: w=+0 min=5.9 rel=4e-08  m=6: w=+0 min=3.3 rel=7e-08  m=7: w=+0 min=6.7 rel=7e-08  m=8: w=+0 min=4 rel=2e-09
+  hermite  (0.1,0.3)    m=3: w=+0 min=2.8 rel=5e-08  m=4: w=+0 min=4.2 rel=5e-08  m=5: w=-1 min=0.93 rel=1e-06  m=6: w=-1 min=1.3 rel=6e-07  m=7: w=-1 min=2.5 rel=7e-07  m=8: w=-1 min=2.6 rel=1e-06
+  embedded gauss        m=3: w=+0 min=5.7 rel=3e-09  m=4: w=+0 min=3.7 rel=9e-10  m=5: w=+0 min=3.7 rel=6e-09  m=6: w=+0 min=5.3 rel=5e-08  m=7: w=+0 min=4.9 rel=1e-08  m=8: w=+0 min=4.7 rel=1e-09
+  embedded (1/3,2/3)    m=3: w=+0 min=3.2e+02 rel=9e-11  m=4: w=+0 min=37 rel=2e-09  m=5: w=+0 min=47 rel=2e-09  m=6: w=+0 min=40 rel=4e-08  m=7: w=+0 min=52 rel=1e-07  m=8: w=+0 min=38 rel=2e-09
+  embedded (0.15,0.55)  m=3: w=+0 min=1.4 rel=4e-09  m=4: w=+0 min=64 rel=7e-09  m=5: w=+0 min=94 rel=3e-08  m=6: w=+0 min=18 rel=3e-08  m=7: w=+0 min=12 rel=5e-08  m=8: w=+0 min=14 rel=2e-08
+  embedded (0.1,0.3)    m=3: w=+0 min=0.13 rel=3e-08  m=4: w=+0 min=3.2 rel=7e-10  m=5: w=+0 min=3.3 rel=2e-08  m=6: w=+0 min=3.5 rel=5e-08  m=7: w=+0 min=2.4 rel=1e-07  m=8: w=+0 min=3.6 rel=1e-07
+  index map, wind det b over point pairs s1 < s2 (rows s1, columns s2; . = 0)
+  hermite m=5:   s2 = .05 .10 .15 .20 .25 .30 .35 .40 .45 .50 .55 .60 .65 .70 .75 .80 .85 .90 .95
+    s1=0.05            -1 -1 -1 -1 -1 -1 -1 -1  .  .  .  .  .  .  .  .  .  .
+    s1=0.10                . -1 -1 -1  .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.15                  -1 -1 -1 -1  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.20                     -1 -1  .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.25                         .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.30                            .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.35                               .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.40                                  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.45                                     .  .  .  .  .  .  .  .  .  .
+    s1=0.50                                        .  .  .  .  .  .  .  .  .
+    s1=0.55                                           .  .  .  .  .  .  . +1
+    s1=0.60                                              .  .  .  .  .  . +1
+    s1=0.65                                                 .  .  . +1  . +1
+    s1=0.70                                                    . +1 +1 +1 +1
+    s1=0.75                                                      +1 +1 +1 +1
+    s1=0.80                                                         +1 +1 +1
+    s1=0.85                                                             . +1
+    s1=0.90                                                               +1
+  hermite m=4:   s2 = .05 .10 .15 .20 .25 .30 .35 .40 .45 .50 .55 .60 .65 .70 .75 .80 .85 .90 .95
+    s1=0.05            -1 -1 -1 -1 -1 -1 -1 -1  .  .  .  .  .  .  .  .  .  .
+    s1=0.10                .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.15                   .  .  .  . -1  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.20                     -1 -1 -1 -1  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.25                        -1 -1  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.30                            .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.35                               .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.40                                  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.45                                     .  .  .  .  .  .  .  .  .  .
+    s1=0.50                                        .  .  .  .  .  .  .  .  .
+    s1=0.55                                           .  .  .  .  .  .  . +1
+    s1=0.60                                              .  .  . +1 +1  . +1
+    s1=0.65                                                 . +1 +1  .  . +1
+    s1=0.70                                                   +1 +1  .  . +1
+    s1=0.75                                                      +1  .  . +1
+    s1=0.80                                                          .  . +1
+    s1=0.85                                                             . +1
+    s1=0.90                                                               +1
+  embedded m=4:   s2 = .05 .10 .15 .20 .25 .30 .35 .40 .45 .50 .55 .60 .65 .70 .75 .80 .85 .90 .95
+    s1=0.05             x  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  x
+    s1=0.10                .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.15                   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.20                      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.25                         .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.30                            .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.35                               .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.40                                  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.45                                     .  .  .  .  .  .  .  .  .  .
+    s1=0.50                                        .  .  .  .  .  .  .  .  .
+    s1=0.55                                           .  .  .  .  .  .  .  .
+    s1=0.60                                              .  .  .  .  .  .  .
+    s1=0.65                                                 .  .  .  .  .  .
+    s1=0.70                                                    .  .  .  .  .
+    s1=0.75                                                       .  .  .  .
+    s1=0.80                                                          .  .  .
+    s1=0.85                                                             .  .
+    s1=0.90                                                                x
+  embedded m=5:   s2 = .05 .10 .15 .20 .25 .30 .35 .40 .45 .50 .55 .60 .65 .70 .75 .80 .85 .90 .95
+    s1=0.05             .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.10                .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.15                   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.20                      .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.25                         .  .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.30                            .  .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.35                               .  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.40                                  .  .  .  .  .  .  .  .  .  .  .
+    s1=0.45                                     .  .  .  .  .  .  .  .  .  .
+    s1=0.50                                        .  .  .  .  .  .  .  .  .
+    s1=0.55                                           .  .  .  .  .  .  .  .
+    s1=0.60                                              .  .  .  .  .  .  .
+    s1=0.65                                                 .  .  .  .  .  .
+    s1=0.70                                                    .  .  .  .  .
+    s1=0.75                                                       .  .  .  .
+    s1=0.80                                                          .  .  .
+    s1=0.85                                                             .  .
+    s1=0.90                                                                .
+(B) structure of B' (N = 80)
+  embedded m=4 gauss: |A - B D| = 6.7e-16, B = diag(I, B') up to 1.3e-14, B'(DD) - B'(DN) = 1.1e-12, interior blocks vs Fourier coeff. of b: 2.2e-13
+     largest |B'| entry at interval distance 0, 2, 4, 8, 12: 1.9e+00, 1.7e-13, 1.6e-13, 1.5e-13, 1.3e-13
+  embedded m=5 (0.15,0.55): |A - B D| = 5.7e-14, B = diag(I, B') up to 1.7e-13, B'(DD) - B'(DN) = 1.1e-11, interior blocks vs Fourier coeff. of b: 9.7e-11
+     largest |B'| entry at interval distance 0, 2, 4, 8, 12: 1.5e+02, 3.2e-12, 3.0e-12, 2.7e-12, 2.5e-12
+  hermite m=5 (0.1,0.3): |A - B D| = 1.8e-15, B = diag(I, B') up to 8.0e-15, B'(DD) - B'(DN) = 5.0e-13, interior blocks vs Fourier coeff. of b: 9.6e-14
+     largest |B'| entry at interval distance 0, 2, 4, 8, 12: 7.0e+00, 8.2e-14, 7.9e-14, 7.4e-14, 6.9e-14
+(C) stability as N grows: |B'^{-1}|_inf; Assumption 2 pattern of A^{-1} (scaled):
+    Y = max |y-row, colloc. col| / N,  b = max |b-row, colloc. col|,  Yb = max |y-row, bc col|,  bb = N max |b-row, bc col|
+  embedded m=4 gauss closure=none (wind +0):
+    N=  16: |B'^-1| =      1.02  sigma_min(B') = 1.39e+00 (interior)  Y=0.127 b=0.504 Yb=1 bb=1
+    N=  32: |B'^-1| =      1.02  sigma_min(B') = 1.39e+00 (interior)  Y=0.127 b=0.504 Yb=1 bb=1
+    N=  64: |B'^-1| =      1.02  sigma_min(B') = 1.39e+00 (interior)  Y=0.127 b=0.504 Yb=1 bb=1
+    N= 128: |B'^-1| =      1.02  sigma_min(B') = 1.39e+00 (interior)  Y=0.127 b=0.505 Yb=1 bb=1
+    N= 256: |B'^-1| =      1.02  sigma_min(B') = 1.39e+00 (interior)  Y=0.127 b=0.507 Yb=1 bb=1
+    N= 512: |B'^-1| =      1.02  sigma_min(B') = 1.39e+00 (interior)  Y=0.127 b=0.508 Yb=1 bb=1
+  embedded m=6 gauss closure=none (wind +0):
+    N=  16: |B'^-1| =     0.966  sigma_min(B') = 1.48e+00 (interior)  Y=0.0864 b=0.499 Yb=1 bb=1
+    N=  32: |B'^-1| =     0.966  sigma_min(B') = 1.48e+00 (interior)  Y=0.0858 b=0.501 Yb=1 bb=1
+    N=  64: |B'^-1| =     0.966  sigma_min(B') = 1.48e+00 (left    )  Y=0.0855 b=0.502 Yb=1 bb=1
+    N= 128: |B'^-1| =     0.966  sigma_min(B') = 1.48e+00 (left    )  Y=0.0854 b=0.503 Yb=1 bb=1
+    N= 256: |B'^-1| =     0.966  sigma_min(B') = 1.48e+00 (right   )  Y=0.0853 b=0.503 Yb=1 bb=1
+    N= 512: |B'^-1| =     0.966  sigma_min(B') = 1.48e+00 (right   )  Y=0.0853 b=0.503 Yb=1 bb=1
+  embedded m=5 (0.15,0.55) closure=none (wind +0):
+    N=  16: |B'^-1| =      1.61  sigma_min(B') = 6.25e-01 (interior)  Y=0.336 b=1.36 Yb=1 bb=1
+    N=  32: |B'^-1| =      1.61  sigma_min(B') = 6.24e-01 (interior)  Y=0.345 b=1.43 Yb=1 bb=1
+    N=  64: |B'^-1| =      1.61  sigma_min(B') = 6.24e-01 (interior)  Y=0.35 b=1.47 Yb=1 bb=1
+    N= 128: |B'^-1| =      1.61  sigma_min(B') = 6.24e-01 (interior)  Y=0.352 b=1.49 Yb=1 bb=1
+    N= 256: |B'^-1| =      1.61  sigma_min(B') = 6.24e-01 (interior)  Y=0.353 b=1.49 Yb=1 bb=1
+    N= 512: |B'^-1| =      1.61  sigma_min(B') = 6.24e-01 (interior)  Y=0.354 b=1.5 Yb=1 bb=1
+  hermite m=4 (1/3,2/3) closure=none (wind +0):
+    N=  16: |B'^-1| =      1.01  sigma_min(B') = 1.38e+00 (interior)  Y=0.12 b=0.628 Yb=1 bb=1
+    N=  32: |B'^-1| =      1.01  sigma_min(B') = 1.38e+00 (interior)  Y=0.123 b=0.631 Yb=1 bb=1
+    N=  64: |B'^-1| =      1.01  sigma_min(B') = 1.38e+00 (right   )  Y=0.124 b=0.633 Yb=1 bb=1
+    N= 128: |B'^-1| =      1.01  sigma_min(B') = 1.38e+00 (left    )  Y=0.124 b=0.633 Yb=1 bb=1
+    N= 256: |B'^-1| =      1.01  sigma_min(B') = 1.38e+00 (right   )  Y=0.125 b=0.634 Yb=1 bb=1
+    N= 512: |B'^-1| =      1.01  sigma_min(B') = 1.38e+00 (left    )  Y=0.125 b=0.634 Yb=1 bb=1
+  hermite m=5 (0.15,0.55) closure=none (wind +0):
+    N=  16: |B'^-1| =      3.16  sigma_min(B') = 5.43e-01 (right   )  Y=0.164 b=1.42 Yb=1 bb=1
+    N=  32: |B'^-1| =      3.16  sigma_min(B') = 5.43e-01 (right   )  Y=0.167 b=1.46 Yb=1 bb=1
+    N=  64: |B'^-1| =      3.16  sigma_min(B') = 5.43e-01 (right   )  Y=0.168 b=1.47 Yb=1 bb=1
+    N= 128: |B'^-1| =      3.16  sigma_min(B') = 5.43e-01 (right   )  Y=0.169 b=1.48 Yb=1 bb=1
+    N= 256: |B'^-1| =      3.16  sigma_min(B') = 5.43e-01 (right   )  Y=0.17 b=1.49 Yb=1 bb=1
+    N= 512: |B'^-1| =      3.16  sigma_min(B') = 5.43e-01 (right   )  Y=0.17 b=1.49 Yb=1 bb=1
+  hermite m=5 (0.1,0.3) closure=none (wind -1):
+    N=  16: |B'^-1| =  1.87e+06  sigma_min(B') = 1.40e-06 (right   )  Y=7.77e+03 b=4.3e+05 Yb=1 bb=1
+    N=  32: |B'^-1| =   2.3e+11  sigma_min(B') = 1.14e-11 (right   )  Y=4.86e+08 b=5.32e+10 Yb=1 bb=1.02
+    N=  64: sigma_min(B') = 3.2e-14 (numerically singular)
+  hermite m=5 (0.1,0.3) closure=sym x2 (wind -1):
+    N=  16: |B'^-1| =  5.23e+04  sigma_min(B') = 4.03e-05 (right   )  Y=3.7e+03 b=2.12e+04 Yb=1 bb=1
+    N=  32: |B'^-1| =  6.45e+09  sigma_min(B') = 3.27e-10 (right   )  Y=2.81e+08 b=2.97e+09 Yb=1 bb=1
+    N=  64: sigma_min(B') = 3.2e-14 (numerically singular)
+  embedded m=5 (0.1,0.3) closure=none (wind +0):
+    N=  16: |B'^-1| =      3.44  sigma_min(B') = 3.62e-01 (interior)  Y=0.602 b=2.56 Yb=1 bb=1
+    N=  32: |B'^-1| =      3.44  sigma_min(B') = 3.62e-01 (interior)  Y=0.615 b=2.59 Yb=1 bb=1
+    N=  64: |B'^-1| =      3.44  sigma_min(B') = 3.62e-01 (interior)  Y=0.621 b=2.6 Yb=1 bb=1
+    N= 128: |B'^-1| =      3.44  sigma_min(B') = 3.62e-01 (interior)  Y=0.625 b=2.61 Yb=1 bb=1
+    N= 256: |B'^-1| =      3.44  sigma_min(B') = 3.62e-01 (interior)  Y=0.626 b=2.61 Yb=1 bb=1
+    N= 512: |B'^-1| =      3.44  sigma_min(B') = 3.62e-01 (interior)  Y=0.627 b=2.61 Yb=1 bb=1
+  embedded m=5 (0.1,0.3) closure=sym x2 (wind +0):
+    N=  16: |B'^-1| =       2.8  sigma_min(B') = 3.62e-01 (interior)  Y=0.602 b=2.24 Yb=1 bb=1
+    N=  32: |B'^-1| =       2.8  sigma_min(B') = 3.62e-01 (interior)  Y=0.615 b=2.44 Yb=1 bb=1
+    N=  64: |B'^-1| =       2.8  sigma_min(B') = 3.62e-01 (interior)  Y=0.621 b=2.53 Yb=1 bb=1
+    N= 128: |B'^-1| =       2.8  sigma_min(B') = 3.62e-01 (interior)  Y=0.625 b=2.58 Yb=1 bb=1
+    N= 256: |B'^-1| =       2.8  sigma_min(B') = 3.62e-01 (interior)  Y=0.626 b=2.61 Yb=1 bb=1
+    N= 512: |B'^-1| =       2.8  sigma_min(B') = 3.62e-01 (interior)  Y=0.627 b=2.62 Yb=1 bb=1
+(D) lower-order term: lam = -mu^2/N^2, Gauss points; N^-2 |A^{-1}|_inf
+  embedded m=4 mu=   1: 0.119  0.116  0.115  0.115  0.115  0.115
+  embedded m=4 mu=  10: 0.01  0.01  0.01  0.01  0.01  0.01
+  embedded m=4 mu=  30: 0.00923  0.00195  0.00113  0.00113  0.00113  0.00113
+  hermite m=5 mu=   1: 0.117  0.114  0.113  0.113  0.113  0.113
+  hermite m=5 mu=  10: 0.00992  0.00988  0.00987  0.00987  0.00987  0.00987
+  hermite m=5 mu=  30: 0.00936  0.00196  0.00111  0.00111  0.00111  0.00111

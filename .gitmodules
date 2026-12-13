@@ -1,0 +1,3 @@
+[submodule "external/public-hermite-birkhoff"]
+	path = external/public-hermite-birkhoff
+	url = https://github.com/davidfgarcia/public-hermite-birkhoff

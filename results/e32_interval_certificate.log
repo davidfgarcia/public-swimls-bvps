@@ -1,0 +1,6 @@
+m=4 (c=1.25): 171 of 171 pairs certified (winding 0); smallest margin in [0.000802118807645, 0.000802118807646] at (0.90, 0.95)
+      float Phi'' vs enclosure midpoints at that pair: max deviation 2.1e-14; widest margin enclosure over all pairs 1.2e-45
+m=5 (c=1.5): 171 of 171 pairs certified (winding 0); smallest margin in [0.005004991437477, 0.005004991437478] at (0.90, 0.95)
+      float Phi'' vs enclosure midpoints at that pair: max deviation 1.3e-14; widest margin enclosure over all pairs 1.4e-40
+m=4: pairs attaining the smallest margin (to 1e-12): [(0.05, 0.1), (0.9, 0.95)]
+m=5: pairs attaining the smallest margin (to 1e-12): [(0.05, 0.1), (0.9, 0.95)]

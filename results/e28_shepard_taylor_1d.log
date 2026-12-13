@@ -1,0 +1,16 @@
+n = 11, 21, 41, 81, 161; maximum nodal error, Robin problem
+SWIMLS hermite m=4 (alpha=2)                   u/node=2  err:  1.3e-04  7.1e-06  4.1e-07  2.4e-08  1.5e-09   orders:  4.14  4.12  4.07  4.05
+SWIMLS embedded m=4 (alpha=4)                  u/node=2  err:  3.0e-05  1.9e-06  1.2e-07  7.3e-09  4.6e-10   orders:  3.99  4.00  4.00  3.98
+SWIMLS hermite m=6 (alpha=2)                   u/node=2  err:  5.0e-06  8.7e-08  1.4e-09  1.3e-11  2.0e-11   orders:  5.83  5.98  6.71 -0.58
+SWIMLS embedded m=6 (alpha=4)                  u/node=2  err:  6.5e-07  1.2e-08  1.9e-10  5.8e-12  3.7e-12   orders:  5.80  5.91  5.06  0.63
+Shepard-Taylor {y,y'} alpha=2 c=1.0            u/node=2  err:  1.5e+02  1.5e+02  1.5e+02  1.5e+02  1.5e+02   orders:  0.01  0.00  0.00  0.00
+Shepard-Taylor {y,y'} alpha=2 c=1.5            u/node=2  err:  1.8e+02  1.4e+02  3.1e+02  3.2e+02  4.1e+02   orders:  0.36 -1.14 -0.07 -0.35
+Shepard-Taylor {y,y'} alpha=2 c=2.0            u/node=2  err:  1.6e+01  1.6e+01  1.6e+01  1.7e+01  1.7e+01   orders: -0.03 -0.02 -0.01 -0.00
+Shepard-Taylor {y,y'} alpha=2 c=3.0            u/node=2  err:  2.3e+01  2.0e+01  2.2e+01  2.2e+01  2.2e+01   orders:  0.16 -0.14  0.04 -0.04
+Shepard-Taylor embedded alpha=4 c=1.0          u/node=2  err:  1.4e-01  3.6e-02  8.9e-03  2.2e-03  5.6e-04   orders:  1.99  2.00  2.00  2.00
+Shepard-Taylor embedded alpha=4 c=1.5          u/node=2  err:  9.5e-02  2.4e-02  6.0e-03  1.5e-03  3.7e-04   orders:  1.99  2.00  2.00  2.00
+Shepard-Taylor embedded alpha=4 c=2.0          u/node=2  err:  9.6e-02  2.4e-02  6.1e-03  1.5e-03  3.8e-04   orders:  1.98  2.00  2.00  2.00
+Shepard-Taylor embedded alpha=4 c=3.0          u/node=2  err:  1.0e-01  2.5e-02  6.4e-03  1.6e-03  4.0e-04   orders:  1.99  2.00  2.00  2.00
+Shepard-Taylor full 4-jet alpha=6 c=1.0        u/node=5  err:  1.7e-02  8.4e-04  4.3e-05  2.3e-06  2.9e-07   orders:  4.37  4.28  4.22  3.01
+Shepard-Taylor full 4-jet alpha=6 c=1.5        u/node=5  err:  1.1e-02  5.8e-04  3.1e-05  1.9e-06  7.1e-07   orders:  4.27  4.23  4.05  1.38
+Shepard-Taylor full 4-jet alpha=6 c=2.0        u/node=5  err:  4.0e-03  2.0e-04  1.1e-05  3.4e-07  1.2e-06   orders:  4.28  4.27  4.95 -1.79

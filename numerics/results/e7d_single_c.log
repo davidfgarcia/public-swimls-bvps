@@ -1,0 +1,48 @@
+strong G=4, single 3.0h    size    5: err 1.284e-06  unknowns     39  nnz/row   39.0  factor    0.00M  assembly     0.31 s  solve    0.00 s  total     0.31 s  peak 0.07 GB
+strong G=4, single 3.0h    size    7: err 1.899e-07  unknowns     95  nnz/row   93.9  factor    0.01M  assembly     0.75 s  solve    0.00 s  total     0.75 s  peak 0.07 GB
+strong G=4, single 3.0h    size    9: err 4.024e-08  unknowns    175  nnz/row  148.1  factor    0.03M  assembly     1.24 s  solve    0.00 s  total     1.24 s  peak 0.08 GB
+strong G=4, single 3.0h    size   13: err 4.261e-09  unknowns    407  nnz/row  211.3  factor    0.14M  assembly     3.28 s  solve    0.01 s  total     3.29 s  peak 0.09 GB
+strong G=4, single 3.0h    size   17: err 8.519e-10  unknowns    735  nnz/row  246.2  factor    0.37M  assembly     5.82 s  solve    0.03 s  total     5.86 s  peak 0.12 GB
+strong G=4, single 3.0h    size   25: err 8.428e-11  unknowns   1679  nnz/row  283.2  factor    1.21M  assembly    13.63 s  solve    0.11 s  total    13.76 s  peak 0.19 GB
+strong G=4, single 3.0h    size   33: err 1.581e-11  unknowns   3007  nnz/row  302.4  factor    3.04M  assembly    27.29 s  solve    0.39 s  total    27.72 s  peak 0.31 GB
+strong G=4, single 3.0h    size   49: err 8.220e-13  unknowns   6815  nnz/row  322.1  factor   11.39M  assembly    65.91 s  solve    2.73 s  total    68.83 s  peak 0.73 GB
+strong G=4, single 3.0h    size   65: err 1.734e-13  unknowns  12159  nnz/row  332.1  factor   28.65M  assembly   130.06 s  solve    9.61 s  total   140.07 s  peak 1.47 GB
+strong G=4, single 3.0h    size   97: err 2.647e-12  unknowns  27455  nnz/row  342.3  factor  102.93M  assembly   378.58 s  solve   52.17 s  total   432.05 s  peak 4.02 GB
+strong G=4, single 3.0h    size 129: skipped (predicted memory or time over the limit)
+collocation, single 3.0h   size    5: err 4.306e-06  unknowns     39  nnz/row   32.0  factor    0.00M  assembly     0.09 s  solve    0.01 s  total     0.11 s  peak 0.07 GB
+collocation, single 3.0h   size    7: err 3.446e-07  unknowns     95  nnz/row   49.5  factor    0.00M  assembly     0.22 s  solve    0.02 s  total     0.24 s  peak 0.07 GB
+collocation, single 3.0h   size    9: err 6.889e-08  unknowns    175  nnz/row   60.6  factor    0.01M  assembly     0.39 s  solve    0.02 s  total     0.42 s  peak 0.07 GB
+collocation, single 3.0h   size   13: err 8.131e-09  unknowns    407  nnz/row   73.7  factor    0.06M  assembly     0.94 s  solve    0.04 s  total     0.98 s  peak 0.08 GB
+collocation, single 3.0h   size   17: err 1.632e-09  unknowns    735  nnz/row   81.2  factor    0.15M  assembly     1.60 s  solve    0.08 s  total     1.69 s  peak 0.08 GB
+collocation, single 3.0h   size   25: err 1.601e-10  unknowns   1679  nnz/row   89.3  factor    0.55M  assembly     3.60 s  solve    0.23 s  total     3.85 s  peak 0.10 GB
+collocation, single 3.0h   size   33: err 3.013e-11  unknowns   3007  nnz/row   93.7  factor    1.23M  assembly     6.74 s  solve    0.51 s  total     7.28 s  peak 0.14 GB
+collocation, single 3.0h   size   49: err 2.772e-12  unknowns   6815  nnz/row   98.2  factor    4.18M  assembly    16.89 s  solve    2.02 s  total    18.98 s  peak 0.25 GB
+collocation, single 3.0h   size   65: err 4.721e-13  unknowns  12159  nnz/row  100.6  factor    9.40M  assembly    34.10 s  solve    4.44 s  total    38.66 s  peak 0.44 GB
+collocation, single 3.0h   size   97: err 2.442e-14  unknowns  27455  nnz/row  103.0  factor   27.68M  assembly    93.91 s  solve   16.46 s  total   110.66 s  peak 0.97 GB
+collocation, single 3.0h   size  129: err 3.264e-14  unknowns  48895  nnz/row  104.2  factor   58.96M  assembly   209.22 s  solve   37.66 s  total   247.38 s  peak 1.70 GB
+
+== Square, + PDE m = 6: work to reach a target error ==
+
+error 1e-06:   time [assembly / solve of the run reaching it] | unknowns | nnz per row | factor nnz
+  strong G=4, single 3.0h                           0.352 s [0.746 / 0.001] |      44 |   93.9 |       1964
+  collocation, single 3.0h                          0.171 s [0.225 / 0.017] |      65 |   49.5 |       2158
+  Galerkin square G=4, + PDE m=6                    0.428 s [0.624 / 0.001] |      59 |   86.9 |       3555
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule        0.177 s [0.218 / 0.017] |      61 |   34.5 |       1840
+
+error 1e-08:   time [assembly / solve of the run reaching it] | unknowns | nnz per row | factor nnz
+  strong G=4, single 3.0h                           2.273 s [3.279 / 0.007] |     295 |  211.3 |      79403
+  collocation, single 3.0h                          0.906 s [0.935 / 0.043] |     375 |   73.7 |      50978
+  Galerkin square G=4, + PDE m=6                    1.614 s [2.631 / 0.005] |     252 |  157.7 |      53947
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule        0.553 s [0.706 / 0.040] |     280 |   45.0 |      25072
+
+error 1e-10:   time [assembly / solve of the run reaching it] | unknowns | nnz per row | factor nnz
+  strong G=4, single 3.0h                          12.923 s [13.628 / 0.115] |    1580 |  283.2 |    1111409
+  collocation, single 3.0h                          4.611 s [6.738 / 0.512] |    1979 |   93.7 |     688041
+  Galerkin square G=4, + PDE m=6                    6.550 s [11.087 / 0.086] |     979 |  198.7 |     453400
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule        2.075 s [2.941 / 0.127] |    1131 |   51.8 |     218491
+
+== Best error ==
+  strong G=4, single 3.0h                        1.73e-13 at size 65 (140.1 s)
+  collocation, single 3.0h                       2.44e-14 at size 97 (110.7 s)
+  Galerkin square G=4, + PDE m=6                 2.57e-12 at size 49 (55.7 s)
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule     3.80e-14 at size 65 (27.6 s)

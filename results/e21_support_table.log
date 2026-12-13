@@ -1,0 +1,149 @@
+columns: variant, m, c, mean non-zeros per row (robin n=257), then the max nodal error for robin n=17, robin n=65, robin n=257, layer n=129 (Gauss points, bump weight)
+hermite  m=3 c=1.25 nnz=  6.0 2.5e-03 1.7e-04 1.1e-05 2.6e-04
+hermite  m=3 c=1.50 nnz=  6.0 1.0e-02 7.0e-04 4.5e-05 1.1e-03
+hermite  m=3 c=1.75 nnz=  6.0 6.9e-03 4.8e-04 3.1e-05 7.2e-04
+hermite  m=3 c=2.00 nnz=  8.0 2.1e-02 1.7e-03 1.1e-04 2.6e-03
+hermite  m=3 c=2.25 nnz= 10.0 2.9e-02 2.3e-03 1.5e-04 3.4e-03
+hermite  m=3 c=2.50 nnz= 10.0 3.1e-02 2.5e-03 1.6e-04 3.7e-03
+hermite  m=3 c=2.75 nnz= 10.0 3.2e-02 2.6e-03 1.7e-04 3.8e-03
+hermite  m=3 c=3.00 nnz= 12.0 3.7e-02 3.0e-03 2.0e-04 4.4e-03
+hermite  m=3 c=3.50 nnz= 13.9 5.5e-02 4.9e-03 3.3e-04 7.0e-03
+hermite  m=3 c=4.00 nnz= 15.9 6.1e-02 5.5e-03 3.7e-04 7.9e-03
+hermite  m=3 c=4.50 nnz= 17.9 8.1e-02 8.0e-03 5.5e-04 1.1e-02
+  -> hermite m=3: c = 1.25
+hermite  m=4 c=1.25 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=4 c=1.50 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=4 c=1.75 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=4 c=2.00 nnz=  8.0 1.8e-05 6.0e-08 2.3e-10 3.4e-06
+hermite  m=4 c=2.25 nnz= 10.0 9.2e-06 3.0e-08 1.4e-10 2.3e-06
+hermite  m=4 c=2.50 nnz= 10.0 2.8e-05 1.2e-07 5.1e-10 8.5e-06
+hermite  m=4 c=2.75 nnz= 10.0 5.5e-05 1.8e-07 6.3e-10 8.3e-06
+hermite  m=4 c=3.00 nnz= 12.0 1.7e-04 5.4e-07 2.0e-09 2.0e-05
+hermite  m=4 c=3.50 nnz= 13.9 7.9e-05 2.8e-07 1.1e-09 1.6e-05
+hermite  m=4 c=4.00 nnz= 15.9 2.5e-04 8.1e-07 3.0e-09 3.9e-05
+hermite  m=4 c=4.50 nnz= 17.9 5.9e-04 2.0e-06 6.8e-09 9.6e-05
+  -> hermite m=4: c = 2.0
+hermite  m=5 c=1.25 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=5 c=1.50 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=5 c=1.75 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=5 c=2.00 nnz=  8.0 8.0e-06 3.0e-08 1.1e-10 2.8e-06
+hermite  m=5 c=2.25 nnz= 10.0 4.8e-06 1.8e-08 5.9e-11 1.7e-06
+hermite  m=5 c=2.50 nnz= 10.0 1.0e-05 3.8e-08 1.3e-10 3.4e-06
+hermite  m=5 c=2.75 nnz= 10.0 7.8e-06 3.0e-08 1.3e-10 2.6e-06
+hermite  m=5 c=3.00 nnz= 12.0 9.2e-05 3.5e-07 1.4e-09 2.8e-05
+hermite  m=5 c=3.50 nnz= 13.9 6.3e-05 2.4e-07 8.4e-10 1.9e-05
+hermite  m=5 c=4.00 nnz= 15.9 5.9e-04 7.4e-07 1.7e-09 2.7e-05
+hermite  m=5 c=4.50 nnz= 17.9 2.5e-04 9.9e-07 3.8e-09 7.2e-05
+  -> hermite m=5: c = 2.0
+hermite  m=6 c=1.25 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=6 c=1.50 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=6 c=1.75 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=6 c=2.00 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=6 c=2.25 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=6 c=2.50 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=6 c=2.75 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=6 c=3.00 nnz= 12.0 3.3e-07 8.4e-11 1.2e-10 4.9e-08
+hermite  m=6 c=3.50 nnz= 13.9 2.7e-07 7.8e-11 1.6e-11 4.9e-08
+hermite  m=6 c=4.00 nnz= 15.9 5.8e-07 1.5e-10 2.0e-11 5.5e-08
+hermite  m=6 c=4.50 nnz= 17.9 4.1e-06 1.0e-09 3.3e-11 3.6e-07
+  -> hermite m=6: c = 3.5
+hermite  m=7 c=1.25 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=7 c=1.50 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=7 c=1.75 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=7 c=2.00 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=7 c=2.25 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=7 c=2.50 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=7 c=2.75 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=7 c=3.00 nnz= 12.0 7.9e-08 2.0e-11 2.6e-11 1.6e-08
+hermite  m=7 c=3.50 nnz= 13.9 3.0e-07 7.3e-11 1.9e-11 5.9e-08
+hermite  m=7 c=4.00 nnz= 15.9 9.5e-07 2.8e-10 4.8e-11 1.6e-07
+hermite  m=7 c=4.50 nnz= 17.9 9.9e-07 2.8e-10 3.9e-11 1.8e-07
+  -> hermite m=7: c = 3.0
+hermite  m=8 c=1.25 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=8 c=1.50 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=8 c=1.75 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=8 c=2.00 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=8 c=2.25 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=8 c=2.50 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=8 c=2.75 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=8 c=3.00 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=8 c=3.50 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+hermite  m=8 c=4.00 nnz= 15.9 2.4e-09 2.3e-12 2.0e-10 8.4e-10
+hermite  m=8 c=4.50 nnz= 17.9 5.9e-09 1.3e-11 9.7e-11 1.6e-09
+  -> hermite m=8: c = None
+embedded m=3 c=1.25 nnz=  6.0 3.0e-03 1.9e-04 1.2e-05 2.8e-04
+embedded m=3 c=1.50 nnz=  6.0 3.6e-03 2.3e-04 1.4e-05 3.4e-04
+embedded m=3 c=1.75 nnz=  6.0 2.7e-03 1.6e-04 1.0e-05 2.4e-04
+embedded m=3 c=2.00 nnz=  8.0 2.2e-03 1.3e-04 7.9e-06 1.9e-04
+embedded m=3 c=2.25 nnz= 10.0 2.3e-03 1.3e-04 8.1e-06 1.9e-04
+embedded m=3 c=2.50 nnz= 10.0 2.5e-03 1.4e-04 8.8e-06 2.1e-04
+embedded m=3 c=2.75 nnz= 10.0 2.3e-03 1.3e-04 8.0e-06 1.9e-04
+embedded m=3 c=3.00 nnz= 12.0 2.0e-03 1.1e-04 6.6e-06 1.5e-04
+embedded m=3 c=3.50 nnz= 13.9 1.7e-03 8.3e-05 4.8e-06 1.1e-04
+embedded m=3 c=4.00 nnz= 15.9 1.4e-03 5.5e-05 2.9e-06 6.5e-05
+embedded m=3 c=4.50 nnz= 17.9 1.1e-03 2.2e-05 6.5e-07 1.4e-05
+  -> embedded m=3: c = 4.5
+embedded m=4 c=1.25 nnz=  6.0 4.5e-06 1.8e-08 1.4e-10 1.7e-06
+embedded m=4 c=1.50 nnz=  6.0 2.3e-05 9.1e-08 3.3e-10 6.0e-06
+embedded m=4 c=1.75 nnz=  6.0 2.1e-05 8.1e-08 3.4e-10 5.2e-06
+embedded m=4 c=2.00 nnz=  8.0 2.5e-05 9.8e-08 4.0e-10 6.0e-06
+embedded m=4 c=2.25 nnz= 10.0 3.3e-05 1.3e-07 5.1e-10 6.8e-06
+embedded m=4 c=2.50 nnz= 10.0 3.6e-05 1.4e-07 5.2e-10 7.2e-06
+embedded m=4 c=2.75 nnz= 10.0 3.9e-05 1.5e-07 5.9e-10 7.5e-06
+embedded m=4 c=3.00 nnz= 12.0 4.0e-05 1.6e-07 6.2e-10 7.8e-06
+embedded m=4 c=3.50 nnz= 13.9 4.9e-05 1.9e-07 7.4e-10 9.0e-06
+embedded m=4 c=4.00 nnz= 15.9 5.5e-05 2.1e-07 8.5e-10 9.8e-06
+embedded m=4 c=4.50 nnz= 17.9 6.3e-05 2.5e-07 9.8e-10 1.1e-05
+  -> embedded m=4: c = 1.25
+embedded m=5 c=1.25 nnz=  6.0 3.0e-05 1.2e-07 4.0e-09 1.1e-05
+embedded m=5 c=1.50 nnz=  6.0 3.6e-06 1.4e-08 5.0e-11 1.4e-06
+embedded m=5 c=1.75 nnz=  6.0 4.1e-06 1.6e-08 8.6e-11 1.5e-06
+embedded m=5 c=2.00 nnz=  8.0 1.1e-05 4.2e-08 1.4e-10 3.8e-06
+embedded m=5 c=2.25 nnz= 10.0 1.2e-05 4.5e-08 1.9e-10 4.2e-06
+embedded m=5 c=2.50 nnz= 10.0 1.3e-05 5.0e-08 2.0e-10 4.1e-06
+embedded m=5 c=2.75 nnz= 10.0 9.2e-06 3.4e-08 1.3e-10 2.7e-06
+embedded m=5 c=3.00 nnz= 12.0 6.1e-06 2.2e-08 8.7e-11 1.7e-06
+embedded m=5 c=3.50 nnz= 13.9 1.3e-05 4.7e-08 1.8e-10 3.7e-06
+embedded m=5 c=4.00 nnz= 15.9 1.0e-05 3.7e-08 1.5e-10 2.7e-06
+embedded m=5 c=4.50 nnz= 17.9 1.1e-05 4.1e-08 1.5e-10 2.7e-06
+  -> embedded m=5: c = 1.5
+embedded m=6 c=1.25 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+embedded m=6 c=1.50 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+embedded m=6 c=1.75 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+embedded m=6 c=2.00 nnz=  8.0 4.3e-08 1.1e-11 6.0e-12 1.5e-08
+embedded m=6 c=2.25 nnz= 10.0 3.5e-08 9.4e-12 2.0e-11 1.6e-08
+embedded m=6 c=2.50 nnz= 10.0 1.4e-07 3.9e-11 4.0e-12 3.7e-08
+embedded m=6 c=2.75 nnz= 10.0 9.7e-08 3.0e-11 2.4e-12 2.9e-08
+embedded m=6 c=3.00 nnz= 12.0 1.5e-07 3.7e-11 3.8e-12 4.2e-08
+embedded m=6 c=3.50 nnz= 13.9 3.1e-07 8.5e-11 1.7e-11 5.7e-08
+embedded m=6 c=4.00 nnz= 15.9 7.7e-07 1.8e-10 1.6e-11 1.4e-07
+embedded m=6 c=4.50 nnz= 17.9 1.2e-06 3.1e-10 1.9e-12 1.4e-07
+  -> embedded m=6: c = None
+embedded m=7 c=1.25 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+embedded m=7 c=1.50 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+embedded m=7 c=1.75 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+embedded m=7 c=2.00 nnz=  8.0 7.5e-09 9.1e-12 9.2e-11 1.7e-09
+embedded m=7 c=2.25 nnz= 10.0 8.6e-09 1.3e-12 1.4e-11 1.9e-09
+embedded m=7 c=2.50 nnz= 10.0 3.0e-08 7.5e-12 5.9e-12 6.0e-09
+embedded m=7 c=2.75 nnz= 10.0 2.8e-08 6.2e-12 8.5e-12 5.6e-09
+embedded m=7 c=3.00 nnz= 12.0 2.5e-07 6.4e-11 2.3e-11 5.0e-08
+embedded m=7 c=3.50 nnz= 13.9 2.6e-07 6.8e-11 4.0e-12 4.9e-08
+embedded m=7 c=4.00 nnz= 15.9 9.9e-08 2.4e-11 3.5e-12 1.8e-08
+embedded m=7 c=4.50 nnz= 17.9 3.8e-07 1.1e-10 2.3e-11 6.9e-08
+  -> embedded m=7: c = None
+embedded m=8 c=1.25 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+embedded m=8 c=1.50 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+embedded m=8 c=1.75 nnz=  nan fail:LinAlgError fail:LinAlgError fail:LinAlgError fail:LinAlgError
+embedded m=8 c=2.00 nnz=  8.0 7.1e-11 2.7e-13 1.7e-11 1.3e-11
+embedded m=8 c=2.25 nnz= 10.0 8.5e-11 4.1e-12 3.3e-11 1.5e-11
+embedded m=8 c=2.50 nnz= 10.0 9.1e-11 3.8e-13 2.7e-11 3.1e-11
+embedded m=8 c=2.75 nnz= 10.0 3.2e-10 4.1e-13 2.8e-11 4.5e-11
+embedded m=8 c=3.00 nnz= 12.0 5.3e-09 3.7e-13 6.2e-12 2.2e-10
+embedded m=8 c=3.50 nnz= 13.9 1.2e-09 4.3e-13 1.2e-11 3.8e-10
+embedded m=8 c=4.00 nnz= 15.9 1.1e-09 3.5e-13 5.7e-12 3.3e-10
+embedded m=8 c=4.50 nnz= 17.9 1.7e-09 1.5e-12 1.8e-11 6.5e-10
+  -> embedded m=8: c = None
+smallest tested c (0.25 grid) at which all four cases solve with a finite error: hermite m=3: 1.25, hermite m=4: 2.0, hermite m=5: 2.0, hermite m=6: 3.0, hermite m=7: 3.0, hermite m=8: 4.0, embedded m=3: 1.25, embedded m=4: 1.25, embedded m=5: 1.25, embedded m=6: 2.0, embedded m=7: 2.0, embedded m=8: 2.0
+within-2x-of-best pick (not the paper's rule): hermite m=3: 1.25, hermite m=4: 2.0, hermite m=5: 2.0, hermite m=6: 3.5, hermite m=7: 3.0, hermite m=8: None, embedded m=3: 4.5, embedded m=4: 1.25, embedded m=5: 1.5, embedded m=6: None, embedded m=7: None, embedded m=8: None
+end count c: hermite m=3: 1.25, hermite m=4: 2.0, hermite m=5: 2.0, hermite m=6: 3.0, hermite m=7: 3.0, hermite m=8: 4.0, embedded m=3: 1.25, embedded m=4: 1.25, embedded m=5: 1.25, embedded m=6: 2.0, embedded m=7: 2.0, embedded m=8: 2.0
+paper table (PAPER_C): hermite m=3: 1.25, hermite m=4: 2.0, hermite m=5: 2.0, hermite m=6: 3.0, hermite m=7: 3.0, hermite m=8: 4.0, embedded m=3: 1.25, embedded m=4: 1.25, embedded m=5: 1.5, embedded m=6: 2.0, embedded m=7: 2.25, embedded m=8: 2.0

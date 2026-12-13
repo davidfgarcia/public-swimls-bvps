@@ -1,0 +1,6 @@
+(D) layer solves, n = 65, symmetric pairs inside a band; eps = kappa h^2 swept over 0.5..1.5 kappa*; error relative to Gauss points at the same kappa
+  embedded m=4 (0.177, 0.823) kappa* = 0.1223   : max error / Gauss = 5.8e+02, median 50.1
+  hermite  m=4 (0.119, 0.881) kappa* = 0.7415   : max error / Gauss = 7.5e+01, median 17.8
+  embedded m=5 (0.449, 0.551) kappa* = 0.03232  : max error / Gauss = 5.8e+03, median 7.3
+  hermite  m=6 (0.134, 0.866) kappa* = 0.133    : max error / Gauss = 5.0e+03, median 30.7
+  embedded m=6 (0.3, 0.700) no crossing       : max error / Gauss = 1.2e-01, median 0.1

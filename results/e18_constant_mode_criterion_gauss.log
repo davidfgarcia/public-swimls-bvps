@@ -1,0 +1,62 @@
+(A) theta = 0 on (0, 1/2): psi_1 > 0, O < 0; zeros s_psi of psi_2 and s_E of E
+  c=2.0 m=3: psi_1>0 True, O<0 True, s_psi = 0.3519, s_E = 0.4245, single zeros with s_psi < s_E: True
+  c=2.0 m=4: psi_1>0 True, O<0 True, s_psi = 0.3521, s_E = 0.4239, single zeros with s_psi < s_E: True
+  c=2.0 m=5: psi_1>0 True, O<0 True, s_psi = 0.3527, s_E = 0.4243, single zeros with s_psi < s_E: True
+  c=2.0 m=6: psi_1>0 True, O<0 True, s_psi = 0.3534, s_E = 0.4235, single zeros with s_psi < s_E: True
+  c=2.0 m=7: psi_1>0 True, O<0 True, s_psi = 0.3541, s_E = 0.4241, single zeros with s_psi < s_E: True
+  c=2.0 m=8: psi_1>0 True, O<0 True, s_psi = 0.3555, s_E = 0.4229, single zeros with s_psi < s_E: True
+  c=2.5 m=3: psi_1>0 True, O<0 True, s_psi = 0.3482, s_E = 0.4243, single zeros with s_psi < s_E: True
+  c=2.5 m=4: psi_1>0 True, O<0 True, s_psi = 0.3482, s_E = 0.4240, single zeros with s_psi < s_E: True
+  c=2.5 m=5: psi_1>0 True, O<0 True, s_psi = 0.3485, s_E = 0.4241, single zeros with s_psi < s_E: True
+  c=2.5 m=6: psi_1>0 True, O<0 True, s_psi = 0.3486, s_E = 0.4238, single zeros with s_psi < s_E: True
+  c=2.5 m=7: psi_1>0 True, O<0 True, s_psi = 0.3489, s_E = 0.4240, single zeros with s_psi < s_E: True
+  c=2.5 m=8: psi_1>0 True, O<0 True, s_psi = 0.3492, s_E = 0.4236, single zeros with s_psi < s_E: True
+  c=3.0 m=3: psi_1>0 True, O<0 True, s_psi = 0.3457, s_E = 0.4241, single zeros with s_psi < s_E: True
+  c=3.0 m=4: psi_1>0 True, O<0 True, s_psi = 0.3457, s_E = 0.4239, single zeros with s_psi < s_E: True
+  c=3.0 m=5: psi_1>0 True, O<0 True, s_psi = 0.3458, s_E = 0.4240, single zeros with s_psi < s_E: True
+  c=3.0 m=6: psi_1>0 True, O<0 True, s_psi = 0.3459, s_E = 0.4238, single zeros with s_psi < s_E: True
+  c=3.0 m=7: psi_1>0 True, O<0 True, s_psi = 0.3460, s_E = 0.4239, single zeros with s_psi < s_E: True
+  c=3.0 m=8: psi_1>0 True, O<0 True, s_psi = 0.3461, s_E = 0.4238, single zeros with s_psi < s_E: True
+(A') Hermite variant (no second-derivative slot): R_a = 1, so det S(0) = R_b(s2) - R_b(s1);
+     psi_1 > 0 and O < 0 on (0, 1/2) make it negative for every pair s1 < 1/2 < s2
+  c = paper_c + 0.0: m=3: True  m=4: True  m=5: True  m=6: True  m=7: True  m=8: True
+  c = paper_c + 0.5: m=3: True  m=4: True  m=5: True  m=6: True  m=7: True  m=8: True
+  c = paper_c + 1.0: m=3: True  m=4: True  m=5: True  m=6: True  m=7: True  m=8: True
+(B) theta = pi: s in (0, 1/2) where tR_a or tR_b vanishes for some kappa > 0
+  m=3: tR_a can vanish for s in none;  tR_b can vanish for s in [0.425, 0.495]
+  m=4: tR_a can vanish for s in [0.490, 0.495];  tR_b can vanish for s in [0.425, 0.495]
+  m=5: tR_a can vanish for s in none;  tR_b can vanish for s in [0.425, 0.495]
+  m=6: tR_a can vanish for s in none;  tR_b can vanish for s in [0.425, 0.495]
+  m=7: tR_a can vanish for s in none;  tR_b can vanish for s in [0.425, 0.495]
+  m=8: tR_a can vanish for s in none;  tR_b can vanish for s in [0.425, 0.495]
+(C) pair map: real-axis crossings over kappa in [1e-4, 1e4] (rows s1, columns s2)
+  m=4:  . safe   0 constant mode   p sawtooth   B both
+   s1\s2 0.55 0.60 0.65 0.70 0.75 0.80 0.85 0.90 0.95
+   0.05     B    0    .    .    .    .    .    .    .
+   0.10     B    0    .    .    .    .    .    .    .
+   0.15     B    0    .    .    .    .    .    .    .
+   0.20     B    0    .    .    .    .    .    .    .
+   0.25     B    0    .    .    .    .    .    .    .
+   0.30     B    0    .    .    .    .    .    .    .
+   0.35     B    0    .    .    .    .    .    .    .
+   0.40     p    0    0    0    0    0    0    0    0
+   0.45     p    p    B    B    B    B    B    B    B
+  m=6:  . safe   0 constant mode   p sawtooth   B both
+   s1\s2 0.55 0.60 0.65 0.70 0.75 0.80 0.85 0.90 0.95
+   0.05     B    0    .    .    .    .    .    .    .
+   0.10     0    0    .    .    .    .    .    .    .
+   0.15     0    0    .    .    .    .    .    .    .
+   0.20     B    0    .    .    .    .    .    .    .
+   0.25     B    0    .    .    .    .    .    .    .
+   0.30     B    0    .    .    .    .    .    .    .
+   0.35     B    0    .    .    .    .    .    .    .
+   0.40     p    0    0    0    0    0    0    0    0
+   0.45     p    p    B    B    B    B    0    0    B
+(D) layer solves, n = 65, eps = kappa h^2 swept over 0.5..1.5 kappa*; error relative to
+    Gauss points at the same kappa (Gauss: no real-axis crossing at any kappa)
+  m=4 (0.45, 0.55) theta=pi    kappa* = 0.003847 : max error / Gauss = 1.6e+03 at 0.50 kappa*, median ratio 40.2
+  m=4 (0.15, 0.55) theta=pi    kappa* = 0.5565   : max error / Gauss = 1.4e+11 at 0.80 kappa*, median ratio 285.3
+  m=4 (0.15, 0.55) theta=0     kappa* = 0.3977   : max error / Gauss = 8.9e+10 at 1.10 kappa*, median ratio 468.5
+  m=6 (0.15, 0.55) theta=0     kappa* = 0.3293   : max error / Gauss = 3.0e+11 at 0.80 kappa*, median ratio 48.3
+  m=4 (0.4, 0.6) theta=0       kappa* = 0.005824 : max error / Gauss = 2.5e+02 at 0.55 kappa*, median ratio 34.1
+  m=4 (0.3, 0.7) no crossing   none              : max error / Gauss = 2.9e+00 at 0.50 kappa*, median ratio 2.3

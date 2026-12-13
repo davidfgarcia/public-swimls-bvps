@@ -1,0 +1,278 @@
+robin           m=4 col y,y'         c=2.00 n=    9: L2 1.77e-04 nodes 3.13e-04  nnz/row   6.9 factor      178  time   0.0072 s [0.0068 / 0.0003]
+robin           m=4 col y,y'         c=2.00 n=   17: L2 9.75e-06 nodes 1.79e-05  nnz/row   7.4 factor      338  time   0.0119 s [0.0116 / 0.0003]
+robin           m=4 col y,y'         c=2.00 n=   33: L2 5.48e-07 nodes 1.02e-06  nnz/row   7.7 factor      658  time   0.0165 s [0.0162 / 0.0003]
+robin           m=4 col y,y'         c=2.00 n=   65: L2 3.20e-08 nodes 6.02e-08  nnz/row   7.8 factor     1298  time   0.0349 s [0.0346 / 0.0003]
+robin           m=4 col y,y'         c=2.00 n=  129: L2 1.93e-09 nodes 3.64e-09  nnz/row   7.9 factor     2578  time   0.0605 s [0.0601 / 0.0004]
+robin           m=4 col y,y'         c=2.00 n=  257: L2 1.26e-10 nodes 2.28e-10  nnz/row   8.0 factor     5138  time   0.1271 s [0.1264 / 0.0007]
+robin           m=4 col y,y'         c=2.00 n=  513: L2 1.41e-10 nodes 1.58e-10  nnz/row   8.0 factor    10258  time   0.2280 s [0.2271 / 0.0008]
+robin           m=4 col y,y'         c=2.00 n= 1025: L2 2.57e-10 nodes 3.46e-10  nnz/row   8.0 factor    20498  time   0.4856 s [0.4837 / 0.0018]
+robin           m=4 col +ODE         c=1.25 n=    9: L2 5.39e-05 nodes 7.29e-05  nnz/row   5.3 factor      150  time   0.0049 s [0.0046 / 0.0002]
+robin           m=4 col +ODE         c=1.25 n=   17: L2 3.34e-06 nodes 4.54e-06  nnz/row   5.6 factor      294  time   0.0082 s [0.0080 / 0.0002]
+robin           m=4 col +ODE         c=1.25 n=   33: L2 2.08e-07 nodes 2.84e-07  nnz/row   5.8 factor      582  time   0.0158 s [0.0155 / 0.0002]
+robin           m=4 col +ODE         c=1.25 n=   65: L2 1.30e-08 nodes 1.78e-08  nnz/row   5.9 factor     1158  time   0.0333 s [0.0329 / 0.0004]
+robin           m=4 col +ODE         c=1.25 n=  129: L2 8.01e-10 nodes 1.08e-09  nnz/row   6.0 factor     2310  time   0.0616 s [0.0611 / 0.0004]
+robin           m=4 col +ODE         c=1.25 n=  257: L2 8.94e-11 nodes 1.43e-10  nnz/row   6.0 factor     4612  time   0.1307 s [0.1302 / 0.0005]
+robin           m=4 col +ODE         c=1.25 n=  513: L2 2.36e-10 nodes 2.57e-10  nnz/row   6.0 factor     9220  time   0.2492 s [0.2483 / 0.0008]
+robin           m=4 col +ODE         c=1.25 n= 1025: L2 3.26e-10 nodes 3.61e-10  nnz/row   6.0 factor    18436  time   0.4843 s [0.4825 / 0.0017]
+robin           m=4 strong G=4 y,y'  c=2.00 n=    9: L2 3.95e-05 nodes 7.42e-05  nnz/row  10.7 factor      276  time   0.0121 s [0.0118 / 0.0002]
+robin           m=4 strong G=4 y,y'  c=2.00 n=   17: L2 2.28e-06 nodes 4.35e-06  nnz/row  12.2 factor      536  time   0.0235 s [0.0232 / 0.0003]
+robin           m=4 strong G=4 y,y'  c=2.00 n=   33: L2 1.35e-07 nodes 2.57e-07  nnz/row  13.1 factor     1108  time   0.0473 s [0.0469 / 0.0004]
+robin           m=4 strong G=4 y,y'  c=2.00 n=   65: L2 8.19e-09 nodes 1.55e-08  nnz/row  13.5 factor     2296  time   0.0707 s [0.0703 / 0.0003]
+robin           m=4 strong G=4 y,y'  c=2.00 n=  129: L2 5.10e-10 nodes 9.63e-10  nnz/row  13.8 factor     4600  time   0.1287 s [0.1282 / 0.0005]
+robin           m=4 strong G=4 y,y'  c=2.00 n=  257: L2 9.79e-11 nodes 1.33e-10  nnz/row  13.9 factor     9208  time   0.2721 s [0.2711 / 0.0009]
+robin           m=4 strong G=4 y,y'  c=2.00 n=  513: L2 8.86e-11 nodes 1.11e-10  nnz/row  13.9 factor    18424  time   0.4931 s [0.4919 / 0.0012]
+robin           m=4 strong G=4 y,y'  c=2.00 n= 1025: L2 4.68e-10 nodes 5.36e-10  nnz/row  14.0 factor    36856  time   0.9968 s [0.9938 / 0.0028]
+robin           m=4 strong G=4 +ODE  c=1.25 n=    9: L2 9.98e-06 nodes 1.41e-05  nnz/row   8.2 factor      210  time   0.0108 s [0.0106 / 0.0002]
+robin           m=4 strong G=4 +ODE  c=1.25 n=   17: L2 5.50e-07 nodes 8.24e-07  nnz/row   9.1 factor      418  time   0.0183 s [0.0180 / 0.0002]
+robin           m=4 strong G=4 +ODE  c=1.25 n=   33: L2 3.28e-08 nodes 4.99e-08  nnz/row   9.5 factor      834  time   0.0412 s [0.0407 / 0.0005]
+robin           m=4 strong G=4 +ODE  c=1.25 n=   65: L2 2.02e-09 nodes 3.08e-09  nnz/row   9.8 factor     1664  time   0.0682 s [0.0678 / 0.0004]
+robin           m=4 strong G=4 +ODE  c=1.25 n=  129: L2 1.29e-10 nodes 1.96e-10  nnz/row   9.9 factor     3326  time   0.1411 s [0.1407 / 0.0004]
+robin           m=4 strong G=4 +ODE  c=1.25 n=  257: L2 1.30e-10 nodes 1.49e-10  nnz/row   9.9 factor     6654  time   0.2708 s [0.2701 / 0.0006]
+robin           m=4 strong G=4 +ODE  c=1.25 n=  513: L2 3.79e-10 nodes 4.30e-10  nnz/row  10.0 factor    13310  time   0.5593 s [0.5583 / 0.0009]
+robin           m=4 strong G=2 y,y'  c=2.00 n=    9: L2 1.77e-04 nodes 3.13e-04  nnz/row  10.7 factor      280  time   0.0053 s [0.0051 / 0.0002]
+robin           m=4 strong G=2 y,y'  c=2.00 n=   17: L2 9.75e-06 nodes 1.79e-05  nnz/row  12.2 factor      574  time   0.0087 s [0.0085 / 0.0002]
+robin           m=4 strong G=2 y,y'  c=2.00 n=   33: L2 5.48e-07 nodes 1.02e-06  nnz/row  13.1 factor     1150  time   0.0167 s [0.0164 / 0.0003]
+robin           m=4 strong G=2 y,y'  c=2.00 n=   65: L2 3.20e-08 nodes 6.02e-08  nnz/row  13.5 factor     2302  time   0.0347 s [0.0342 / 0.0003]
+robin           m=4 strong G=2 y,y'  c=2.00 n=  129: L2 1.93e-09 nodes 3.64e-09  nnz/row  13.8 factor     4606  time   0.0663 s [0.0657 / 0.0006]
+robin           m=4 strong G=2 y,y'  c=2.00 n=  257: L2 1.27e-10 nodes 2.29e-10  nnz/row  13.9 factor     9214  time   0.1212 s [0.1204 / 0.0007]
+robin           m=4 strong G=2 y,y'  c=2.00 n=  513: L2 1.44e-10 nodes 1.63e-10  nnz/row  13.9 factor    19434  time   0.2523 s [0.2511 / 0.0012]
+robin           m=4 strong G=2 y,y'  c=2.00 n= 1025: L2 2.30e-10 nodes 3.20e-10  nnz/row  14.0 factor    38890  time   0.5243 s [0.5218 / 0.0024]
+robin           m=6 col y,y'         c=3.00 n=    9: L2 1.23e-05 nodes 1.70e-05  nnz/row   9.6 factor      248  time   0.0053 s [0.0051 / 0.0002]
+robin           m=6 col y,y'         c=3.00 n=   17: L2 2.28e-07 nodes 3.27e-07  nnz/row  10.7 factor      472  time   0.0096 s [0.0093 / 0.0003]
+robin           m=6 col y,y'         c=3.00 n=   33: L2 3.56e-09 nodes 5.27e-09  nnz/row  11.3 factor      920  time   0.0165 s [0.0162 / 0.0003]
+robin           m=6 col y,y'         c=3.00 n=   65: L2 5.61e-11 nodes 8.37e-11  nnz/row  11.7 factor     1816  time   0.0326 s [0.0322 / 0.0003]
+robin           m=6 col y,y'         c=3.00 n=  129: L2 1.94e-11 nodes 2.19e-11  nnz/row  11.8 factor     3608  time   0.0683 s [0.0678 / 0.0005]
+robin           m=6 col y,y'         c=3.00 n=  257: L2 1.05e-10 nodes 1.17e-10  nnz/row  11.9 factor     7192  time   0.1225 s [0.1219 / 0.0006]
+robin           m=6 col y,y'         c=3.00 n=  513: L2 4.23e-10 nodes 4.70e-10  nnz/row  12.0 factor    14360  time   0.2474 s [0.2459 / 0.0014]
+robin           m=6 col +ODE         c=2.00 n=    9: L2 1.67e-06 nodes 2.30e-06  nnz/row   6.9 factor      178  time   0.0075 s [0.0070 / 0.0004]
+robin           m=6 col +ODE         c=2.00 n=   17: L2 3.14e-08 nodes 4.28e-08  nnz/row   7.4 factor      338  time   0.0153 s [0.0150 / 0.0003]
+robin           m=6 col +ODE         c=2.00 n=   33: L2 5.33e-10 nodes 7.23e-10  nnz/row   7.7 factor      658  time   0.0310 s [0.0305 / 0.0004]
+robin           m=6 col +ODE         c=2.00 n=   65: L2 8.33e-12 nodes 1.13e-11  nnz/row   7.8 factor     1298  time   0.0351 s [0.0347 / 0.0003]
+robin           m=6 col +ODE         c=2.00 n=  129: L2 1.59e-12 nodes 1.83e-12  nnz/row   7.9 factor     2578  time   0.0695 s [0.0691 / 0.0004]
+robin           m=6 col +ODE         c=2.00 n=  257: L2 5.76e-12 nodes 6.37e-12  nnz/row   8.0 factor     5138  time   0.1359 s [0.1352 / 0.0006]
+robin           m=6 col +ODE         c=2.00 n=  513: L2 8.44e-12 nodes 9.36e-12  nnz/row   8.0 factor    10258  time   0.2587 s [0.2577 / 0.0010]
+robin           m=6 strong G=4 y,y'  c=3.00 n=    9: L2 3.80e-06 nodes 6.22e-06  nnz/row  14.2 factor      286  time   0.0091 s [0.0089 / 0.0002]
+robin           m=6 strong G=4 y,y'  c=3.00 n=   17: L2 7.03e-08 nodes 1.27e-07  nnz/row  17.9 factor      816  time   0.0165 s [0.0163 / 0.0002]
+robin           m=6 strong G=4 y,y'  c=3.00 n=   33: L2 1.08e-09 nodes 2.10e-09  nnz/row  19.9 factor     1668  time   0.0322 s [0.0319 / 0.0003]
+robin           m=6 strong G=4 y,y'  c=3.00 n=   65: L2 1.43e-11 nodes 3.06e-11  nnz/row  20.9 factor     3332  time   0.0618 s [0.0614 / 0.0004]
+robin           m=6 strong G=4 y,y'  c=3.00 n=  129: L2 1.37e-13 nodes 2.10e-13  nnz/row  21.5 factor     6890  time   0.1258 s [0.1251 / 0.0006]
+robin           m=6 strong G=4 y,y'  c=3.00 n=  257: L2 1.64e-11 nodes 2.48e-11  nnz/row  21.7 factor    13802  time   0.2441 s [0.2431 / 0.0009]
+robin           m=6 strong G=4 y,y'  c=3.00 n=  513: L2 2.59e-10 nodes 2.90e-10  nnz/row  21.9 factor    27626  time   0.4964 s [0.4944 / 0.0019]
+robin           m=6 strong G=4 +ODE  c=2.00 n=    9: L2 4.90e-07 nodes 6.76e-07  nnz/row  10.7 factor      258  time   0.0099 s [0.0097 / 0.0002]
+robin           m=6 strong G=4 +ODE  c=2.00 n=   17: L2 8.54e-09 nodes 1.18e-08  nnz/row  12.2 factor      536  time   0.0171 s [0.0169 / 0.0002]
+robin           m=6 strong G=4 +ODE  c=2.00 n=   33: L2 1.38e-10 nodes 1.88e-10  nnz/row  13.1 factor     1144  time   0.0323 s [0.0320 / 0.0003]
+robin           m=6 strong G=4 +ODE  c=2.00 n=   65: L2 1.76e-12 nodes 3.34e-12  nnz/row  13.5 factor     2296  time   0.0643 s [0.0639 / 0.0004]
+robin           m=6 strong G=4 +ODE  c=2.00 n=  129: L2 2.21e-11 nodes 2.48e-11  nnz/row  13.8 factor     4600  time   0.1316 s [0.1311 / 0.0005]
+robin           m=6 strong G=4 +ODE  c=2.00 n=  257: L2 6.10e-11 nodes 6.97e-11  nnz/row  13.9 factor     9208  time   0.2703 s [0.2693 / 0.0010]
+robin           m=6 strong G=2 y,y'  c=3.00 n=    9: L2 1.23e-05 nodes 1.70e-05  nnz/row  14.2 factor      296  time   0.0054 s [0.0052 / 0.0002]
+robin           m=6 strong G=2 y,y'  c=3.00 n=   17: L2 2.28e-07 nodes 3.27e-07  nnz/row  17.9 factor      840  time   0.0093 s [0.0091 / 0.0002]
+robin           m=6 strong G=2 y,y'  c=3.00 n=   33: L2 3.56e-09 nodes 5.27e-09  nnz/row  19.9 factor     1672  time   0.0168 s [0.0165 / 0.0003]
+robin           m=6 strong G=2 y,y'  c=3.00 n=   65: L2 5.61e-11 nodes 8.38e-11  nnz/row  20.9 factor     3438  time   0.0322 s [0.0318 / 0.0004]
+robin           m=6 strong G=2 y,y'  c=3.00 n=  129: L2 1.93e-11 nodes 2.17e-11  nnz/row  21.5 factor     6896  time   0.0625 s [0.0618 / 0.0006]
+robin           m=6 strong G=2 y,y'  c=3.00 n=  257: L2 1.06e-10 nodes 1.18e-10  nnz/row  21.7 factor    13808  time   0.1335 s [0.1325 / 0.0010]
+robin           m=6 strong G=2 y,y'  c=3.00 n=  513: L2 4.27e-10 nodes 4.75e-10  nnz/row  21.9 factor    28648  time   0.2525 s [0.2506 / 0.0018]
+layer eps=1e-3  m=4 col y,y'         c=2.00 n=    9: L2 1.41e-02 nodes 1.24e-02  nnz/row   6.8 factor      178  time   0.0079 s [0.0077 / 0.0003]
+layer eps=1e-3  m=4 col y,y'         c=2.00 n=   17: L2 2.50e-03 nodes 5.84e-03  nnz/row   7.4 factor      338  time   0.0141 s [0.0138 / 0.0003]
+layer eps=1e-3  m=4 col y,y'         c=2.00 n=   33: L2 2.31e-04 nodes 8.93e-04  nnz/row   7.7 factor      658  time   0.0151 s [0.0149 / 0.0002]
+layer eps=1e-3  m=4 col y,y'         c=2.00 n=   65: L2 1.27e-05 nodes 6.73e-05  nnz/row   7.8 factor     1298  time   0.0295 s [0.0292 / 0.0003]
+layer eps=1e-3  m=4 col y,y'         c=2.00 n=  129: L2 5.94e-07 nodes 3.35e-06  nnz/row   7.9 factor     2578  time   0.0613 s [0.0608 / 0.0004]
+layer eps=1e-3  m=4 col y,y'         c=2.00 n=  257: L2 3.77e-08 nodes 1.33e-07  nnz/row   8.0 factor     5138  time   0.1158 s [0.1152 / 0.0006]
+layer eps=1e-3  m=4 col y,y'         c=2.00 n=  513: L2 2.75e-09 nodes 8.00e-09  nnz/row   8.0 factor    10258  time   0.2297 s [0.2288 / 0.0009]
+layer eps=1e-3  m=4 col y,y'         c=2.00 n= 1025: L2 1.91e-10 nodes 5.60e-10  nnz/row   8.0 factor    20498  time   0.4449 s [0.4433 / 0.0015]
+layer eps=1e-3  m=4 col y,y'         c=2.00 n= 2049: L2 1.16e-11 nodes 3.62e-11  nnz/row   8.0 factor    40978  time   0.9328 s [0.9287 / 0.0040]
+layer eps=1e-3  m=4 col y,y'         c=2.00 n= 4097: L2 2.64e-11 nodes 5.40e-11  nnz/row   8.0 factor    81938  time   2.5018 s [2.4940 / 0.0075]
+layer eps=1e-3  m=4 col y,y'         c=2.00 n= 8193: L2 6.79e-11 nodes 2.24e-10  nnz/row   8.0 factor   163858  time   4.6849 s [4.6714 / 0.0132]
+layer eps=1e-3  m=4 col +ODE         c=1.25 n=    9: L2 2.77e-02 nodes 1.43e-02  nnz/row   5.2 factor      124  time   0.0075 s [0.0072 / 0.0003]
+layer eps=1e-3  m=4 col +ODE         c=1.25 n=   17: L2 2.56e-03 nodes 4.27e-03  nnz/row   5.6 factor      236  time   0.0135 s [0.0132 / 0.0004]
+layer eps=1e-3  m=4 col +ODE         c=1.25 n=   33: L2 1.62e-04 nodes 4.15e-04  nnz/row   5.8 factor      462  time   0.0278 s [0.0274 / 0.0004]
+layer eps=1e-3  m=4 col +ODE         c=1.25 n=   65: L2 9.66e-06 nodes 2.71e-05  nnz/row   5.9 factor      916  time   0.0300 s [0.0297 / 0.0003]
+layer eps=1e-3  m=4 col +ODE         c=1.25 n=  129: L2 5.93e-07 nodes 1.72e-06  nnz/row   5.9 factor     1826  time   0.0657 s [0.0649 / 0.0007]
+layer eps=1e-3  m=4 col +ODE         c=1.25 n=  257: L2 3.68e-08 nodes 1.08e-07  nnz/row   6.0 factor     3652  time   0.1238 s [0.1232 / 0.0005]
+layer eps=1e-3  m=4 col +ODE         c=1.25 n=  513: L2 2.30e-09 nodes 6.72e-09  nnz/row   6.0 factor     7314  time   0.2417 s [0.2409 / 0.0007]
+layer eps=1e-3  m=4 col +ODE         c=1.25 n= 1025: L2 1.43e-10 nodes 4.21e-10  nnz/row   6.0 factor    14660  time   0.4715 s [0.4702 / 0.0012]
+layer eps=1e-3  m=4 col +ODE         c=1.25 n= 2049: L2 8.03e-12 nodes 2.80e-11  nnz/row   6.0 factor    29400  time   1.2055 s [1.2009 / 0.0044]
+layer eps=1e-3  m=4 col +ODE         c=1.25 n= 4097: L2 2.71e-11 nodes 5.33e-11  nnz/row   6.0 factor    58970  time   2.1926 s [2.1878 / 0.0046]
+layer eps=1e-3  m=4 col +ODE         c=1.25 n= 8193: L2 1.07e-10 nodes 2.60e-10  nnz/row   6.0 factor   118286  time   4.6298 s [4.6171 / 0.0123]
+layer eps=1e-3  m=4 strong G=4 y,y'  c=2.00 n=    9: L2 5.11e-03 nodes 4.00e-03  nnz/row  10.6 factor      268  time   0.0091 s [0.0088 / 0.0002]
+layer eps=1e-3  m=4 strong G=4 y,y'  c=2.00 n=   17: L2 5.19e-04 nodes 9.34e-04  nnz/row  12.2 factor      540  time   0.0161 s [0.0158 / 0.0002]
+layer eps=1e-3  m=4 strong G=4 y,y'  c=2.00 n=   33: L2 4.81e-05 nodes 1.86e-04  nnz/row  13.1 factor     1088  time   0.0313 s [0.0309 / 0.0003]
+layer eps=1e-3  m=4 strong G=4 y,y'  c=2.00 n=   65: L2 3.16e-06 nodes 1.51e-05  nnz/row  13.5 factor     2296  time   0.0701 s [0.0697 / 0.0004]
+layer eps=1e-3  m=4 strong G=4 y,y'  c=2.00 n=  129: L2 2.17e-07 nodes 7.65e-07  nnz/row  13.8 factor     4598  time   0.1149 s [0.1144 / 0.0005]
+layer eps=1e-3  m=4 strong G=4 y,y'  c=2.00 n=  257: L2 1.62e-08 nodes 4.70e-08  nnz/row  13.9 factor     9206  time   0.2307 s [0.2299 / 0.0007]
+layer eps=1e-3  m=4 strong G=4 y,y'  c=2.00 n=  513: L2 1.15e-09 nodes 3.36e-09  nnz/row  13.9 factor    18422  time   0.4879 s [0.4865 / 0.0013]
+layer eps=1e-3  m=4 strong G=4 y,y'  c=2.00 n= 1025: L2 7.70e-11 nodes 2.26e-10  nnz/row  14.0 factor    36863  time   1.0450 s [1.0428 / 0.0021]
+layer eps=1e-3  m=4 strong G=4 y,y'  c=2.00 n= 2049: L2 6.66e-12 nodes 1.52e-11  nnz/row  14.0 factor    77805  time   1.8457 s [1.8415 / 0.0040]
+layer eps=1e-3  m=4 strong G=4 y,y'  c=2.00 n= 4097: L2 1.60e-11 nodes 3.76e-11  nnz/row  14.0 factor   155629  time   5.0642 s [5.0490 / 0.0148]
+layer eps=1e-3  m=4 strong G=4 y,y'  c=2.00 n= 8193: L2 1.03e-10 nodes 1.86e-10  nnz/row  14.0 factor   311277  time   9.1754 s [9.1575 / 0.0173]
+layer eps=1e-3  m=4 strong G=4 +ODE  c=1.25 n=    9: L2 7.43e-03 nodes 1.41e-02  nnz/row   8.1 factor      210  time   0.0137 s [0.0134 / 0.0002]
+layer eps=1e-3  m=4 strong G=4 +ODE  c=1.25 n=   17: L2 6.59e-04 nodes 2.02e-03  nnz/row   9.0 factor      418  time   0.0162 s [0.0159 / 0.0002]
+layer eps=1e-3  m=4 strong G=4 +ODE  c=1.25 n=   33: L2 4.24e-05 nodes 1.52e-04  nnz/row   9.5 factor      826  time   0.0369 s [0.0366 / 0.0003]
+layer eps=1e-3  m=4 strong G=4 +ODE  c=1.25 n=   65: L2 2.30e-06 nodes 7.67e-06  nnz/row   9.7 factor     1666  time   0.0635 s [0.0631 / 0.0003]
+layer eps=1e-3  m=4 strong G=4 +ODE  c=1.25 n=  129: L2 1.24e-07 nodes 3.71e-07  nnz/row   9.9 factor     3330  time   0.1197 s [0.1192 / 0.0004]
+layer eps=1e-3  m=4 strong G=4 +ODE  c=1.25 n=  257: L2 7.03e-09 nodes 2.07e-08  nnz/row   9.9 factor     6658  time   0.2446 s [0.2439 / 0.0006]
+layer eps=1e-3  m=4 strong G=4 +ODE  c=1.25 n=  513: L2 4.16e-10 nodes 1.22e-09  nnz/row  10.0 factor    13321  time   0.5291 s [0.5280 / 0.0010]
+layer eps=1e-3  m=4 strong G=4 +ODE  c=1.25 n= 1025: L2 2.65e-11 nodes 7.90e-11  nnz/row  10.0 factor    26625  time   1.1149 s [1.1130 / 0.0018]
+layer eps=1e-3  m=4 strong G=4 +ODE  c=1.25 n= 2049: L2 8.17e-12 nodes 1.63e-11  nnz/row  10.0 factor    53257  time   2.2950 s [2.2917 / 0.0031]
+layer eps=1e-3  m=4 strong G=4 +ODE  c=1.25 n= 4097: L2 1.24e-10 nodes 1.90e-10  nnz/row  10.0 factor   106505  time   4.9041 s [4.8968 / 0.0069]
+layer eps=1e-3  m=4 strong G=4 +ODE  c=1.25 n= 8193: L2 3.59e-10 nodes 6.73e-10  nnz/row  10.0 factor   212993  time   9.5295 s [9.5057 / 0.0230]
+layer eps=1e-3  m=4 strong G=2 y,y'  c=2.00 n=    9: L2 1.41e-02 nodes 1.24e-02  nnz/row  10.6 factor      264  time   0.0050 s [0.0048 / 0.0002]
+layer eps=1e-3  m=4 strong G=2 y,y'  c=2.00 n=   17: L2 2.50e-03 nodes 5.84e-03  nnz/row  12.2 factor      542  time   0.0122 s [0.0119 / 0.0003]
+layer eps=1e-3  m=4 strong G=2 y,y'  c=2.00 n=   33: L2 2.31e-04 nodes 8.93e-04  nnz/row  13.1 factor     1142  time   0.0167 s [0.0164 / 0.0003]
+layer eps=1e-3  m=4 strong G=2 y,y'  c=2.00 n=   65: L2 1.27e-05 nodes 6.73e-05  nnz/row  13.5 factor     2294  time   0.0328 s [0.0323 / 0.0004]
+layer eps=1e-3  m=4 strong G=2 y,y'  c=2.00 n=  129: L2 5.94e-07 nodes 3.35e-06  nnz/row  13.8 factor     4598  time   0.0610 s [0.0603 / 0.0007]
+layer eps=1e-3  m=4 strong G=2 y,y'  c=2.00 n=  257: L2 3.77e-08 nodes 1.33e-07  nnz/row  13.9 factor     9206  time   0.1269 s [0.1260 / 0.0009]
+layer eps=1e-3  m=4 strong G=2 y,y'  c=2.00 n=  513: L2 2.76e-09 nodes 8.00e-09  nnz/row  13.9 factor    19426  time   0.2753 s [0.2741 / 0.0012]
+layer eps=1e-3  m=4 strong G=2 y,y'  c=2.00 n= 1025: L2 1.91e-10 nodes 5.60e-10  nnz/row  14.0 factor    38895  time   0.5068 s [0.5045 / 0.0021]
+layer eps=1e-3  m=4 strong G=2 y,y'  c=2.00 n= 2049: L2 1.15e-11 nodes 3.63e-11  nnz/row  14.0 factor    77807  time   0.8973 s [0.8930 / 0.0041]
+layer eps=1e-3  m=4 strong G=2 y,y'  c=2.00 n= 4097: L2 2.48e-11 nodes 5.86e-11  nnz/row  14.0 factor   155631  time   2.6166 s [2.6073 / 0.0091]
+layer eps=1e-3  m=4 strong G=2 y,y'  c=2.00 n= 8193: L2 6.61e-11 nodes 2.10e-10  nnz/row  14.0 factor   311277  time   4.0773 s [4.0456 / 0.0312]
+layer eps=1e-3  m=6 col y,y'         c=3.00 n=    9: L2 4.83e-03 nodes 1.92e-03  nnz/row   9.4 factor      241  time   0.0051 s [0.0049 / 0.0002]
+layer eps=1e-3  m=6 col y,y'         c=3.00 n=   17: L2 3.50e-04 nodes 7.33e-04  nnz/row  10.6 factor      472  time   0.0088 s [0.0086 / 0.0002]
+layer eps=1e-3  m=6 col y,y'         c=3.00 n=   33: L2 1.73e-05 nodes 7.10e-05  nnz/row  11.3 factor      920  time   0.0161 s [0.0158 / 0.0003]
+layer eps=1e-3  m=6 col y,y'         c=3.00 n=   65: L2 5.25e-07 nodes 2.60e-06  nnz/row  11.6 factor     1816  time   0.0329 s [0.0326 / 0.0003]
+layer eps=1e-3  m=6 col y,y'         c=3.00 n=  129: L2 8.36e-09 nodes 4.90e-08  nnz/row  11.8 factor     3608  time   0.0795 s [0.0786 / 0.0009]
+layer eps=1e-3  m=6 col y,y'         c=3.00 n=  257: L2 8.90e-11 nodes 6.13e-10  nnz/row  11.9 factor     7192  time   0.1295 s [0.1288 / 0.0007]
+layer eps=1e-3  m=6 col y,y'         c=3.00 n=  513: L2 1.15e-12 nodes 6.04e-12  nnz/row  12.0 factor    14360  time   0.2716 s [0.2704 / 0.0012]
+layer eps=1e-3  m=6 col y,y'         c=3.00 n= 1025: L2 1.82e-12 nodes 4.97e-12  nnz/row  12.0 factor    28696  time   0.4666 s [0.4646 / 0.0019]
+layer eps=1e-3  m=6 col y,y'         c=3.00 n= 2049: L2 3.75e-12 nodes 6.37e-12  nnz/row  12.0 factor    57368  time   1.0291 s [1.0255 / 0.0035]
+layer eps=1e-3  m=6 col +ODE         c=2.00 n=    9: L2 1.08e-02 nodes 7.71e-03  nnz/row   6.8 factor      176  time   0.0051 s [0.0049 / 0.0002]
+layer eps=1e-3  m=6 col +ODE         c=2.00 n=   17: L2 5.97e-04 nodes 1.33e-03  nnz/row   7.4 factor      338  time   0.0089 s [0.0087 / 0.0002]
+layer eps=1e-3  m=6 col +ODE         c=2.00 n=   33: L2 1.63e-05 nodes 6.09e-05  nnz/row   7.7 factor      658  time   0.0190 s [0.0187 / 0.0003]
+layer eps=1e-3  m=6 col +ODE         c=2.00 n=   65: L2 2.65e-07 nodes 1.21e-06  nnz/row   7.8 factor     1298  time   0.0408 s [0.0405 / 0.0003]
+layer eps=1e-3  m=6 col +ODE         c=2.00 n=  129: L2 4.25e-09 nodes 1.52e-08  nnz/row   7.9 factor     2578  time   0.0644 s [0.0639 / 0.0004]
+layer eps=1e-3  m=6 col +ODE         c=2.00 n=  257: L2 7.87e-11 nodes 2.26e-10  nnz/row   8.0 factor     5138  time   0.1666 s [0.1661 / 0.0005]
+layer eps=1e-3  m=6 col +ODE         c=2.00 n=  513: L2 1.40e-12 nodes 4.12e-12  nnz/row   8.0 factor    10258  time   0.2480 s [0.2472 / 0.0008]
+layer eps=1e-3  m=6 col +ODE         c=2.00 n= 1025: L2 5.56e-13 nodes 9.18e-13  nnz/row   8.0 factor    20498  time   0.4802 s [0.4787 / 0.0014]
+layer eps=1e-3  m=6 col +ODE         c=2.00 n= 2049: L2 2.53e-12 nodes 4.54e-12  nnz/row   8.0 factor    40978  time   1.0447 s [1.0418 / 0.0027]
+layer eps=1e-3  m=6 col +ODE         c=2.00 n= 4097: L2 7.06e-12 nodes 1.57e-11  nnz/row   8.0 factor    81938  time   2.2767 s [2.2660 / 0.0105]
+layer eps=1e-3  m=6 strong G=4 y,y'  c=3.00 n=    9: L2 2.86e-03 nodes 6.40e-03  nnz/row  14.1 factor      278  time   0.0091 s [0.0090 / 0.0002]
+layer eps=1e-3  m=6 strong G=4 y,y'  c=3.00 n=   17: L2 1.84e-04 nodes 6.27e-04  nnz/row  17.8 factor      790  time   0.0164 s [0.0162 / 0.0002]
+layer eps=1e-3  m=6 strong G=4 y,y'  c=3.00 n=   33: L2 1.02e-05 nodes 3.74e-05  nnz/row  19.8 factor     1602  time   0.0328 s [0.0324 / 0.0003]
+layer eps=1e-3  m=6 strong G=4 y,y'  c=3.00 n=   65: L2 2.79e-07 nodes 1.35e-06  nnz/row  20.9 factor     3322  time   0.0607 s [0.0602 / 0.0004]
+layer eps=1e-3  m=6 strong G=4 y,y'  c=3.00 n=  129: L2 4.58e-09 nodes 2.49e-08  nnz/row  21.4 factor     6656  time   0.1276 s [0.1270 / 0.0006]
+layer eps=1e-3  m=6 strong G=4 y,y'  c=3.00 n=  257: L2 7.58e-11 nodes 3.07e-10  nnz/row  21.7 factor    13798  time   0.2376 s [0.2366 / 0.0010]
+layer eps=1e-3  m=6 strong G=4 y,y'  c=3.00 n=  513: L2 1.43e-12 nodes 4.35e-12  nnz/row  21.9 factor    27624  time   0.4997 s [0.4980 / 0.0017]
+layer eps=1e-3  m=6 strong G=4 y,y'  c=3.00 n= 1025: L2 8.55e-13 nodes 2.08e-12  nnz/row  21.9 factor    57323  time   0.9800 s [0.9765 / 0.0033]
+layer eps=1e-3  m=6 strong G=4 y,y'  c=3.00 n= 2049: L2 3.70e-12 nodes 1.07e-11  nnz/row  22.0 factor   114673  time   2.1187 s [2.1088 / 0.0096]
+layer eps=1e-3  m=6 strong G=4 +ODE  c=2.00 n=    9: L2 2.62e-03 nodes 3.81e-03  nnz/row  10.6 factor      272  time   0.0108 s [0.0106 / 0.0002]
+layer eps=1e-3  m=6 strong G=4 +ODE  c=2.00 n=   17: L2 1.26e-04 nodes 3.31e-04  nnz/row  12.2 factor      544  time   0.0180 s [0.0177 / 0.0002]
+layer eps=1e-3  m=6 strong G=4 +ODE  c=2.00 n=   33: L2 3.55e-06 nodes 1.17e-05  nnz/row  13.1 factor     1088  time   0.0344 s [0.0342 / 0.0003]
+layer eps=1e-3  m=6 strong G=4 +ODE  c=2.00 n=   65: L2 7.61e-08 nodes 2.16e-07  nnz/row  13.5 factor     2296  time   0.0722 s [0.0718 / 0.0004]
+layer eps=1e-3  m=6 strong G=4 +ODE  c=2.00 n=  129: L2 1.55e-09 nodes 4.46e-09  nnz/row  13.8 factor     4600  time   0.1385 s [0.1380 / 0.0005]
+layer eps=1e-3  m=6 strong G=4 +ODE  c=2.00 n=  257: L2 2.91e-11 nodes 8.50e-11  nnz/row  13.9 factor     9217  time   0.2558 s [0.2549 / 0.0008]
+layer eps=1e-3  m=6 strong G=4 +ODE  c=2.00 n=  513: L2 7.69e-13 nodes 1.94e-12  nnz/row  13.9 factor    18433  time   0.5539 s [0.5527 / 0.0012]
+layer eps=1e-3  m=6 strong G=4 +ODE  c=2.00 n= 1025: L2 2.11e-12 nodes 3.92e-12  nnz/row  14.0 factor    36865  time   1.0978 s [1.0939 / 0.0037]
+layer eps=1e-3  m=6 strong G=4 +ODE  c=2.00 n= 2049: L2 3.52e-12 nodes 7.34e-12  nnz/row  14.0 factor    73729  time   2.3037 s [2.2997 / 0.0039]
+layer eps=1e-3  m=6 strong G=2 y,y'  c=3.00 n=    9: L2 4.83e-03 nodes 1.92e-03  nnz/row  14.1 factor      280  time   0.0076 s [0.0073 / 0.0002]
+layer eps=1e-3  m=6 strong G=2 y,y'  c=3.00 n=   17: L2 3.50e-04 nodes 7.33e-04  nnz/row  17.8 factor      802  time   0.0125 s [0.0122 / 0.0002]
+layer eps=1e-3  m=6 strong G=2 y,y'  c=3.00 n=   33: L2 1.73e-05 nodes 7.10e-05  nnz/row  19.8 factor     1660  time   0.0184 s [0.0180 / 0.0003]
+layer eps=1e-3  m=6 strong G=2 y,y'  c=3.00 n=   65: L2 5.25e-07 nodes 2.60e-06  nnz/row  20.9 factor     3326  time   0.0333 s [0.0327 / 0.0006]
+layer eps=1e-3  m=6 strong G=2 y,y'  c=3.00 n=  129: L2 8.36e-09 nodes 4.90e-08  nnz/row  21.4 factor     6886  time   0.0674 s [0.0668 / 0.0006]
+layer eps=1e-3  m=6 strong G=2 y,y'  c=3.00 n=  257: L2 8.91e-11 nodes 6.13e-10  nnz/row  21.7 factor    13802  time   0.1390 s [0.1379 / 0.0010]
+layer eps=1e-3  m=6 strong G=2 y,y'  c=3.00 n=  513: L2 1.15e-12 nodes 6.04e-12  nnz/row  21.9 factor    27648  time   0.2574 s [0.2557 / 0.0017]
+layer eps=1e-3  m=6 strong G=2 y,y'  c=3.00 n= 1025: L2 2.00e-12 nodes 4.74e-12  nnz/row  21.9 factor    57329  time   0.4683 s [0.4652 / 0.0031]
+layer eps=1e-3  m=6 strong G=2 y,y'  c=3.00 n= 2049: L2 4.90e-12 nodes 8.00e-12  nnz/row  22.0 factor   114675  time   1.1237 s [1.1153 / 0.0082]
+
+== robin, m = 4: time [assembly / solve of the run reaching it], n, nonzeros per row, factor nonzeros to reach err_L2 ==
+  err_L2 1e-06:
+    col y,y'            0.0154 s [0.0162 / 0.0003]  n      29  nnz/row   7.7  factor       572
+    col +ODE            0.0109 s [0.0155 / 0.0002]  n      23  nnz/row   5.8  factor       396
+    strong G=4 y,y'     0.0289 s [0.0469 / 0.0004]  n      21  nnz/row  13.1  factor       663
+    strong G=4 +ODE     0.0164 s [0.0180 / 0.0002]  n      15  nnz/row   9.1  factor       363
+    strong G=2 y,y'     0.0146 s [0.0164 / 0.0003]  n      29  nnz/row  13.1  factor       995
+  err_L2 1e-08:
+    col y,y'            0.0438 s [0.0601 / 0.0004]  n      86  nnz/row   7.9  factor      1725
+    col +ODE            0.0353 s [0.0611 / 0.0004]  n      69  nnz/row   6.0  factor      1236
+    strong G=4 y,y'     0.0687 s [0.0703 / 0.0003]  n      62  nnz/row  13.5  factor      2180
+    strong G=4 +ODE     0.0511 s [0.0678 / 0.0004]  n      44  nnz/row   9.8  factor      1120
+    strong G=2 y,y'     0.0453 s [0.0657 / 0.0006]  n      86  nnz/row  13.8  factor      3069
+  err_L2 1e-10:
+    col y,y'         not reached (best 1.3e-10)
+    col +ODE            0.1258 s [0.1302 / 0.0005]  n     248  nnz/row   6.0  factor      4452
+    strong G=4 y,y'     0.2695 s [0.2711 / 0.0009]  n     255  nnz/row  13.9  factor      9127
+    strong G=4 +ODE  not reached (best 1.3e-10)
+    strong G=2 y,y'  not reached (best 1.3e-10)
+  best err_L2 (n, time):
+    col y,y'         1.26e-10 (n = 257, 0.127 s)
+    col +ODE         8.94e-11 (n = 257, 0.131 s)
+    strong G=4 y,y'  8.86e-11 (n = 513, 0.493 s)
+    strong G=4 +ODE  1.29e-10 (n = 129, 0.141 s)
+    strong G=2 y,y'  1.27e-10 (n = 257, 0.121 s)
+
+== robin, m = 6: time [assembly / solve of the run reaching it], n, nonzeros per row, factor nonzeros to reach err_L2 ==
+  err_L2 1e-06:
+    col y,y'            0.0077 s [0.0093 / 0.0003]  n      13  nnz/row  10.7  factor       372
+    col +ODE            0.0082 s [0.0150 / 0.0003]  n      10  nnz/row   7.4  factor       193
+    strong G=4 y,y'     0.0111 s [0.0163 / 0.0002]  n      11  nnz/row  17.9  factor       406
+    strong G=4 +ODE     0.0099 s [0.0097 / 0.0002]  n       9  nnz/row  10.7  factor       258
+    strong G=2 y,y'     0.0076 s [0.0091 / 0.0002]  n      13  nnz/row  17.9  factor       570
+  err_L2 1e-08:
+    col y,y'            0.0144 s [0.0162 / 0.0003]  n      28  nnz/row  11.3  factor       780
+    col +ODE            0.0187 s [0.0305 / 0.0004]  n      20  nnz/row   7.7  factor       407
+    strong G=4 y,y'     0.0226 s [0.0319 / 0.0003]  n      23  nnz/row  19.9  factor      1140
+    strong G=4 +ODE     0.0168 s [0.0169 / 0.0002]  n      17  nnz/row  12.2  factor       521
+    strong G=2 y,y'     0.0145 s [0.0165 / 0.0003]  n      28  nnz/row  19.9  factor      1410
+  err_L2 1e-10:
+    col y,y'            0.0297 s [0.0322 / 0.0003]  n      59  nnz/row  11.7  factor      1652
+    col +ODE            0.0326 s [0.0347 / 0.0003]  n      43  nnz/row   7.8  factor       865
+    strong G=4 y,y'     0.0461 s [0.0614 / 0.0004]  n      48  nnz/row  20.9  factor      2441
+    strong G=4 +ODE     0.0340 s [0.0639 / 0.0004]  n      35  nnz/row  13.5  factor      1204
+    strong G=2 y,y'     0.0294 s [0.0318 / 0.0004]  n      59  nnz/row  20.9  factor      3110
+  best err_L2 (n, time):
+    col y,y'         1.94e-11 (n = 129, 0.068 s)
+    col +ODE         1.59e-12 (n = 129, 0.070 s)
+    strong G=4 y,y'  1.37e-13 (n = 129, 0.126 s)
+    strong G=4 +ODE  1.76e-12 (n = 65, 0.064 s)
+    strong G=2 y,y'  1.93e-11 (n = 129, 0.062 s)
+
+== layer eps=1e-3, m = 4: time [assembly / solve of the run reaching it], n, nonzeros per row, factor nonzeros to reach err_L2 ==
+  err_L2 1e-06:
+    col y,y'            0.0541 s [0.0608 / 0.0004]  n     115  nnz/row   7.9  factor      2293
+    col +ODE            0.0567 s [0.0649 / 0.0007]  n     113  nnz/row   5.9  factor      1605
+    strong G=4 y,y'     0.0867 s [0.1144 / 0.0005]  n      87  nnz/row  13.8  factor      3095
+    strong G=4 +ODE     0.0761 s [0.1192 / 0.0004]  n      79  nnz/row   9.9  factor      2030
+    strong G=2 y,y'     0.0549 s [0.0603 / 0.0007]  n     115  nnz/row  13.8  factor      4084
+  err_L2 1e-08:
+    col y,y'            0.1639 s [0.2288 / 0.0009]  n     365  nnz/row   8.0  factor      7296
+    col +ODE            0.1695 s [0.2409 / 0.0007]  n     356  nnz/row   6.0  factor      5062
+    strong G=4 y,y'     0.2644 s [0.4865 / 0.0013]  n     291  nnz/row  13.9  factor     10446
+    strong G=4 +ODE     0.2241 s [0.2439 / 0.0006]  n     236  nnz/row   9.9  factor      6116
+    strong G=2 y,y'     0.1880 s [0.2741 / 0.0012]  n     365  nnz/row  13.9  factor     13445
+  err_L2 1e-10:
+    col y,y'            0.5281 s [0.9287 / 0.0040]  n    1203  nnz/row   8.0  factor     24064
+    col +ODE            0.5294 s [1.2009 / 0.0044]  n    1117  nnz/row   6.0  factor     15975
+    strong G=4 y,y'     0.9707 s [1.0428 / 0.0021]  n     959  nnz/row  14.0  factor     34467
+    strong G=4 +ODE     0.7783 s [1.1130 / 0.0018]  n     734  nnz/row  10.0  factor     19065
+    strong G=2 y,y'     0.5781 s [0.8930 / 0.0041]  n    1202  nnz/row  14.0  factor     45637
+  best err_L2 (n, time):
+    col y,y'         1.16e-11 (n = 2049, 0.933 s)
+    col +ODE         8.03e-12 (n = 2049, 1.206 s)
+    strong G=4 y,y'  6.66e-12 (n = 2049, 1.846 s)
+    strong G=4 +ODE  8.17e-12 (n = 2049, 2.295 s)
+    strong G=2 y,y'  1.15e-11 (n = 2049, 0.897 s)
+
+== layer eps=1e-3, m = 6: time [assembly / solve of the run reaching it], n, nonzeros per row, factor nonzeros to reach err_L2 ==
+  err_L2 1e-06:
+    col y,y'            0.0288 s [0.0326 / 0.0003]  n      57  nnz/row  11.6  factor      1602
+    col +ODE            0.0319 s [0.0405 / 0.0003]  n      52  nnz/row   7.8  factor      1043
+    strong G=4 y,y'     0.0488 s [0.0602 / 0.0004]  n      51  nnz/row  20.9  factor      2564
+    strong G=4 +ODE     0.0440 s [0.0718 / 0.0004]  n      41  nnz/row  13.5  factor      1392
+    strong G=2 y,y'     0.0298 s [0.0327 / 0.0006]  n      57  nnz/row  20.9  factor      2926
+  err_L2 1e-08:
+    col y,y'            0.0765 s [0.0786 / 0.0009]  n     125  nnz/row  11.8  factor      3502
+    col +ODE            0.0586 s [0.0639 / 0.0004]  n     112  nnz/row   7.9  factor      2237
+    strong G=4 y,y'     0.1108 s [0.1270 / 0.0006]  n     113  nnz/row  21.4  factor      5833
+    strong G=4 +ODE     0.1014 s [0.1380 / 0.0005]  n      93  nnz/row  13.8  factor      3298
+    strong G=2 y,y'     0.0654 s [0.0668 / 0.0006]  n     125  nnz/row  21.4  factor      6672
+  err_L2 1e-10:
+    col y,y'            0.1279 s [0.1288 / 0.0007]  n     253  nnz/row  11.9  factor      7066
+    col +ODE            0.1574 s [0.1661 / 0.0005]  n     247  nnz/row   8.0  factor      4930
+    strong G=4 y,y'     0.2279 s [0.2366 / 0.0010]  n     245  nnz/row  21.7  factor     13135
+    strong G=4 +ODE     0.2114 s [0.2549 / 0.0008]  n     207  nnz/row  13.9  factor      7426
+    strong G=2 y,y'     0.1364 s [0.1379 / 0.0010]  n     253  nnz/row  21.7  factor     13559
+  best err_L2 (n, time):
+    col y,y'         1.15e-12 (n = 513, 0.272 s)
+    col +ODE         5.56e-13 (n = 1025, 0.480 s)
+    strong G=4 y,y'  8.55e-13 (n = 1025, 0.980 s)
+    strong G=4 +ODE  7.69e-13 (n = 513, 0.554 s)
+    strong G=2 y,y'  1.15e-12 (n = 513, 0.257 s)

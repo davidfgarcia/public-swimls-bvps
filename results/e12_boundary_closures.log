@@ -1,0 +1,50 @@
+embedded m=5 points (0.15, 0.55)
+  allsym    layer n=9..65: max err 1.6e-02 (n=9), max ratio to allsym      1.0, spikes  0, min sigma ratio 1.4e-04 | n=129: 2.1e-06, n=257: 1.3e-07 | robin rate 65->129: 3.97
+  none      layer n=9..65: max err 4.8e-02 (n=9), max ratio to allsym      3.0, spikes  0, min sigma ratio 1.8e-05 | n=129: 2.0e-06, n=257: 1.3e-07 | robin rate 65->129: 3.99
+  sym-1     layer n=9..65: max err 1.7e-02 (n=9), max ratio to allsym      1.1, spikes  0, min sigma ratio 1.8e-05 | n=129: 2.1e-06, n=257: 1.3e-07 | robin rate 65->129: 4.06
+  sym-2     layer n=9..65: max err 1.6e-02 (n=9), max ratio to allsym      1.0, spikes  0, min sigma ratio 1.8e-05 | n=129: 1.7e-06, n=257: 1.2e-07 | robin rate 65->129: 4.09
+  mirror    layer n=9..65: max err 4.8e-02 (n=9), max ratio to allsym      3.0, spikes  0, min sigma ratio 1.8e-05 | n=129: 2.0e-06, n=257: 1.3e-07 | robin rate 65->129: 4.00
+  mirror-in layer n=9..65: max err 1.1e-02 (n=9), max ratio to allsym      1.4, spikes  0, min sigma ratio 1.8e-05 | n=129: 2.0e-06, n=257: 1.3e-07 | robin rate 65->129: 4.06
+  extra     layer n=9..65: max err 1.7e-02 (n=9), max ratio to allsym      1.1, spikes  0, min sigma ratio nan | n=129: 2.1e-06, n=257: 1.3e-07 | robin rate 65->129: 3.44
+  extra-3   layer n=9..65: max err 1.9e-02 (n=9), max ratio to allsym      1.1, spikes  0, min sigma ratio nan | n=129: 1.6e-06, n=257: 1.2e-07 | robin rate 65->129: 4.40
+  over      layer n=9..65: max err 1.9e-02 (n=9), max ratio to allsym      1.1, spikes  0, min sigma ratio nan | n=129: 6.6e-07, n=257: 3.8e-08 | robin rate 65->129: 3.31
+embedded m=4 points (0.15, 0.55)
+  allsym    layer n=9..65: max err 1.4e-02 (n=9), max ratio to allsym      1.0, spikes  0, min sigma ratio 1.5e-04 | n=129: 5.4e-07, n=257: 3.4e-08 | robin rate 65->129: 4.07
+  none      layer n=9..65: max err 7.8e-02 (n=9), max ratio to allsym     79.3, spikes  0, min sigma ratio 1.1e-04 | n=129: 8.7e-05, n=257: 1.1e-05 | robin rate 65->129: 3.00
+  sym-1     layer n=9..65: max err 4.2e-02 (n=9), max ratio to allsym     75.0, spikes  0, min sigma ratio 1.2e-04 | n=129: 8.6e-05, n=257: 1.1e-05 | robin rate 65->129: 2.99
+  sym-2     layer n=9..65: max err 1.4e-02 (n=9), max ratio to allsym     52.7, spikes  0, min sigma ratio 1.2e-04 | n=129: 7.6e-05, n=257: 1.0e-05 | robin rate 65->129: 2.99
+  mirror    layer n=9..65: max err 7.8e-02 (n=9), max ratio to allsym     79.3, spikes  0, min sigma ratio 1.1e-04 | n=129: 8.7e-05, n=257: 1.1e-05 | robin rate 65->129: 2.99
+  mirror-in layer n=9..65: max err 7.4e-02 (n=9), max ratio to allsym     67.1, spikes  0, min sigma ratio 1.2e-04 | n=129: 7.8e-05, n=257: 1.0e-05 | robin rate 65->129: 3.00
+  extra     layer n=9..65: max err 5.4e-02 (n=9), max ratio to allsym     76.2, spikes  0, min sigma ratio nan | n=129: 8.6e-05, n=257: 1.1e-05 | robin rate 65->129: 3.00
+  extra-3   layer n=9..65: max err 4.5e-02 (n=9), max ratio to allsym     62.5, spikes  0, min sigma ratio nan | n=129: 8.0e-05, n=257: 1.0e-05 | robin rate 65->129: 2.99
+  over      layer n=9..65: max err 4.5e-02 (n=9), max ratio to allsym     57.6, spikes  0, min sigma ratio nan | n=129: 6.5e-05, n=257: 8.0e-06 | robin rate 65->129: 3.00
+embedded m=6 points (0.15, 0.55)
+  allsym    layer n=9..65: max err 3.6e-03 (n=9), max ratio to allsym      1.0, spikes  0, min sigma ratio 1.5e-04 | n=129: 4.8e-09, n=257: 9.1e-11 | robin rate 65->129: -1.92
+  none      layer n=9..65: max err 1.1e-02 (n=9), max ratio to allsym     24.3, spikes  0, min sigma ratio 1.2e-04 | n=129: 2.0e-07, n=257: 6.5e-09 | robin rate 65->129: 4.66
+  sym-1     layer n=9..65: max err 9.4e-03 (n=9), max ratio to allsym     26.5, spikes  0, min sigma ratio 1.3e-04 | n=129: 2.0e-07, n=257: 6.5e-09 | robin rate 65->129: 4.67
+  sym-2     layer n=9..65: max err 3.6e-03 (n=9), max ratio to allsym     19.0, spikes  0, min sigma ratio 1.3e-04 | n=129: 1.8e-07, n=257: 6.3e-09 | robin rate 65->129: 4.64
+  mirror    layer n=9..65: max err 1.1e-02 (n=9), max ratio to allsym     24.3, spikes  0, min sigma ratio 1.3e-04 | n=129: 2.0e-07, n=257: 6.5e-09 | robin rate 65->129: 4.71
+  mirror-in layer n=9..65: max err 2.5e-03 (n=9), max ratio to allsym     24.3, spikes  0, min sigma ratio 1.2e-04 | n=129: 1.9e-07, n=257: 6.4e-09 | robin rate 65->129: 4.67
+  extra     layer n=9..65: max err 1.1e-02 (n=9), max ratio to allsym     25.6, spikes  0, min sigma ratio nan | n=129: 2.0e-07, n=257: 6.4e-09 | robin rate 65->129: 5.41
+  extra-3   layer n=9..65: max err 1.2e-02 (n=9), max ratio to allsym     21.8, spikes  0, min sigma ratio nan | n=129: 1.8e-07, n=257: 6.3e-09 | robin rate 65->129: 4.75
+  over      layer n=9..65: max err 1.2e-02 (n=9), max ratio to allsym     20.4, spikes  0, min sigma ratio nan | n=129: 1.6e-07, n=257: 5.2e-09 | robin rate 65->129: 4.89
+hermite m=5 points (0.1, 0.3)
+  allsym    layer n=9..65: max err 1.0e-02 (n=9), max ratio to allsym      1.0, spikes  0, min sigma ratio 5.8e-04 | n=129: 4.0e-07, n=257: 2.4e-08 | robin rate 65->129: 4.32
+  none      layer n=9..65: max err 6.6e+11 (n=65), max ratio to allsym 96659596035305488.0, spikes  0, min sigma ratio 4.1e-20 | n=129: 6.5e+13, n=257: 1.1e+14 | robin rate 65->129: -0.01
+  sym-1     layer n=9..65: max err 2.6e+11 (n=65), max ratio to allsym 37866801010920744.0, spikes  0, min sigma ratio 6.2e-19 | n=129: 5.7e+12, n=257: 2.9e+13 | robin rate 65->129: 0.08
+  sym-2     layer n=9..65: max err 5.8e+10 (n=65), max ratio to allsym 8538759743221086.0, spikes  0, min sigma ratio 2.9e-19 | n=129: 2.5e+12, n=257: 1.7e+13 | robin rate 65->129: 0.16
+  mirror    layer n=9..65: max err 5.0e+04 (n=65), max ratio to allsym 7281983580.9, spikes  0, min sigma ratio 3.6e-13 | n=129: 1.0e+06, n=257: 4.6e+06 | robin rate 65->129: -2.26
+  mirror-in layer n=9..65: max err 1.1e+00 (n=13), max ratio to allsym  70363.6, spikes  0, min sigma ratio 2.8e-14 | n=129: 6.7e+00, n=257: 3.6e+00 | robin rate 65->129: 1.66
+  extra     layer n=9..65: max err 4.9e-02 (n=9), max ratio to allsym     38.3, spikes  0, min sigma ratio nan | n=129: 2.2e-05, n=257: 1.5e-06 | robin rate 65->129: 3.91
+  extra-3   layer n=9..65: max err 4.2e-02 (n=9), max ratio to allsym     20.7, spikes  0, min sigma ratio nan | n=129: 1.7e-05, n=257: 1.3e-06 | robin rate 65->129: 3.88
+  over      layer n=9..65: max err 4.2e-02 (n=9), max ratio to allsym      7.9, spikes  0, min sigma ratio nan | n=129: 3.9e-06, n=257: 2.6e-07 | robin rate 65->129: 3.99
+hermite m=5 points (0.15, 0.55)
+  allsym    layer n=9..65: max err 1.0e-02 (n=9), max ratio to allsym      1.0, spikes  0, min sigma ratio 5.8e-04 | n=129: 4.0e-07, n=257: 2.4e-08 | robin rate 65->129: 4.32
+  none      layer n=9..65: max err 1.9e-02 (n=9), max ratio to allsym      4.1, spikes  0, min sigma ratio 5.6e-04 | n=129: 2.0e-06, n=257: 1.3e-07 | robin rate 65->129: 4.02
+  sym-1     layer n=9..65: max err 7.0e-03 (n=9), max ratio to allsym      4.1, spikes  0, min sigma ratio 6.1e-04 | n=129: 2.0e-06, n=257: 1.3e-07 | robin rate 65->129: 3.99
+  sym-2     layer n=9..65: max err 1.0e-02 (n=9), max ratio to allsym      2.6, spikes  0, min sigma ratio 6.2e-04 | n=129: 1.7e-06, n=257: 1.2e-07 | robin rate 65->129: 4.03
+  mirror    layer n=9..65: max err 1.9e-02 (n=9), max ratio to allsym      4.1, spikes  0, min sigma ratio 6.4e-04 | n=129: 2.0e-06, n=257: 1.3e-07 | robin rate 65->129: 4.03
+  mirror-in layer n=9..65: max err 3.3e-03 (n=9), max ratio to allsym      3.5, spikes  0, min sigma ratio 5.6e-04 | n=129: 1.8e-06, n=257: 1.2e-07 | robin rate 65->129: 4.03
+  extra     layer n=9..65: max err 2.1e-02 (n=9), max ratio to allsym      4.1, spikes  0, min sigma ratio nan | n=129: 2.0e-06, n=257: 1.3e-07 | robin rate 65->129: 4.02
+  extra-3   layer n=9..65: max err 2.1e-02 (n=9), max ratio to allsym      5.1, spikes  0, min sigma ratio nan | n=129: 2.2e-06, n=257: 1.3e-07 | robin rate 65->129: 4.00
+  over      layer n=9..65: max err 2.1e-02 (n=9), max ratio to allsym      5.7, spikes  0, min sigma ratio nan | n=129: 2.8e-06, n=257: 1.8e-07 | robin rate 65->129: 4.01

@@ -1,0 +1,24 @@
+(A) asymptotic stability margin M(lam -> 0), bump weight, c = supports.paper_c(mode, m)
+  hermite  symmetric (1/3,2/3)      m=3..8:   1.621   5.603   3.506   4.783   3.014   4.263
+  hermite  Gauss                    m=3..8:   2.130   4.325   4.453   3.716   3.740   3.844
+  hermite  asymmetric (0.15,0.55)   m=3..8:  19.937   2.831   2.379   1.335   3.003   1.625
+  embedded symmetric (1/3,2/3)      m=3..8: 130.108  14.864  19.442  16.325  20.920  15.503
+  embedded Gauss                    m=3..8:   2.321   1.507   1.486   2.145   1.989   1.919
+  embedded asymmetric (0.15,0.55)   m=3..8:   0.559  26.098  38.003   7.131   5.875   6.309
+(B) margin M(lam) on the boundary-layer problem; lam = -h^2/eps
+  embedded m=4: min margin 2.611e+01 at lam = -0.01;  at the grids: n=9 (lam=-15.62): 4.263e+01  n=17 (lam=-3.91): 2.956e+01  n=33 (lam=-0.98): 2.689e+01  n=65 (lam=-0.24): 2.629e+01
+  embedded m=5: min margin 3.804e+01 at lam = -0.01;  at the grids: n=9 (lam=-15.62): 9.898e+01  n=17 (lam=-3.91): 5.372e+01  n=33 (lam=-0.98): 4.199e+01  n=65 (lam=-0.24): 3.900e+01
+  embedded m=6: min margin 7.137e+00 at lam = -0.01;  at the grids: n=9 (lam=-15.62): 1.914e+01  n=17 (lam=-3.91): 9.831e+00  n=33 (lam=-0.98): 7.785e+00  n=65 (lam=-0.24): 7.293e+00
+  hermite  m=5: min margin 2.382e+00 at lam = -0.01;  at the grids: n=9 (lam=-15.62): 6.807e+00  n=17 (lam=-3.91): 3.482e+00  n=33 (lam=-0.98): 2.654e+00  n=65 (lam=-0.24): 2.448e+00
+(C) point-pair scan at n = 17 (lam = -3.91): margin vs error of the layer solve
+  embedded m=5: corr(log margin, log error) = -0.44; worst pairs: (0.1,0.95) err 1.1e-02 margin 8.91e-02; (0.1,0.9) err 1.0e-02 margin 2.31e-01; (0.15,0.95) err 9.1e-03 margin 1.77e-01; (0.1,0.85) err 8.8e-03 margin 4.33e-01
+     smallest margins: (0.1,0.95) margin 8.91e-02 err 1.1e-02; (0.15,0.95) margin 1.77e-01 err 9.1e-03; (0.1,0.9) margin 2.31e-01 err 1.0e-02; (0.1,0.5) margin 4.10e-01 err 8.2e-03
+  hermite m=5: corr(log margin, log error) = -0.42; worst pairs: (0.15,0.3) err 2.3e+07 margin 1.54e+00; (0.15,0.35) err 3.0e+04 margin 1.10e+00; (0.1,0.3) err 7.9e+02 margin 1.18e+00; (0.1,0.35) err 8.9e-02 margin 1.64e-01
+     smallest margins: (0.1,0.35) margin 1.64e-01 err 8.9e-02; (0.25,0.3) margin 1.80e-01 err 3.5e-02; (0.15,0.4) margin 6.11e-01 err 1.7e-02; (0.25,0.35) margin 9.44e-01 err 1.5e-02
+(D) location of the blow-up: error peak and near-null vector, point pair vs mirror
+  points (0.15, 0.55), n=  9: max error 4.8e-02 at node 1/8, near-null vector peaks at node 8, sigma_min/sigma_max 4.4e-04
+  points (0.15, 0.55), n= 17: max error 4.3e-03 at node 15/16, near-null vector peaks at node 16, sigma_min/sigma_max 2.1e-04
+  points (0.15, 0.55), n= 33: max error 4.8e-04 at node 31/32, near-null vector peaks at node 0, sigma_min/sigma_max 7.1e-05
+  points (0.45, 0.85), n=  9: max error 4.8e-02 at node 7/8, near-null vector peaks at node 0, sigma_min/sigma_max 4.4e-04
+  points (0.45, 0.85), n= 17: max error 4.3e-03 at node 1/16, near-null vector peaks at node 0, sigma_min/sigma_max 2.1e-04
+  points (0.45, 0.85), n= 33: max error 4.8e-04 at node 1/32, near-null vector peaks at node 32, sigma_min/sigma_max 7.1e-05

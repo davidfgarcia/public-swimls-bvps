@@ -1,0 +1,21 @@
+n,method,err,nnz_per_row
+25,"strong G=4, rule 2.25h",1.56e-11,199
+25,"strong G=4, no rule 3.0h",8.43e-11,283
+25,"strong G=2, no rule 3.0h",1.6e-10,283
+25,"collocation, no rule 3.0h",1.6e-10,89
+25,"collocation, rule 2.25h",2.66e-11,52
+33,"strong G=4, rule 2.25h",3.15e-12,209
+33,"strong G=4, no rule 3.0h",1.58e-11,302
+33,"strong G=2, no rule 3.0h",2.99e-11,302
+33,"collocation, no rule 3.0h",3.01e-11,94
+33,"collocation, rule 2.25h",3.93e-12,54
+49,"strong G=4, rule 2.25h",2.57e-12,220
+49,"strong G=4, no rule 3.0h",8.22e-13,322
+49,"strong G=2, no rule 3.0h",2.57e-12,322
+49,"collocation, no rule 3.0h",2.77e-12,98
+49,"collocation, rule 2.25h",3.89e-13,56
+65,"strong G=4, rule 2.25h",4.76e-12,226
+65,"strong G=4, no rule 3.0h",1.73e-13,332
+65,"strong G=2, no rule 3.0h",4.53e-13,332
+65,"collocation, no rule 3.0h",4.72e-13,101
+65,"collocation, rule 2.25h",3.8e-14,57

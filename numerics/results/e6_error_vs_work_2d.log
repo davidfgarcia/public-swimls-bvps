@@ -1,0 +1,108 @@
+square compact 9-point FD       size    9: err 6.033e-06  unknowns       49  nnz    0.00M  factor    0.00M  assembly    0.001 s  solve    0.014 s  total    0.015 s  peak 0.06 GB
+square compact 9-point FD       size   17: err 3.826e-07  unknowns      225  nnz    0.00M  factor    0.00M  assembly    0.001 s  solve    0.016 s  total    0.017 s  peak 0.06 GB
+square compact 9-point FD       size   33: err 2.395e-08  unknowns      961  nnz    0.01M  factor    0.02M  assembly    0.001 s  solve    0.028 s  total    0.030 s  peak 0.06 GB
+square compact 9-point FD       size   65: err 1.497e-09  unknowns     3969  nnz    0.03M  factor    0.10M  assembly    0.003 s  solve    0.087 s  total    0.090 s  peak 0.07 GB
+square compact 9-point FD       size  129: err 9.371e-11  unknowns    16129  nnz    0.14M  factor    0.52M  assembly    0.011 s  solve    0.417 s  total    0.429 s  peak 0.09 GB
+square compact 9-point FD       size  257: err 6.460e-12  unknowns    65025  nnz    0.58M  factor    2.57M  assembly    0.046 s  solve    1.933 s  total    1.979 s  peak 0.17 GB
+square compact 9-point FD       size  513: err 2.537e-12  unknowns   261121  nnz    2.34M  factor   12.36M  assembly    0.168 s  solve   10.052 s  total   10.222 s  peak 0.51 GB
+square compact 9-point FD       size 1025: err 1.074e-11  unknowns  1046529  nnz    9.41M  factor   58.13M  assembly    0.791 s  solve   50.085 s  total   50.886 s  peak 2.06 GB
+square SWIMLS {u, grad u} m=4   size    9: err 9.626e-07  unknowns      175  nnz    0.02M  factor    0.01M  assembly    0.194 s  solve    0.021 s  total    0.217 s  peak 0.07 GB
+square SWIMLS {u, grad u} m=4   size   13: err 1.478e-07  unknowns      407  nnz    0.05M  factor    0.06M  assembly    0.524 s  solve    0.046 s  total    0.576 s  peak 0.07 GB
+square SWIMLS {u, grad u} m=4   size   17: err 3.795e-08  unknowns      735  nnz    0.10M  factor    0.17M  assembly    0.740 s  solve    0.085 s  total    0.834 s  peak 0.08 GB
+square SWIMLS {u, grad u} m=4   size   25: err 5.424e-09  unknowns     1679  nnz    0.23M  factor    0.53M  assembly    1.796 s  solve    0.217 s  total    2.028 s  peak 0.10 GB
+square SWIMLS {u, grad u} m=4   size   33: err 1.339e-09  unknowns     3007  nnz    0.42M  factor    1.41M  assembly    3.223 s  solve    0.532 s  total    3.781 s  peak 0.14 GB
+square SWIMLS {u, grad u} m=4   size   49: err 1.837e-10  unknowns     6815  nnz    0.97M  factor    4.96M  assembly    7.562 s  solve    2.129 s  total    9.749 s  peak 0.26 GB
+square SWIMLS {u, grad u} m=4   size   65: err 4.490e-11  unknowns    12159  nnz    1.75M  factor   11.20M  assembly   15.752 s  solve    5.334 s  total   21.187 s  peak 0.46 GB
+square SWIMLS {u, grad u} m=4   size   97: err 7.110e-12  unknowns    27455  nnz    3.99M  factor   34.11M  assembly   45.238 s  solve   19.888 s  total   65.342 s  peak 1.08 GB
+square SWIMLS {u, grad u} m=4   size  129: err 2.083e-12  unknowns    48895  nnz    7.14M  factor   73.42M  assembly  100.953 s  solve   50.566 s  total  151.902 s  peak 1.90 GB
+square SWIMLS {u, grad u} m=4   size  161: err 8.142e-13  unknowns    76479  nnz   11.20M  factor  133.60M  assembly  197.112 s  solve  105.300 s  total  303.140 s  peak 3.12 GB
+square SWIMLS {u, grad u} m=4   size  193: err 2.660e-13  unknowns   110207  nnz   16.16M  factor  204.40M  assembly  359.662 s  solve  185.055 s  total  545.701 s  peak 4.55 GB
+square SWIMLS {u, grad u} m=4   size 225: killed (out of memory)
+square SWIMLS + PDE m=6         size    5: err 2.830e-06  unknowns       39  nnz    0.00M  factor    0.00M  assembly    0.087 s  solve    0.013 s  total    0.102 s  peak 0.07 GB
+square SWIMLS + PDE m=6         size    7: err 1.754e-07  unknowns       95  nnz    0.01M  factor    0.00M  assembly    0.216 s  solve    0.016 s  total    0.234 s  peak 0.07 GB
+square SWIMLS + PDE m=6         size    9: err 2.798e-08  unknowns      175  nnz    0.03M  factor    0.02M  assembly    0.447 s  solve    0.033 s  total    0.484 s  peak 0.07 GB
+square SWIMLS + PDE m=6         size   13: err 2.020e-09  unknowns      407  nnz    0.09M  factor    0.08M  assembly    1.068 s  solve    0.063 s  total    1.138 s  peak 0.08 GB
+square SWIMLS + PDE m=6         size   17: err 2.991e-10  unknowns      735  nnz    0.17M  factor    0.21M  assembly    1.890 s  solve    0.153 s  total    2.062 s  peak 0.09 GB
+square SWIMLS + PDE m=6         size   25: err 1.942e-11  unknowns     1679  nnz    0.42M  factor    0.76M  assembly    4.749 s  solve    0.454 s  total    5.227 s  peak 0.13 GB
+square SWIMLS + PDE m=6         size   33: err 2.724e-12  unknowns     3007  nnz    0.78M  factor    1.95M  assembly    8.339 s  solve    1.017 s  total    9.396 s  peak 0.19 GB
+square SWIMLS + PDE m=6         size   49: err 1.950e-13  unknowns     6815  nnz    1.82M  factor    6.73M  assembly   20.662 s  solve    4.114 s  total   24.868 s  peak 0.37 GB
+square SWIMLS + PDE m=6         size   65: err 3.397e-14  unknowns    12159  nnz    3.30M  factor   16.43M  assembly   38.469 s  solve   11.609 s  total   50.231 s  peak 0.74 GB
+square SWIMLS + PDE m=6         size   97: err 1.763e-13  unknowns    27455  nnz    7.56M  factor   52.47M  assembly   96.839 s  solve   43.902 s  total  141.088 s  peak 1.66 GB
+disk   isoparametric P2 FEM     size    2: err 2.094e-03  unknowns      113  nnz    0.00M  factor    0.00M  assembly    0.005 s  solve    0.014 s  total    0.044 s  peak 0.07 GB
+disk   isoparametric P2 FEM     size    3: err 3.097e-04  unknowns      481  nnz    0.01M  factor    0.01M  assembly    0.010 s  solve    0.022 s  total    0.061 s  peak 0.07 GB
+disk   isoparametric P2 FEM     size    4: err 4.059e-05  unknowns     1985  nnz    0.02M  factor    0.05M  assembly    0.030 s  solve    0.062 s  total    0.120 s  peak 0.08 GB
+disk   isoparametric P2 FEM     size    5: err 5.152e-06  unknowns     8065  nnz    0.09M  factor    0.25M  assembly    0.101 s  solve    0.272 s  total    0.398 s  peak 0.10 GB
+disk   isoparametric P2 FEM     size    6: err 6.479e-07  unknowns    32513  nnz    0.37M  factor    1.28M  assembly    0.411 s  solve    1.207 s  total    1.650 s  peak 0.18 GB
+disk   isoparametric P2 FEM     size    7: err 8.119e-08  unknowns   130561  nnz    1.50M  factor    6.26M  assembly    1.439 s  solve    5.937 s  total    7.411 s  peak 0.56 GB
+disk   isoparametric P2 FEM     size    8: err 1.016e-08  unknowns   523265  nnz    6.00M  factor   30.00M  assembly    6.665 s  solve   30.164 s  total   36.914 s  peak 2.16 GB
+disk   isoparametric P2 FEM     size 9: skipped, predicted peak 10.6 GB > 7.0 GB
+disk   isoparametric P3 FEM     size    2: err 1.857e-04  unknowns      265  nnz    0.00M  factor    0.00M  assembly    0.007 s  solve    0.016 s  total    0.051 s  peak 0.07 GB
+disk   isoparametric P3 FEM     size    3: err 1.803e-05  unknowns     1105  nnz    0.02M  factor    0.02M  assembly    0.014 s  solve    0.031 s  total    0.073 s  peak 0.07 GB
+disk   isoparametric P3 FEM     size    4: err 1.289e-06  unknowns     4513  nnz    0.07M  factor    0.13M  assembly    0.039 s  solve    0.101 s  total    0.165 s  peak 0.08 GB
+disk   isoparametric P3 FEM     size    5: err 8.589e-08  unknowns    18241  nnz    0.31M  factor    0.66M  assembly    0.143 s  solve    0.473 s  total    0.644 s  peak 0.13 GB
+disk   isoparametric P3 FEM     size    6: err 5.526e-09  unknowns    73345  nnz    1.24M  factor    3.27M  assembly    0.520 s  solve    2.292 s  total    2.842 s  peak 0.32 GB
+disk   isoparametric P3 FEM     size    7: err 3.501e-10  unknowns   294145  nnz    4.98M  factor   15.74M  assembly    2.307 s  solve   11.760 s  total   14.108 s  peak 1.20 GB
+disk   isoparametric P3 FEM     size    8: err 2.203e-11  unknowns  1178113  nnz   19.99M ( 17.0/row)  factor   73.47M  assembly    9.719 s  solve   66.221 s  total   76.049 s  peak 4.23 GB
+disk   SWIMLS {u, grad u} m=4   size   13: err 1.138e-04  unknowns      341  nnz    0.04M  factor    0.05M  assembly    0.315 s  solve    0.036 s  total    0.355 s  peak 0.07 GB
+disk   SWIMLS {u, grad u} m=4   size   17: err 1.396e-05  unknowns      606  nnz    0.08M  factor    0.13M  assembly    0.591 s  solve    0.061 s  total    0.658 s  peak 0.08 GB
+disk   SWIMLS {u, grad u} m=4   size   25: err 1.079e-06  unknowns     1363  nnz    0.18M  factor    0.49M  assembly    1.359 s  solve    0.197 s  total    1.570 s  peak 0.10 GB
+disk   SWIMLS {u, grad u} m=4   size   33: err 2.581e-07  unknowns     2432  nnz    0.33M  factor    1.19M  assembly    2.509 s  solve    0.461 s  total    2.993 s  peak 0.13 GB
+disk   SWIMLS {u, grad u} m=4   size   49: err 6.941e-08  unknowns     5422  nnz    0.76M  factor    4.08M  assembly    6.283 s  solve    1.687 s  total    8.016 s  peak 0.23 GB
+disk   SWIMLS {u, grad u} m=4   size   73: err 9.897e-09  unknowns    12230  nnz    1.75M  factor   12.88M  assembly   15.902 s  solve    7.280 s  total   23.278 s  peak 0.48 GB
+disk   SWIMLS {u, grad u} m=4   size   97: err 3.331e-09  unknowns    21737  nnz    3.13M  factor   27.30M  assembly   33.635 s  solve   15.976 s  total   49.778 s  peak 0.87 GB
+disk   SWIMLS {u, grad u} m=4   size  129: err 1.103e-09  unknowns    38662  nnz    5.61M  factor   58.48M  assembly   74.353 s  solve   39.603 s  total  114.254 s  peak 1.62 GB
+disk   SWIMLS {u, grad u} m=4   size  161: err 3.553e-10  unknowns    60374  nnz    8.79M  factor  103.30M  assembly  138.602 s  solve   82.762 s  total  221.873 s  peak 2.49 GB
+disk   SWIMLS {u, grad u} m=4   size  193: err 1.765e-10  unknowns    86887  nnz   12.69M (109.0/row)  factor  163.79M  assembly  262.560 s  solve  157.862 s  total  421.243 s  peak 3.64 GB
+disk   SWIMLS {u, grad u} m=4   size  225: err 9.662e-11  unknowns   118271  nnz   17.31M (109.3/row)  factor  243.18M  assembly  423.574 s  solve  247.302 s  total  672.068 s  peak 5.05 GB
+disk   SWIMLS + PDE m=6         size    9: err 2.537e-06  unknowns      161  nnz    0.03M  factor    0.01M  assembly    0.341 s  solve    0.022 s  total    0.366 s  peak 0.07 GB
+disk   SWIMLS + PDE m=6         size   13: err 2.910e-07  unknowns      341  nnz    0.07M  factor    0.06M  assembly    0.780 s  solve    0.049 s  total    0.834 s  peak 0.07 GB
+disk   SWIMLS + PDE m=6         size   17: err 4.689e-08  unknowns      606  nnz    0.14M  factor    0.17M  assembly    1.576 s  solve    0.108 s  total    1.693 s  peak 0.08 GB
+disk   SWIMLS + PDE m=6         size   25: err 3.217e-09  unknowns     1363  nnz    0.34M  factor    0.66M  assembly    3.805 s  solve    0.404 s  total    4.227 s  peak 0.12 GB
+disk   SWIMLS + PDE m=6         size   33: err 6.580e-10  unknowns     2432  nnz    0.64M  factor    1.69M  assembly    6.887 s  solve    0.961 s  total    7.880 s  peak 0.17 GB
+disk   SWIMLS + PDE m=6         size   49: err 4.908e-11  unknowns     5422  nnz    1.50M  factor    5.94M  assembly   16.544 s  solve    4.005 s  total   20.620 s  peak 0.32 GB
+disk   SWIMLS + PDE m=6         size   73: err 2.024e-12  unknowns    12230  nnz    3.48M  factor   20.75M  assembly   40.983 s  solve   16.410 s  total   57.541 s  peak 0.81 GB
+disk   SWIMLS + PDE m=6         size   97: err 2.873e-13  unknowns    21737  nnz    6.27M  factor   47.99M  assembly   78.427 s  solve   46.906 s  total  125.639 s  peak 1.54 GB
+
+== Work to reach a target error (log-log interpolation between runs) ==
+
+square, error 1e-06:   wall time [assembly / solve of the run reaching it] | unknowns | matrix nnz | factor nnz
+  compact 9-point FD           0.016 s [0.001 / 0.016] |        132 |         1047 |         1282
+  SWIMLS {u, grad u} m=4       0.217 s [0.194 / 0.021] |        175 |        20300 |        14777
+  SWIMLS + PDE m=6             0.139 s [0.216 / 0.016] |         54 |         6225 |         1510
+
+square, error 1e-08:   wall time [assembly / solve of the run reaching it] | unknowns | matrix nnz | factor nnz
+  compact 9-point FD           0.042 s [0.003 / 0.087] |       1502 |        13036 |        30147
+  SWIMLS {u, grad u} m=4       1.533 s [1.796 / 0.217] |       1295 |       175649 |       369242
+  SWIMLS + PDE m=6             0.677 s [1.068 / 0.063] |        244 |        48081 |        28773
+
+square, error 1e-10:   wall time [assembly / solve of the run reaching it] | unknowns | matrix nnz | factor nnz
+  compact 9-point FD           0.413 s [0.011 / 0.417] |      15607 |       138958 |       498439
+  SWIMLS {u, grad u} m=4      13.630 s [15.752 / 5.334] |       8750 |      1253410 |      7048917
+  SWIMLS + PDE m=6             2.993 s [4.749 / 0.454] |       1023 |       245842 |       350839
+
+disk, error 1e-06:   wall time [assembly / solve of the run reaching it] | unknowns | matrix nnz | factor nnz
+  isoparametric P2 FEM         1.225 s [0.411 / 1.207] |      24284 |       276377 |       907502
+  isoparametric P3 FEM         0.187 s [0.143 / 0.473] |       5144 |        84977 |       148173
+  SWIMLS {u, grad u} m=4       1.625 s [2.509 / 0.461] |       1406 |       185994 |       512252
+  SWIMLS + PDE m=6             0.522 s [0.780 / 0.049] |        222 |        40226 |        24688
+
+disk, error 1e-08:   wall time [assembly / solve of the run reaching it] | unknowns | matrix nnz | factor nnz
+  isoparametric P2 FEM     not reached (best 1.0e-08)
+  isoparametric P3 FEM         2.062 s [0.520 / 2.292] |      54292 |       914681 |      2308155
+  SWIMLS {u, grad u} m=4      23.146 s [15.902 / 7.280] |      12177 |      1738726 |     12800764
+  SWIMLS + PDE m=6             2.870 s [3.805 / 0.404] |        967 |       235518 |       369222
+
+disk, error 1e-10:   wall time [assembly / solve of the run reaching it] | unknowns | matrix nnz | factor nnz
+  isoparametric P2 FEM     not reached (best 1.0e-08)
+  isoparametric P3 FEM        30.266 s [9.719 / 66.221] |     551581 |      9350188 |     31633982
+  SWIMLS {u, grad u} m=4     654.360 s [423.574 / 247.302] |     116205 |     17002240 |    237746452
+  SWIMLS + PDE m=6            15.840 s [16.544 / 4.005] |       4352 |      1190506 |      4210045
+
+== Best error reached within 7 GB (each sequence stops at the floating-point floor or the memory limit) ==
+  square compact 9-point FD       err 2.54e-12 at size 513: 10.22 s, 261121 unknowns, factor 12.4M, peak 0.51 GB
+  square SWIMLS {u, grad u} m=4   err 2.66e-13 at size 193: 545.70 s, 110207 unknowns, factor 204.4M, peak 4.55 GB
+  square SWIMLS + PDE m=6         err 3.40e-14 at size 65: 50.23 s, 12159 unknowns, factor 16.4M, peak 0.74 GB
+  disk   isoparametric P2 FEM     err 1.02e-08 at size 8: 36.91 s, 523265 unknowns, factor 30.0M, peak 2.16 GB
+  disk   isoparametric P3 FEM     err 2.20e-11 at size 8: 76.05 s, 1178113 unknowns, factor 73.5M, peak 4.23 GB
+  disk   SWIMLS {u, grad u} m=4   err 9.66e-11 at size 225: 672.07 s, 118271 unknowns, factor 243.2M, peak 5.05 GB
+  disk   SWIMLS + PDE m=6         err 2.87e-13 at size 97: 125.64 s, 21737 unknowns, factor 48.0M, peak 1.54 GB

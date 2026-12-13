@@ -1,0 +1,15 @@
+Galerkin square, degree-7 rule, + PDE m=6 tensor     size    9: err 4.436e-05  unknowns    161  nnz/row  118.4  factor    0.02M  assembly     1.04 s  solve    0.00 s  total     1.04 s  peak 0.08 GB
+Galerkin square, degree-7 rule, + PDE m=6 tensor     size   13: err 1.705e-05  unknowns    341  nnz/row  329.0  factor    0.12M  assembly     4.52 s  solve    0.01 s  total     4.54 s  peak 0.10 GB
+Galerkin square, degree-7 rule, + PDE m=6 tensor     size   17: err 1.945e-06  unknowns    606  nnz/row  437.0  factor    0.34M  assembly     4.79 s  solve    0.02 s  total     4.82 s  peak 0.10 GB
+Galerkin square, degree-7 rule, + PDE m=6 tensor     size   25: err 2.475e-08  unknowns   1363  nnz/row 1026.5  factor    1.62M  assembly    18.55 s  solve    0.19 s  total    18.76 s  peak 0.20 GB
+Galerkin square, degree-7 rule, + PDE m=6 tensor     size   33: err 8.775e-08  unknowns   2432  nnz/row  377.4  factor    2.81M  assembly    20.11 s  solve    0.37 s  total    20.51 s  peak 0.22 GB
+Galerkin square, degree-7 rule, + PDE m=6 tensor     size   49: err 2.505e-10  unknowns   5422  nnz/row 1522.8  factor   19.57M  assembly    83.60 s  solve    4.41 s  total    88.19 s  peak 0.93 GB
+Galerkin square, degree-7 rule, + PDE m=6 tensor     size   73: err 1.015e-10  unknowns  12230  nnz/row 2153.6  factor  130.34M  assembly   365.99 s  solve  102.43 s  total   469.79 s  peak 4.56 GB
+Galerkin square, degree-7 rule, + PDE m=6 tensor     size 97: skipped (predicted memory or time over the limit)
+Galerkin square, degree-4 rule, + PDE m=6 tensor     size    9: err 2.133e-04  unknowns    161  nnz/row  118.3  factor    0.02M  assembly     0.46 s  solve    0.00 s  total     0.47 s  peak 0.07 GB
+Galerkin square, degree-4 rule, + PDE m=6 tensor     size   13: err 2.580e-06  unknowns    341  nnz/row  315.7  factor    0.12M  assembly     2.11 s  solve    0.01 s  total     2.12 s  peak 0.08 GB
+Galerkin square, degree-4 rule, + PDE m=6 tensor     size   17: err 2.704e-05  unknowns    606  nnz/row  209.9  factor    0.23M  assembly     2.02 s  solve    0.02 s  total     2.05 s  peak 0.09 GB
+Galerkin square, degree-4 rule, + PDE m=6 tensor     size   25: err 6.637e-08  unknowns   1363  nnz/row  212.3  factor    0.78M  assembly     7.75 s  solve    0.12 s  total     7.88 s  peak 0.13 GB
+Galerkin square, degree-4 rule, + PDE m=6 tensor     size   33: err 4.630e-07  unknowns   2432  nnz/row 1002.0  factor    4.85M  assembly     8.17 s  solve    0.76 s  total     8.96 s  peak 0.24 GB
+Galerkin square, degree-4 rule, + PDE m=6 tensor     size   49: err 9.924e-10  unknowns   5422  nnz/row  975.0  factor   17.02M  assembly    35.68 s  solve    3.26 s  total    39.06 s  peak 0.67 GB
+Galerkin square, degree-4 rule, + PDE m=6 tensor     size   73: err 7.343e-11  unknowns  12230  nnz/row 1611.1  factor  110.71M  assembly   165.78 s  solve   67.28 s  total   234.03 s  peak 3.46 GB

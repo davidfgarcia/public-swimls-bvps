@@ -1,0 +1,318 @@
+
+# E12 full run, 2026-10-31 20:48:56 -0700
+# machine: {"platform": "macOS-15.8.1-x86_64-i386-64bit", "machine": "x86_64", "python": "3.12.16", "logical_cores": 12, "cpu": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz", "physical_cores": 6, "perf_cores": "6", "ram_GB": 16.0, "os": "macOS 15.8.1", "packages": {"numpy": "2.5.4", "scipy": "1.18.1", "numba": "0.68.0", "llvmlite": "0.50.0", "ngsolve": "6.2.2608", "netgen-mesher": "6.2.2608", "scikit-sparse": "0.5.0", "scikit-fem": "12.0.2", "threadpoolctl": null}, "numpy_blas": "blas", "threads": {"OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1", "NUMBA_NUM_THREADS": "1"}, "ngsolve_threads": 1, "started": "2026-10-31 20:48:56 -0700"}
+
+== check: compiled (numba) vs Python SWIMLS assembly, E6 disk tensor-bump runs ==
+  m=4 n=  13  err numba 8.401008569314250e-05  python 8.401008569258739e-05  E6 csv 8.401008569314250e-05  diff rel 0.0e+00 abs 0.0e+00  assembly numba    0.027 s  python    0.466 s  speed-up  17.0x  solve 0.011 s
+  m=4 n=  17  err numba 6.101507997530176e-05  python 6.101507997496869e-05  E6 csv 6.101507997136046e-05  diff rel 6.5e-11 abs 3.9e-15  assembly numba    0.050 s  python    0.920 s  speed-up  18.6x  solve 0.018 s
+  m=4 n=  25  err numba 9.896003846376900e-06  python 9.896003846321388e-06  E6 csv 9.896003846154855e-06  diff rel 2.2e-11 abs 2.2e-16  assembly numba    0.105 s  python    2.344 s  speed-up  22.4x  solve 0.043 s
+  m=4 n=  33  err numba 1.369632306236213e-06  python 1.369632311565283e-06  E6 csv 1.369632310788127e-06  diff rel 3.3e-09 abs 4.6e-15  assembly numba    0.174 s  python    4.287 s  speed-up  24.6x  solve 0.063 s
+  m=4 n=  49  err numba 2.362794990773409e-07  python 2.362794985222294e-07  E6 csv 2.362794992993855e-07  diff rel 9.4e-10 abs 2.2e-16  assembly numba    0.474 s  python   10.953 s  speed-up  23.1x  solve 0.274 s
+  m=4 n=  73  err numba 2.922954100981201e-08  python 2.922954156492352e-08  E6 csv 2.922954145390122e-08  diff rel 1.5e-08 abs 4.4e-16  assembly numba    0.751 s  python   30.081 s  speed-up  40.1x  solve 0.430 s
+  m=6 n=   9  err numba 2.701603161215357e-05  python 2.701603161276296e-05  E6 csv 2.701603161262249e-05  diff rel 1.7e-11 abs 4.7e-16  assembly numba    0.034 s  python    0.312 s  speed-up   9.2x  solve 0.005 s
+  m=6 n=  13  err numba 1.188740385460463e-06  python 1.188740386126597e-06  E6 csv 1.188740385904552e-06  diff rel 3.7e-10 abs 4.4e-16  assembly numba    0.082 s  python    0.703 s  speed-up   8.6x  solve 0.013 s
+  m=6 n=  17  err numba 3.815948403929070e-07  python 3.815948427243754e-07  E6 csv 3.815948413921078e-07  diff rel 2.6e-09 abs 1.0e-15  assembly numba    0.132 s  python    1.091 s  speed-up   8.3x  solve 0.022 s
+  m=6 n=  25  err numba 1.358061663125909e-08  python 1.358061663125909e-08  E6 csv 1.358061652023679e-08  diff rel 8.2e-09 abs 1.1e-16  assembly numba    0.275 s  python    2.263 s  speed-up   8.2x  solve 0.049 s
+  m=6 n=  33  err numba 1.923272374693141e-09  python 1.923270764869756e-09  E6 csv 1.923270542825151e-09  diff rel 9.5e-07 abs 1.8e-15  assembly numba    0.503 s  python    6.297 s  speed-up  12.5x  solve 0.103 s
+  m=6 n=  49  err numba 2.438171886609553e-10  python 2.438196311516094e-10  E6 csv 2.438174107055602e-10  diff rel 9.1e-07 abs 2.2e-16  assembly numba    1.413 s  python   14.076 s  speed-up  10.0x  solve 0.481 s
+  m=6 n=  73  err numba 1.540945149258732e-11  python 1.541056171561195e-11  E6 csv 1.541144989403165e-11  diff rel 1.3e-04 abs 2.0e-15  assembly numba    3.481 s  python   40.435 s  speed-up  11.6x  solve 1.300 s
+
+== sweep ==
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) n  13: err nodes 8.401e-05 fixed 1.286e-04  unknowns      341 (global      341)  nnz    0.01M  mesh   0.000  asm    0.033  solve    0.012  total    0.046 s  peak 0.13 GB
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) n  17: err nodes 6.102e-05 fixed 1.014e-04  unknowns      606 (global      606)  nnz    0.02M  mesh   0.000  asm    0.038  solve    0.014  total    0.053 s  peak 0.13 GB
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) n  25: err nodes 9.896e-06 fixed 1.153e-05  unknowns     1363 (global     1363)  nnz    0.05M  mesh   0.000  asm    0.083  solve    0.030  total    0.115 s  peak 0.14 GB
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) n  33: err nodes 1.370e-06 fixed 1.488e-06  unknowns     2432 (global     2432)  nnz    0.09M  mesh   0.000  asm    0.211  solve    0.106  total    0.321 s  peak 0.14 GB
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) n  49: err nodes 2.363e-07 fixed 2.533e-07  unknowns     5422 (global     5422)  nnz    0.19M  mesh   0.000  asm    0.454  solve    0.266  total    0.728 s  peak 0.16 GB
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) n  73: err nodes 2.923e-08 fixed 2.936e-08  unknowns    12230 (global    12230)  nnz    0.44M  mesh   0.000  asm    0.996  solve    0.613  total    1.629 s  peak 0.21 GB
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) n  97: err nodes 1.630e-08 fixed 1.652e-08  unknowns    21737 (global    21737)  nnz    0.78M  mesh   0.000  asm    1.747  solve    1.482  total    3.264 s  peak 0.30 GB
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) n 129: err nodes 1.669e-09 fixed 1.720e-09  unknowns    38662 (global    38662)  nnz    1.39M  mesh   0.000  asm    2.117  solve    1.711  total    3.870 s  peak 0.46 GB
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) n 161: err nodes 9.373e-10 fixed 9.062e-10  unknowns    60374 (global    60374)  nnz    2.17M  mesh   0.000  asm    3.338  solve    2.869  total    6.272 s  peak 0.68 GB
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) n 193: err nodes 3.986e-10 fixed 2.884e-10  unknowns    86887 (global    86887)  nnz    3.13M  mesh   0.000  asm    4.629  solve    4.480  total    9.202 s  peak 0.95 GB
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) n 225: err nodes 2.013e-10 fixed 1.053e-10  unknowns   118271 (global   118271)  nnz    4.25M  mesh   0.000  asm    6.291  solve    6.619  total   13.032 s  peak 1.29 GB
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)   n   9: err nodes 2.702e-05 fixed 3.241e-05  unknowns      161 (global      161)  nnz    0.01M  mesh   0.000  asm    0.050  solve    0.008  total    0.059 s  peak 0.16 GB
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)   n  13: err nodes 1.189e-06 fixed 1.631e-06  unknowns      341 (global      341)  nnz    0.02M  mesh   0.000  asm    0.099  solve    0.018  total    0.118 s  peak 0.16 GB
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)   n  17: err nodes 3.816e-07 fixed 4.462e-07  unknowns      606 (global      606)  nnz    0.04M  mesh   0.000  asm    0.122  solve    0.020  total    0.143 s  peak 0.16 GB
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)   n  25: err nodes 1.358e-08 fixed 1.688e-08  unknowns     1363 (global     1363)  nnz    0.08M  mesh   0.000  asm    0.268  solve    0.048  total    0.318 s  peak 0.17 GB
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)   n  33: err nodes 1.923e-09 fixed 2.192e-09  unknowns     2432 (global     2432)  nnz    0.15M  mesh   0.000  asm    0.505  solve    0.110  total    0.619 s  peak 0.18 GB
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)   n  49: err nodes 2.438e-10 fixed 2.696e-10  unknowns     5422 (global     5422)  nnz    0.34M  mesh   0.000  asm    1.098  solve    0.264  total    1.370 s  peak 0.19 GB
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)   n  73: err nodes 1.541e-11 fixed 1.660e-11  unknowns    12230 (global    12230)  nnz    0.77M  mesh   0.000  asm    2.444  solve    0.725  total    3.185 s  peak 0.29 GB
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)   n  97: err nodes 1.522e-12 fixed 1.647e-12  unknowns    21737 (global    21737)  nnz    1.37M  mesh   0.000  asm    5.060  solve    1.858  total    6.952 s  peak 0.46 GB
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)   n 129: err nodes 6.386e-13 fixed 6.390e-13  unknowns    38662 (global    38662)  nnz    2.45M  mesh   0.000  asm    7.895  solve    3.127  total   11.077 s  peak 0.75 GB
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)   n 161: err nodes 1.309e-13 fixed 1.316e-13  unknowns    60374 (global    60374)  nnz    3.84M  mesh   0.000  asm   12.241  solve    5.588  total   17.921 s  peak 1.18 GB
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)   n 193: err nodes 9.415e-14 fixed 9.470e-14  unknowns    86887 (global    86887)  nnz    5.53M  mesh   0.000  asm   17.479  solve    8.469  total   26.131 s  peak 1.68 GB
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)         level   0: err nodes 1.155e-02 fixed 1.539e-02  unknowns       42 (global       42)  nnz    0.00M  mesh   0.004  asm    0.002  solve    0.000  total    0.006 s  peak 0.08 GB
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)         level   1: err nodes 1.385e-03 fixed 2.671e-03  unknowns      170 (global      170)  nnz    0.00M  mesh   0.010  asm    0.002  solve    0.001  total    0.013 s  peak 0.08 GB
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)         level   2: err nodes 1.513e-04 fixed 3.154e-04  unknowns      743 (global      743)  nnz    0.01M  mesh   0.035  asm    0.003  solve    0.002  total    0.040 s  peak 0.08 GB
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)         level   3: err nodes 1.977e-05 fixed 4.125e-05  unknowns     3730 (global     3730)  nnz    0.04M  mesh   0.176  asm    0.006  solve    0.011  total    0.193 s  peak 0.09 GB
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)         level   4: err nodes 2.603e-06 fixed 4.699e-06  unknowns    15390 (global    15390)  nnz    0.18M  mesh   0.689  asm    0.018  solve    0.055  total    0.762 s  peak 0.11 GB
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)         level   5: err nodes 3.155e-07 fixed 5.217e-07  unknowns    59303 (global    59303)  nnz    0.69M  mesh   2.933  asm    0.074  solve    0.385  total    3.392 s  peak 0.19 GB
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)         level   6: err nodes 4.198e-08 fixed 6.359e-08  unknowns   225613 (global   225613)  nnz    2.61M  mesh  11.786  asm    0.348  solve    1.706  total   13.841 s  peak 0.50 GB
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)         level   7: err nodes 5.542e-09 fixed 9.023e-09  unknowns   862933 (global   862933)  nnz    9.95M  mesh  50.130  asm    1.266  solve    7.917  total   59.312 s  peak 1.82 GB
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)         level   8: err nodes 7.192e-10 fixed 1.333e-09  unknowns  3343578 (global  3343578)  nnz   38.50M  mesh 240.110  asm    8.444  solve   83.350  total  331.905 s  peak 5.21 GB
+  NGSolve P2, h = 0.5/2^level (sparsecholesky): level 9 skipped, predicted peak 25.7 GB > 12 GB
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)         level   0: err nodes 3.009e-03 fixed 2.370e-03  unknowns      103 (global       76)  nnz    0.00M  mesh   0.006  asm    0.003  solve    0.001  total    0.010 s  peak 0.08 GB
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)         level   1: err nodes 2.686e-04 fixed 1.713e-04  unknowns      400 (global      303)  nnz    0.01M  mesh   0.014  asm    0.003  solve    0.001  total    0.019 s  peak 0.08 GB
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)         level   2: err nodes 1.809e-05 fixed 8.380e-06  unknowns     1708 (global     1312)  nnz    0.02M  mesh   0.058  asm    0.005  solve    0.006  total    0.069 s  peak 0.08 GB
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)         level   3: err nodes 1.134e-06 fixed 4.293e-07  unknowns     8467 (global     6552)  nnz    0.11M  mesh   0.282  asm    0.016  solve    0.035  total    0.333 s  peak 0.09 GB
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)         level   4: err nodes 7.262e-08 fixed 1.879e-08  unknowns    34777 (global    26982)  nnz    0.45M  mesh   1.124  asm    0.066  solve    0.195  total    1.386 s  peak 0.13 GB
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)         level   5: err nodes 4.543e-09 fixed 1.471e-09  unknowns   133732 (global   103880)  nnz    1.72M  mesh   4.849  asm    0.243  solve    0.943  total    6.035 s  peak 0.28 GB
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)         level   6: err nodes 2.840e-10 fixed 9.678e-11  unknowns   508231 (global   395023)  nnz    6.52M  mesh  12.046  asm    0.629  solve    3.425  total   16.100 s  peak 0.90 GB
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)         level   7: err nodes 1.775e-11 fixed 6.298e-12  unknowns  1942804 (global  1510534)  nnz   24.87M  mesh  61.565  asm    2.586  solve   17.718  total   81.869 s  peak 3.35 GB
+  NGSolve P3, h = 0.5/2^level (sparsecholesky): level 8 skipped, predicted peak 16.5 GB > 12 GB
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)         level   0: err nodes 4.142e-04 fixed 4.743e-04  unknowns      191 (global      110)  nnz    0.00M  mesh   0.004  asm    0.002  solve    0.001  total    0.007 s  peak 0.08 GB
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)         level   1: err nodes 1.219e-05 fixed 1.885e-05  unknowns      727 (global      436)  nnz    0.01M  mesh   0.014  asm    0.004  solve    0.002  total    0.020 s  peak 0.08 GB
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)         level   2: err nodes 3.288e-07 fixed 4.021e-07  unknowns     3069 (global     1881)  nnz    0.04M  mesh   0.035  asm    0.004  solve    0.005  total    0.044 s  peak 0.08 GB
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)         level   3: err nodes 9.184e-09 fixed 4.647e-09  unknowns    15119 (global     9374)  nnz    0.21M  mesh   0.168  asm    0.015  solve    0.027  total    0.210 s  peak 0.10 GB
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)         level   4: err nodes 2.862e-10 fixed 9.438e-11  unknowns    61959 (global    38574)  nnz    0.84M  mesh   0.688  asm    0.055  solve    0.147  total    0.891 s  peak 0.16 GB
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)         level   5: err nodes 8.885e-12 fixed 2.846e-12  unknowns   238013 (global   148457)  nnz    3.20M  mesh   2.687  asm    0.244  solve    0.963  total    3.893 s  peak 0.40 GB
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)         level   6: err nodes 2.804e-13 fixed 2.280e-13  unknowns   904057 (global   564433)  nnz   12.12M  mesh  11.102  asm    1.003  solve    5.394  total   17.499 s  peak 1.45 GB
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)         level   7: err nodes 2.343e-12 fixed 2.302e-12  unknowns  3454945 (global  2158135)  nnz   46.27M  mesh  51.491  asm    5.828  solve   38.838  total   96.156 s  peak 4.69 GB
+  NGSolve P4, h = 0.5/2^level (sparsecholesky): level 8 skipped, predicted peak 23.1 GB > 12 GB
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)         level   0: err nodes 7.559e-05 fixed 6.265e-05  unknowns      306 (global      144)  nnz    0.00M  mesh   0.007  asm    0.003  solve    0.001  total    0.011 s  peak 0.08 GB
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)         level   1: err nodes 1.955e-06 fixed 9.747e-07  unknowns     1151 (global      569)  nnz    0.02M  mesh   0.011  asm    0.003  solve    0.002  total    0.016 s  peak 0.08 GB
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)         level   2: err nodes 3.314e-08 fixed 8.865e-09  unknowns     4826 (global     2450)  nnz    0.07M  mesh   0.037  asm    0.006  solve    0.007  total    0.050 s  peak 0.09 GB
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)         level   3: err nodes 5.107e-10 fixed 6.883e-11  unknowns    23686 (global    12196)  nnz    0.33M  mesh   0.189  asm    0.035  solve    0.045  total    0.269 s  peak 0.11 GB
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)         level   4: err nodes 8.288e-12 fixed 3.031e-13  unknowns    96936 (global    50166)  nnz    1.34M  mesh   0.807  asm    0.111  solve    0.264  total    1.182 s  peak 0.19 GB
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)         level   5: err nodes 1.352e-13 fixed 6.972e-14  unknowns   372146 (global   193034)  nnz    5.13M  mesh   3.825  asm    0.670  solve    1.949  total    6.444 s  peak 0.57 GB
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)         level   6: err nodes 4.526e-13 fixed 4.413e-13  unknowns  1413091 (global   733843)  nnz   19.43M  mesh  18.958  asm    2.534  solve   14.519  total   36.011 s  peak 1.93 GB
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)         level   7: err nodes 4.886e-12 fixed 4.827e-12  unknowns  5399356 (global  2805736)  nnz   74.16M  mesh  96.874  asm   14.953  solve  133.223  total  245.050 s  peak 6.02 GB
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)         level   0: err nodes 1.157e-05 fixed 1.008e-05  unknowns      448 (global      178)  nnz    0.01M  mesh   0.008  asm    0.005  solve    0.001  total    0.015 s  peak 0.08 GB
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)         level   1: err nodes 1.065e-07 fixed 9.879e-08  unknowns     1672 (global      702)  nnz    0.02M  mesh   0.021  asm    0.007  solve    0.004  total    0.032 s  peak 0.08 GB
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)         level   2: err nodes 7.167e-10 fixed 4.110e-10  unknowns     6979 (global     3019)  nnz    0.10M  mesh   0.072  asm    0.019  solve    0.018  total    0.108 s  peak 0.09 GB
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)         level   3: err nodes 4.921e-12 fixed 1.509e-12  unknowns    34168 (global    15018)  nnz    0.48M  mesh   0.361  asm    0.084  solve    0.147  total    0.593 s  peak 0.12 GB
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)         level   4: err nodes 4.285e-14 fixed 2.853e-14  unknowns   139708 (global    61758)  nnz    1.96M  mesh   1.671  asm    0.327  solve    0.726  total    2.724 s  peak 0.24 GB
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)         level   5: err nodes 1.132e-13 fixed 1.058e-13  unknowns   536131 (global   237611)  nnz    7.50M  mesh   5.821  asm    1.184  solve    3.781  total   10.786 s  peak 0.80 GB
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)         level   6: err nodes 4.894e-13 fixed 4.732e-13  unknowns  2035333 (global   903253)  nnz   28.43M  mesh  18.800  asm    4.260  solve   18.868  total   41.928 s  peak 3.03 GB
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)         level   0: err nodes 1.669e-06 fixed 1.332e-06  unknowns      617 (global      212)  nnz    0.01M  mesh   0.007  asm    0.004  solve    0.001  total    0.013 s  peak 0.08 GB
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)         level   1: err nodes 1.252e-08 fixed 5.028e-09  unknowns     2290 (global      835)  nnz    0.03M  mesh   0.015  asm    0.007  solve    0.004  total    0.026 s  peak 0.08 GB
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)         level   2: err nodes 5.390e-11 fixed 1.080e-11  unknowns     9528 (global     3588)  nnz    0.14M  mesh   0.049  asm    0.018  solve    0.015  total    0.081 s  peak 0.09 GB
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)         level   3: err nodes 2.052e-13 fixed 2.642e-14  unknowns    46565 (global    17840)  nnz    0.66M  mesh   0.234  asm    0.075  solve    0.097  total    0.406 s  peak 0.13 GB
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)         level   4: err nodes 1.577e-14 fixed 1.243e-14  unknowns   190275 (global    73350)  nnz    2.70M  mesh   1.079  asm    0.375  solve    0.823  total    2.277 s  peak 0.31 GB
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)         level   5: err nodes 1.226e-13 fixed 1.166e-13  unknowns   729968 (global   282188)  nnz   10.33M  mesh   4.314  asm    1.261  solve    3.163  total    8.738 s  peak 1.10 GB
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)         level   6: err nodes 6.545e-13 fixed 6.427e-13  unknowns  2770783 (global  1072663)  nnz   39.14M  mesh  12.866  asm    4.875  solve   24.495  total   42.236 s  peak 3.63 GB
+  NGSolve P8, h = 0.5/2^level (sparsecholesky)         level   0: err nodes 2.851e-07 fixed 1.999e-07  unknowns      813 (global      246)  nnz    0.01M  mesh   0.004  asm    0.003  solve    0.001  total    0.008 s  peak 0.08 GB
+  NGSolve P8, h = 0.5/2^level (sparsecholesky)         level   1: err nodes 8.726e-10 fixed 6.569e-10  unknowns     3005 (global      968)  nnz    0.05M  mesh   0.011  asm    0.007  solve    0.003  total    0.021 s  peak 0.08 GB
+  NGSolve P8, h = 0.5/2^level (sparsecholesky)         level   2: err nodes 1.650e-12 fixed 7.112e-13  unknowns    12473 (global     4157)  nnz    0.18M  mesh   0.046  asm    0.030  solve    0.019  total    0.095 s  peak 0.09 GB
+  NGSolve P8, h = 0.5/2^level (sparsecholesky)         level   3: err nodes 2.909e-14 fixed 2.753e-14  unknowns    60877 (global    20662)  nnz    0.88M  mesh   0.196  asm    0.106  solve    0.103  total    0.405 s  peak 0.15 GB
+  NGSolve P8, h = 0.5/2^level (sparsecholesky)         level   4: err nodes 3.064e-14 fixed 2.687e-14  unknowns   248637 (global    84942)  nnz    3.55M  mesh   0.742  asm    0.383  solve    0.669  total    1.794 s  peak 0.40 GB
+  NGSolve P8, h = 0.5/2^level (sparsecholesky)         level   5: err nodes 1.278e-13 fixed 1.222e-13  unknowns   953657 (global   326765)  nnz   13.60M  mesh   3.035  asm    1.559  solve    5.553  total   10.147 s  peak 1.48 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p   2: err nodes 1.155e-02 fixed 1.539e-02  unknowns       42 (global       42)  nnz    0.00M  mesh   0.004  asm    0.002  solve    0.000  total    0.007 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p   3: err nodes 3.009e-03 fixed 2.370e-03  unknowns      103 (global       76)  nnz    0.00M  mesh   0.004  asm    0.002  solve    0.000  total    0.007 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p   4: err nodes 4.142e-04 fixed 4.743e-04  unknowns      191 (global      110)  nnz    0.00M  mesh   0.005  asm    0.002  solve    0.001  total    0.008 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p   5: err nodes 7.559e-05 fixed 6.265e-05  unknowns      306 (global      144)  nnz    0.00M  mesh   0.004  asm    0.002  solve    0.001  total    0.007 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p   6: err nodes 1.157e-05 fixed 1.008e-05  unknowns      448 (global      178)  nnz    0.01M  mesh   0.004  asm    0.002  solve    0.001  total    0.007 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p   7: err nodes 1.669e-06 fixed 1.332e-06  unknowns      617 (global      212)  nnz    0.01M  mesh   0.004  asm    0.003  solve    0.001  total    0.008 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p   8: err nodes 2.851e-07 fixed 1.999e-07  unknowns      813 (global      246)  nnz    0.01M  mesh   0.004  asm    0.003  solve    0.001  total    0.008 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p   9: err nodes 3.413e-08 fixed 2.799e-08  unknowns     1036 (global      280)  nnz    0.02M  mesh   0.005  asm    0.004  solve    0.001  total    0.011 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p  10: err nodes 6.492e-09 fixed 4.315e-09  unknowns     1286 (global      314)  nnz    0.02M  mesh   0.004  asm    0.004  solve    0.001  total    0.010 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p  11: err nodes 6.625e-10 fixed 5.492e-10  unknowns     1563 (global      348)  nnz    0.02M  mesh   0.004  asm    0.005  solve    0.001  total    0.011 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p  12: err nodes 1.400e-10 fixed 7.667e-11  unknowns     1867 (global      382)  nnz    0.03M  mesh   0.004  asm    0.007  solve    0.001  total    0.013 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p  13: err nodes 1.235e-11 fixed 9.419e-12  unknowns     2198 (global      416)  nnz    0.03M  mesh   0.005  asm    0.010  solve    0.002  total    0.016 s  peak 0.09 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p  14: err nodes 2.897e-12 fixed 1.670e-12  unknowns     2556 (global      450)  nnz    0.04M  mesh   0.004  asm    0.012  solve    0.002  total    0.018 s  peak 0.09 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p  15: err nodes 2.343e-13 fixed 1.741e-13  unknowns     2941 (global      484)  nnz    0.05M  mesh   0.004  asm    0.016  solve    0.002  total    0.023 s  peak 0.09 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p  16: err nodes 1.209e-13 fixed 1.209e-13  unknowns     3353 (global      518)  nnz    0.05M  mesh   0.004  asm    0.026  solve    0.002  total    0.033 s  peak 0.09 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         p  17: err nodes 1.689e-13 fixed 1.690e-13  unknowns     3792 (global      552)  nnz    0.06M  mesh   0.004  asm    0.032  solve    0.003  total    0.039 s  peak 0.09 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        p   2: err nodes 1.385e-03 fixed 2.671e-03  unknowns      170 (global      170)  nnz    0.00M  mesh   0.010  asm    0.002  solve    0.001  total    0.013 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        p   3: err nodes 2.686e-04 fixed 1.713e-04  unknowns      400 (global      303)  nnz    0.01M  mesh   0.011  asm    0.003  solve    0.001  total    0.015 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        p   4: err nodes 1.219e-05 fixed 1.885e-05  unknowns      727 (global      436)  nnz    0.01M  mesh   0.010  asm    0.003  solve    0.001  total    0.014 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        p   5: err nodes 1.955e-06 fixed 9.747e-07  unknowns     1151 (global      569)  nnz    0.02M  mesh   0.010  asm    0.003  solve    0.002  total    0.015 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        p   6: err nodes 1.065e-07 fixed 9.879e-08  unknowns     1672 (global      702)  nnz    0.02M  mesh   0.012  asm    0.005  solve    0.003  total    0.019 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        p   7: err nodes 1.252e-08 fixed 5.028e-09  unknowns     2290 (global      835)  nnz    0.03M  mesh   0.010  asm    0.005  solve    0.003  total    0.017 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        p   8: err nodes 8.726e-10 fixed 6.569e-10  unknowns     3005 (global      968)  nnz    0.05M  mesh   0.010  asm    0.006  solve    0.003  total    0.019 s  peak 0.08 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        p   9: err nodes 7.428e-11 fixed 3.043e-11  unknowns     3817 (global     1101)  nnz    0.06M  mesh   0.010  asm    0.008  solve    0.003  total    0.022 s  peak 0.09 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        p  10: err nodes 5.347e-12 fixed 3.792e-12  unknowns     4726 (global     1234)  nnz    0.07M  mesh   0.010  asm    0.011  solve    0.004  total    0.025 s  peak 0.09 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        p  11: err nodes 4.208e-13 fixed 1.583e-13  unknowns     5732 (global     1367)  nnz    0.09M  mesh   0.014  asm    0.022  solve    0.009  total    0.046 s  peak 0.09 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        p  12: err nodes 3.908e-14 fixed 2.953e-14  unknowns     6835 (global     1500)  nnz    0.10M  mesh   0.011  asm    0.022  solve    0.006  total    0.039 s  peak 0.09 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        p  13: err nodes 2.220e-14 fixed 1.577e-14  unknowns     8035 (global     1633)  nnz    0.12M  mesh   0.012  asm    0.033  solve    0.007  total    0.051 s  peak 0.09 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        p  14: err nodes 3.464e-14 fixed 2.875e-14  unknowns     9332 (global     1766)  nnz    0.14M  mesh   0.011  asm    0.050  solve    0.014  total    0.074 s  peak 0.10 GB
+  isoparametric P2 FEM (skfem, E6)                     level   2: err nodes 2.094e-03 fixed 7.757e-03  unknowns      113 (global      113)  nnz    0.00M  mesh   0.000  asm    0.065  solve    0.015  total    0.080 s  peak 0.07 GB
+  isoparametric P2 FEM (skfem, E6)                     level   3: err nodes 3.097e-04 fixed 9.903e-04  unknowns      481 (global      481)  nnz    0.01M  mesh   0.000  asm    0.065  solve    0.017  total    0.082 s  peak 0.07 GB
+  isoparametric P2 FEM (skfem, E6)                     level   4: err nodes 4.059e-05 fixed 1.138e-04  unknowns     1985 (global     1985)  nnz    0.02M  mesh   0.000  asm    0.087  solve    0.055  total    0.142 s  peak 0.07 GB
+  isoparametric P2 FEM (skfem, E6)                     level   5: err nodes 5.152e-06 fixed 1.221e-05  unknowns     8065 (global     8065)  nnz    0.09M  mesh   0.000  asm    0.195  solve    0.237  total    0.432 s  peak 0.08 GB
+  isoparametric P2 FEM (skfem, E6)                     level   6: err nodes 6.479e-07 fixed 1.374e-06  unknowns    32513 (global    32513)  nnz    0.37M  mesh   0.000  asm    0.660  solve    1.453  total    2.119 s  peak 0.17 GB
+  isoparametric P2 FEM (skfem, E6)                     level   7: err nodes 8.119e-08 fixed 1.691e-07  unknowns   130561 (global   130561)  nnz    1.50M  mesh   0.000  asm    2.517  solve    6.224  total    8.767 s  peak 0.51 GB
+  isoparametric P2 FEM (skfem, E6)                     level   8: err nodes 1.016e-08 fixed 2.176e-08  unknowns   523265 (global   523265)  nnz    6.00M  mesh   0.000  asm    9.664  solve   35.939  total   45.706 s  peak 1.82 GB
+  isoparametric P2 FEM (skfem, E6)                     level   9: err nodes 1.271e-09 fixed 2.658e-09  unknowns  2095105 (global  2095105)  nnz   24.07M  mesh   0.000  asm   40.565  solve  179.204  total  220.059 s  peak 5.11 GB
+  isoparametric P3 FEM (skfem, E6)                     level   2: err nodes 1.857e-04 fixed 8.172e-04  unknowns      265 (global      265)  nnz    0.00M  mesh   0.000  asm    0.055  solve    0.012  total    0.067 s  peak 0.08 GB
+  isoparametric P3 FEM (skfem, E6)                     level   3: err nodes 1.803e-05 fixed 4.826e-05  unknowns     1105 (global     1105)  nnz    0.02M  mesh   0.000  asm    0.066  solve    0.025  total    0.090 s  peak 0.08 GB
+  isoparametric P3 FEM (skfem, E6)                     level   4: err nodes 1.289e-06 fixed 3.021e-06  unknowns     4513 (global     4513)  nnz    0.07M  mesh   0.000  asm    0.095  solve    0.085  total    0.181 s  peak 0.08 GB
+  isoparametric P3 FEM (skfem, E6)                     level   5: err nodes 8.589e-08 fixed 1.288e-07  unknowns    18241 (global    18241)  nnz    0.31M  mesh   0.000  asm    0.227  solve    0.419  total    0.648 s  peak 0.11 GB
+  isoparametric P3 FEM (skfem, E6)                     level   6: err nodes 5.526e-09 fixed 7.702e-09  unknowns    73345 (global    73345)  nnz    1.24M  mesh   0.000  asm    0.928  solve    2.412  total    3.355 s  peak 0.31 GB
+  isoparametric P3 FEM (skfem, E6)                     level   7: err nodes 3.501e-10 fixed 4.648e-10  unknowns   294145 (global   294145)  nnz    4.98M  mesh   0.000  asm    3.510  solve   11.611  total   15.176 s  peak 1.12 GB
+  isoparametric P3 FEM (skfem, E6)                     level   8: err nodes 2.203e-11 fixed 2.892e-11  unknowns  1178113 (global  1178113)  nnz   19.99M  mesh   0.000  asm   13.010  solve   65.576  total   78.821 s  peak 4.37 GB
+
+== validate: SWIMLS numba runs of the sweep against the E6 (Python) errors ==
+  m=4 n=  13: numba 8.401008569314250e-05  E6 8.401008569314250e-05  diff rel 0.0e+00 abs 0.0e+00
+  m=4 n=  17: numba 6.101507997530176e-05  E6 6.101507997136046e-05  diff rel 6.5e-11 abs 3.9e-15
+  m=4 n=  25: numba 9.896003846376900e-06  E6 9.896003846154855e-06  diff rel 2.2e-11 abs 2.2e-16
+  m=4 n=  33: numba 1.369632306236213e-06  E6 1.369632310788127e-06  diff rel 3.3e-09 abs 4.6e-15
+  m=4 n=  49: numba 2.362794990773409e-07  E6 2.362794992993855e-07  diff rel 9.4e-10 abs 2.2e-16
+  m=4 n=  73: numba 2.922954100981201e-08  E6 2.922954145390122e-08  diff rel 1.5e-08 abs 4.4e-16
+  m=4 n=  97: numba 1.629767162197870e-08  E6 1.629767391875259e-08  diff rel 1.4e-07 abs 2.3e-15
+  m=4 n= 129: numba 1.669152149830211e-09  E6 1.669112514868232e-09  diff rel 2.4e-05 abs 4.0e-14
+  m=4 n= 161: numba 9.373495313269586e-10  E6 9.373495313269586e-10  diff rel 0.0e+00 abs 0.0e+00
+  m=4 n= 193: numba 3.985864416300444e-10  E6 3.985873853196154e-10  diff rel 2.4e-06 abs 9.4e-16
+  m=4 n= 225: numba 2.012932598383088e-10  E6 2.012958688624167e-10  diff rel 1.3e-05 abs 2.6e-15
+  m=6 n=   9: numba 2.701603161215357e-05  E6 2.701603161262249e-05  diff rel 1.7e-11 abs 4.7e-16
+  m=6 n=  13: numba 1.188740385460463e-06  E6 1.188740385904552e-06  diff rel 3.7e-10 abs 4.4e-16
+  m=6 n=  17: numba 3.815948403929070e-07  E6 3.815948413921078e-07  diff rel 2.6e-09 abs 1.0e-15
+  m=6 n=  25: numba 1.358061663125909e-08  E6 1.358061652023679e-08  diff rel 8.2e-09 abs 1.1e-16
+  m=6 n=  33: numba 1.923272374693141e-09  E6 1.923270542825151e-09  diff rel 9.5e-07 abs 1.8e-15
+  m=6 n=  49: numba 2.438171886609553e-10  E6 2.438174107055602e-10  diff rel 9.1e-07 abs 2.2e-16
+  m=6 n=  73: numba 1.540945149258732e-11  E6 1.541144989403165e-11  diff rel 1.3e-04 abs 2.0e-15
+  m=6 n=  97: numba 1.522337811366015e-12  E6 1.522781900575865e-12  diff rel 2.9e-04 abs 4.4e-16
+  m=6 n= 129: numba 6.386002837643900e-13  E6 7.788214517745473e-13  diff rel 1.8e-01 abs 1.4e-13
+  m=6 n= 161: numba 1.308952946033060e-13  E6 1.727507026316744e-13  diff rel 2.4e-01 abs 4.2e-14
+  m=6 n= 193: numba 9.414691248821327e-14  E6 1.637578961322106e-13  diff rel 4.3e-01 abs 7.0e-14
+
+== validate: NGSolve P2/P3 (uniform h) vs E6 isoparametric P2/P3 at equal mesh size (h = mean edge length; E6 interpolated log-log) ==
+  P2 level 0: h 0.5143 outside E6's range
+  P2 level 1: h 0.2744  NGSolve err nodes 1.385e-03 (interior nodes 1.385e-03)  E6 at this h 1.124e-03  ratio 1.23 (interior 1.23)  (unknowns 170 vs E6 181)
+  P2 level 2: h 0.1361  NGSolve err nodes 1.513e-04 (interior nodes 1.513e-04)  E6 at this h 1.554e-04  ratio 0.97 (interior 0.97)  (unknowns 743 vs E6 778)
+  P2 level 3: h 0.0617  NGSolve err nodes 1.977e-05 (interior nodes 1.977e-05)  E6 at this h 1.510e-05  ratio 1.31 (interior 1.31)  (unknowns 3730 vs E6 3885)
+  P2 level 4: h 0.0306  NGSolve err nodes 2.603e-06 (interior nodes 2.603e-06)  E6 at this h 1.866e-06  ratio 1.40 (interior 1.40)  (unknowns 15390 vs E6 15963)
+  P2 level 5: h 0.0156  NGSolve err nodes 3.155e-07 (interior nodes 3.155e-07)  E6 at this h 2.500e-07  ratio 1.26 (interior 1.26)  (unknowns 59303 vs E6 61492)
+  P2 level 6: h 0.0080  NGSolve err nodes 4.198e-08 (interior nodes 4.198e-08)  E6 at this h 3.384e-08  ratio 1.24 (interior 1.24)  (unknowns 225613 vs E6 234261)
+  P2 level 7: h 0.0041 outside E6's range
+  P2 level 8: h 0.0021 outside E6's range
+  P2 nested refinement of the maxh 0.5 mesh, level 1: h 0.2790  err nodes 2.223e-03 (interior 2.223e-03)  E6 at this h 1.176e-03  ratio 1.89
+  P2 nested refinement of the maxh 0.5 mesh, level 2: h 0.1406  err nodes 3.661e-04 (interior 3.661e-04)  E6 at this h 1.710e-04  ratio 2.14
+  P2 nested refinement of the maxh 0.5 mesh, level 3: h 0.0704  err nodes 4.805e-05 (interior 4.805e-05)  E6 at this h 2.240e-05  ratio 2.15
+  P2 nested refinement of the maxh 0.5 mesh, level 4: h 0.0352  err nodes 6.334e-06 (interior 6.334e-06)  E6 at this h 2.847e-06  ratio 2.22
+  skfem P2 level 2 rerun here: err 2.093635e-03 vs E6 csv 2.093635e-03
+  skfem P2 level 3 rerun here: err 3.096700e-04 vs E6 csv 3.096700e-04
+  skfem P2 level 4 rerun here: err 4.058706e-05 vs E6 csv 4.058706e-05
+  skfem P2 level 5 rerun here: err 5.152462e-06 vs E6 csv 5.152462e-06
+  skfem P2 level 6 rerun here: err 6.478642e-07 vs E6 csv 6.478642e-07
+  skfem P2 level 7 rerun here: err 8.118715e-08 vs E6 csv 8.118715e-08
+  skfem P2 level 8 rerun here: err 1.016013e-08 vs E6 csv 1.016013e-08
+  P3 level 0: h 0.5143 outside E6's range
+  P3 level 1: h 0.2744  NGSolve err nodes 2.686e-04 (interior nodes 5.209e-05)  E6 at this h 8.690e-05  ratio 3.09 (interior 0.60)  (unknowns 400 vs E6 422)
+  P3 level 2: h 0.1361  NGSolve err nodes 1.809e-05 (interior nodes 4.646e-06)  E6 at this h 7.363e-06  ratio 2.46 (interior 0.63)  (unknowns 1708 vs E6 1782)
+  P3 level 3: h 0.0617  NGSolve err nodes 1.134e-06 (interior nodes 2.390e-07)  E6 at this h 3.521e-07  ratio 3.22 (interior 0.68)  (unknowns 8467 vs E6 8811)
+  P3 level 4: h 0.0306  NGSolve err nodes 7.262e-08 (interior nodes 1.293e-08)  E6 at this h 2.241e-08  ratio 3.24 (interior 0.58)  (unknowns 34777 vs E6 36059)
+  P3 level 5: h 0.0156  NGSolve err nodes 4.543e-09 (interior nodes 1.111e-09)  E6 at this h 1.560e-09  ratio 2.91 (interior 0.71)  (unknowns 133732 vs E6 138636)
+  P3 level 6: h 0.0080  NGSolve err nodes 2.840e-10 (interior nodes 6.413e-11)  E6 at this h 1.093e-10  ratio 2.60 (interior 0.59)  (unknowns 508231 vs E6 527629)
+  P3 level 7: h 0.0041 outside E6's range
+  P3 nested refinement of the maxh 0.5 mesh, level 1: h 0.2790  err nodes 2.399e-04 (interior 1.422e-04)  E6 at this h 9.189e-05  ratio 2.61
+  P3 nested refinement of the maxh 0.5 mesh, level 2: h 0.1406  err nodes 1.591e-05 (interior 1.081e-05)  E6 at this h 8.340e-06  ratio 1.91
+  P3 nested refinement of the maxh 0.5 mesh, level 3: h 0.0704  err nodes 1.009e-06 (interior 7.040e-07)  E6 at this h 5.907e-07  ratio 1.71
+  P3 nested refinement of the maxh 0.5 mesh, level 4: h 0.0352  err nodes 6.331e-08 (interior 4.563e-08)  E6 at this h 3.918e-08  ratio 1.62
+  skfem P3 level 2 rerun here: err 1.856669e-04 vs E6 csv 1.856669e-04
+  skfem P3 level 3 rerun here: err 1.803190e-05 vs E6 csv 1.803190e-05
+  skfem P3 level 4 rerun here: err 1.288829e-06 vs E6 csv 1.288829e-06
+  skfem P3 level 5 rerun here: err 8.588539e-08 vs E6 csv 8.588539e-08
+  skfem P3 level 6 rerun here: err 5.526291e-09 vs E6 csv 5.526296e-09
+  skfem P3 level 7 rerun here: err 3.501335e-10 vs E6 csv 3.501364e-10
+  skfem P3 level 8 rerun here: err 2.202771e-11 vs E6 csv 2.203371e-11
+
+== Work to reach a target err_nodes (log-log interpolation between runs) ==
+
+err_nodes 1e-06:  wall time [mesh / assembly / solve of the run reaching it] | unknowns | global unknowns | matrix nnz
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba)     0.372 s [0.000 / 0.454 / 0.266] |       2807 |       2807 |       100211
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)       0.122 s [0.000 / 0.122 / 0.020] |        372 |        372 |        21225
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)             1.499 s [2.933 / 0.074 / 0.385] |      28370 |      28370 |       330733
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)             0.356 s [1.124 / 0.066 / 0.195] |       9032 |       6990 |       118198
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)             0.035 s [0.035 / 0.004 / 0.005] |       1970 |       1199 |        27993
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)             0.019 s [0.037 / 0.006 / 0.007] |       1457 |        723 |        21469
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)             0.022 s [0.021 / 0.007 / 0.004] |        891 |        364 |        13678
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)             0.014 s [0.015 / 0.007 / 0.004] |        708 |        245 |        11111
+  NGSolve P8, h = 0.5/2^level (sparsecholesky)             0.008 s [0.004 / 0.003 / 0.001] |        813 |        246 |        12806
+  NGSolve p-version, maxh 0.5 (sparsecholesky)             0.008 s [0.004 / 0.003 / 0.001] |        668 |        221 |        10543
+  NGSolve p-version, maxh 0.25 (sparsecholesky)            0.015 s [0.010 / 0.005 / 0.003] |       1254 |        597 |        18633
+  isoparametric P2 FEM (skfem, E6)                         1.519 s [0.000 / 0.660 / 1.453] |      24284 |      24284 |       276377
+  isoparametric P3 FEM (skfem, E6)                         0.204 s [0.000 / 0.227 / 0.419] |       5144 |       5144 |        84977
+
+err_nodes 1e-08:  wall time [mesh / assembly / solve of the run reaching it] | unknowns | global unknowns | matrix nnz
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba)     3.386 s [0.000 / 2.117 / 1.711] |      24593 |      24593 |       883561
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)       0.353 s [0.000 / 0.505 / 0.110] |       1492 |       1492 |        90604
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)            38.809 s [50.130 / 1.266 / 7.917] |     583652 |     583652 |      6733324
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)             3.970 s [4.849 / 0.243 / 0.943] |      91146 |      70776 |      1173847
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)             0.203 s [0.168 / 0.015 / 0.027] |      14556 |       9023 |       198571
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)             0.081 s [0.189 / 0.035 / 0.045] |       7620 |       3884 |       107930
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)             0.057 s [0.072 / 0.019 / 0.018] |       3287 |       1400 |        48248
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)             0.027 s [0.049 / 0.018 / 0.015] |       2428 |        887 |        36330
+  NGSolve P8, h = 0.5/2^level (sparsecholesky)             0.014 s [0.011 / 0.007 / 0.003] |       1732 |        544 |        26548
+  NGSolve p-version, maxh 0.5 (sparsecholesky)             0.009 s [0.004 / 0.004 / 0.001] |       1216 |        305 |        19096
+  NGSolve p-version, maxh 0.25 (sparsecholesky)            0.017 s [0.010 / 0.006 / 0.003] |       2343 |        845 |        35104
+  isoparametric P2 FEM (skfem, E6)                        46.258 s [0.000 / 40.565 / 179.204] |     528842 |     528842 |      6068804
+  isoparametric P3 FEM (skfem, E6)                         2.351 s [0.000 / 0.928 / 2.412] |      54292 |      54292 |       914680
+
+err_nodes 1e-10:  wall time [mesh / assembly / solve of the run reaching it] | unknowns | global unknowns | matrix nnz
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) not reached (best 2.0e-10)
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)       1.799 s [0.000 / 2.444 / 0.725] |       7050 |       7050 |       441183
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)         not reached (best 7.2e-10)
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)            29.701 s [61.565 / 2.586 / 17.718] |     842057 |     654569 |     10788749
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)             1.392 s [2.687 / 0.244 / 0.963] |      93129 |      58013 |      1255596
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)             0.483 s [0.807 / 0.111 / 0.264] |      41367 |      21343 |       574813
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)             0.212 s [0.361 / 0.084 / 0.147] |      13078 |       5693 |       187075
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)             0.071 s [0.049 / 0.018 / 0.015] |       8105 |       3041 |       118139
+  NGSolve P8, h = 0.5/2^level (sparsecholesky)             0.036 s [0.046 / 0.030 / 0.019] |       4913 |       1601 |        73092
+  NGSolve p-version, maxh 0.5 (sparsecholesky)             0.013 s [0.005 / 0.010 / 0.002] |       1910 |        387 |        29920
+  NGSolve p-version, maxh 0.25 (sparsecholesky)            0.022 s [0.010 / 0.008 / 0.003] |       3708 |       1084 |        55801
+  isoparametric P2 FEM (skfem, E6)                     not reached (best 1.3e-09)
+  isoparametric P3 FEM (skfem, E6)                        32.012 s [0.000 / 13.010 / 65.576] |     551546 |     551546 |      9349588
+
+== Work to reach a target err_fixed (log-log interpolation between runs) ==
+
+err_fixed 1e-06:  wall time [mesh / assembly / solve of the run reaching it] | unknowns | global unknowns | matrix nnz
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba)     0.386 s [0.000 / 0.454 / 0.266] |       2912 |       2912 |       103968
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)       0.127 s [0.000 / 0.122 / 0.020] |        424 |        424 |        24420
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)             2.179 s [2.933 / 0.074 / 0.385] |      39777 |      39777 |       462749
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)             0.213 s [0.282 / 0.016 / 0.035] |       5369 |       4146 |        70993
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)             0.037 s [0.035 / 0.004 / 0.005] |       2182 |       1331 |        30905
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)             0.016 s [0.011 / 0.003 / 0.002] |       1142 |        564 |        16943
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)             0.022 s [0.021 / 0.007 / 0.004] |        865 |        353 |        13292
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)             0.013 s [0.015 / 0.007 / 0.004] |        660 |        227 |        10389
+  NGSolve P8, h = 0.5/2^level (sparsecholesky)             0.008 s [0.004 / 0.003 / 0.001] |        813 |        246 |        12806
+  NGSolve p-version, maxh 0.5 (sparsecholesky)             0.008 s [0.004 / 0.003 / 0.001] |        643 |        217 |        10150
+  NGSolve p-version, maxh 0.25 (sparsecholesky)            0.015 s [0.010 / 0.003 / 0.002] |       1146 |        568 |        17005
+  isoparametric P2 FEM (skfem, E6)                         2.628 s [0.000 / 2.517 / 6.224] |      40146 |      40146 |       458041
+  isoparametric P3 FEM (skfem, E6)                         0.283 s [0.000 / 0.227 / 0.419] |       7363 |       7363 |       122107
+
+err_fixed 1e-08:  wall time [mesh / assembly / solve of the run reaching it] | unknowns | global unknowns | matrix nnz
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba)     3.390 s [0.000 / 2.117 / 1.711] |      24700 |      24700 |       887421
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)       0.377 s [0.000 / 0.505 / 0.110] |       1581 |       1581 |        96151
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)            54.936 s [50.130 / 1.266 / 7.917] |     804058 |     804058 |      9270995
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)             1.995 s [4.849 / 0.243 / 0.943] |      48550 |      37679 |       626937
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)             0.161 s [0.168 / 0.015 / 0.027] |      11496 |       7114 |       157445
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)             0.049 s [0.037 / 0.006 / 0.007] |       4652 |       2360 |        66376
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)             0.054 s [0.072 / 0.019 / 0.018] |       3037 |       1291 |        44671
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)             0.024 s [0.015 / 0.007 / 0.004] |       1948 |        705 |        29372
+  NGSolve P8, h = 0.5/2^level (sparsecholesky)             0.014 s [0.011 / 0.007 / 0.003] |       1613 |        504 |        24775
+  NGSolve p-version, maxh 0.5 (sparsecholesky)             0.009 s [0.004 / 0.004 / 0.001] |       1167 |        298 |        18335
+  NGSolve p-version, maxh 0.25 (sparsecholesky)            0.017 s [0.010 / 0.005 / 0.003] |       2130 |        802 |        31871
+  isoparametric P2 FEM (skfem, E6)                        81.725 s [0.000 / 40.565 / 179.204] |     873961 |     873961 |     10033140
+  isoparametric P3 FEM (skfem, E6)                         2.881 s [0.000 / 0.928 / 2.412] |      64467 |      64467 |      1087118
+
+err_fixed 1e-10:  wall time [mesh / assembly / solve of the run reaching it] | unknowns | global unknowns | matrix nnz
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) not reached (best 1.1e-10)
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)       1.850 s [0.000 / 2.444 / 0.725] |       7242 |       7242 |       453315
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)         not reached (best 1.3e-09)
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)            15.911 s [12.046 / 0.629 / 3.425] |     500130 |     388724 |      6411867
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)             0.872 s [0.688 / 0.055 / 0.147] |      60676 |      37773 |       819272
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)             0.237 s [0.189 / 0.035 / 0.045] |      20959 |      10780 |       292680
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)             0.166 s [0.361 / 0.084 / 0.147] |      10415 |       4524 |       149400
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)             0.054 s [0.049 / 0.018 / 0.015] |       5684 |       2116 |        83487
+  NGSolve P8, h = 0.5/2^level (sparsecholesky)             0.032 s [0.046 / 0.030 / 0.019] |       4449 |       1447 |        66309
+  NGSolve p-version, maxh 0.5 (sparsecholesky)             0.013 s [0.004 / 0.007 / 0.001] |       1823 |        377 |        28565
+  NGSolve p-version, maxh 0.25 (sparsecholesky)            0.021 s [0.010 / 0.008 / 0.003] |       3479 |       1047 |        52326
+  isoparametric P2 FEM (skfem, E6)                     not reached (best 2.7e-09)
+  isoparametric P3 FEM (skfem, E6)                        37.759 s [0.000 / 13.010 / 65.576] |     633830 |     633830 |     10746437
+
+== Best error within 12 GB ==
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule (numba) err nodes 2.01e-10 (fixed 1.05e-10) at n 225: 13.03 s, 118271 unknowns, peak 1.29 GB
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule (numba)   err nodes 9.41e-14 (fixed 9.47e-14) at n 193: 26.13 s, 86887 unknowns, peak 1.68 GB
+  NGSolve P2, h = 0.5/2^level (sparsecholesky)         err nodes 7.19e-10 (fixed 1.33e-09) at level 8: 331.90 s, 3343578 unknowns, peak 5.21 GB
+  NGSolve P3, h = 0.5/2^level (sparsecholesky)         err nodes 1.78e-11 (fixed 6.30e-12) at level 7: 81.87 s, 1942804 unknowns, peak 3.35 GB
+  NGSolve P4, h = 0.5/2^level (sparsecholesky)         err nodes 2.80e-13 (fixed 2.28e-13) at level 6: 17.50 s, 904057 unknowns, peak 1.45 GB
+  NGSolve P5, h = 0.5/2^level (sparsecholesky)         err nodes 1.35e-13 (fixed 6.97e-14) at level 5: 6.44 s, 372146 unknowns, peak 0.57 GB
+  NGSolve P6, h = 0.5/2^level (sparsecholesky)         err nodes 4.29e-14 (fixed 2.85e-14) at level 4: 2.72 s, 139708 unknowns, peak 0.24 GB
+  NGSolve P7, h = 0.5/2^level (sparsecholesky)         err nodes 1.58e-14 (fixed 1.24e-14) at level 4: 2.28 s, 190275 unknowns, peak 0.31 GB
+  NGSolve P8, h = 0.5/2^level (sparsecholesky)         err nodes 2.91e-14 (fixed 2.75e-14) at level 3: 0.40 s, 60877 unknowns, peak 0.15 GB
+  NGSolve p-version, maxh 0.5 (sparsecholesky)         err nodes 1.21e-13 (fixed 1.21e-13) at p 16: 0.03 s, 3353 unknowns, peak 0.09 GB
+  NGSolve p-version, maxh 0.25 (sparsecholesky)        err nodes 2.22e-14 (fixed 1.58e-14) at p 13: 0.05 s, 8035 unknowns, peak 0.09 GB
+  isoparametric P2 FEM (skfem, E6)                     err nodes 1.27e-09 (fixed 2.66e-09) at level 9: 220.06 s, 2095105 unknowns, peak 5.11 GB
+  isoparametric P3 FEM (skfem, E6)                     err nodes 2.20e-11 (fixed 2.89e-11) at level 8: 78.82 s, 1178113 unknowns, peak 4.37 GB
+
+# done in 51.1 min

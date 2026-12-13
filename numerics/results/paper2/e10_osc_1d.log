@@ -1,0 +1,262 @@
+robin           OSC r=3          n=     9: L2 3.63e-05 nodes 5.75e-05  nnz/row   3.8 factor       102  time   0.0012 s [0.0010 / 0.0001]
+robin           OSC r=3          n=    17: L2 2.26e-06 nodes 3.58e-06  nnz/row   3.9 factor       198  time   0.0015 s [0.0013 / 0.0002]
+robin           OSC r=3          n=    33: L2 1.41e-07 nodes 2.24e-07  nnz/row   3.9 factor       390  time   0.0022 s [0.0019 / 0.0002]
+robin           OSC r=3          n=    65: L2 8.83e-09 nodes 1.40e-08  nnz/row   4.0 factor       774  time   0.0033 s [0.0031 / 0.0002]
+robin           OSC r=3          n=   129: L2 5.52e-10 nodes 8.74e-10  nnz/row   4.0 factor      1542  time   0.0047 s [0.0044 / 0.0003]
+robin           OSC r=3          n=   257: L2 3.46e-11 nodes 5.40e-11  nnz/row   4.0 factor      3078  time   0.0097 s [0.0093 / 0.0004]
+robin           OSC r=3          n=   513: L2 2.18e-12 nodes 3.79e-12  nnz/row   4.0 factor      6150  time   0.0134 s [0.0127 / 0.0006]
+robin           OSC r=3          n=  1025: L2 3.05e-12 nodes 3.59e-12  nnz/row   4.0 factor     12294  time   0.0252 s [0.0240 / 0.0011]
+robin           OSC r=3          n=  2049: L2 8.28e-12 nodes 9.83e-12  nnz/row   4.0 factor     24582  time   0.0488 s [0.0464 / 0.0023]
+robin           OSC r=4          n=     9: L2 6.19e-07 nodes 1.51e-08  nnz/row   4.8 factor       174  time   0.0013 s [0.0011 / 0.0001]
+robin           OSC r=4          n=    17: L2 1.93e-08 nodes 2.38e-10  nnz/row   4.9 factor       342  time   0.0015 s [0.0014 / 0.0001]
+robin           OSC r=4          n=    33: L2 6.04e-10 nodes 3.73e-12  nnz/row   4.9 factor       678  time   0.0021 s [0.0019 / 0.0002]
+robin           OSC r=4          n=    65: L2 1.89e-11 nodes 6.73e-14  nnz/row   5.0 factor      1350  time   0.0033 s [0.0031 / 0.0002]
+robin           OSC r=4          n=   129: L2 5.90e-13 nodes 4.82e-14  nnz/row   5.0 factor      2694  time   0.0056 s [0.0052 / 0.0003]
+robin           OSC r=4          n=   257: L2 1.50e-13 nodes 2.12e-13  nnz/row   5.0 factor      5382  time   0.0134 s [0.0127 / 0.0006]
+robin           OSC r=4          n=   513: L2 7.42e-13 nodes 9.35e-13  nnz/row   5.0 factor     10758  time   0.0256 s [0.0246 / 0.0009]
+robin           OSC r=4          n=  1025: L2 5.45e-13 nodes 9.21e-13  nnz/row   5.0 factor     21510  time   0.0375 s [0.0358 / 0.0016]
+robin           OSC r=5          n=     9: L2 7.30e-09 nodes 8.02e-12  nnz/row   5.8 factor       263  time   0.0017 s [0.0015 / 0.0001]
+robin           OSC r=5          n=    17: L2 1.15e-10 nodes 3.39e-14  nnz/row   5.9 factor       519  time   0.0019 s [0.0017 / 0.0001]
+robin           OSC r=5          n=    33: L2 1.79e-12 nodes 5.77e-15  nnz/row   5.9 factor      1031  time   0.0027 s [0.0025 / 0.0002]
+robin           OSC r=5          n=    65: L2 3.32e-14 nodes 2.44e-14  nnz/row   6.0 factor      2055  time   0.0043 s [0.0040 / 0.0002]
+robin           OSC r=5          n=   129: L2 6.19e-14 nodes 7.84e-14  nnz/row   6.0 factor      4103  time   0.0080 s [0.0076 / 0.0004]
+robin           OSC r=5          n=   257: L2 5.36e-14 nodes 8.48e-14  nnz/row   6.0 factor      8199  time   0.0244 s [0.0230 / 0.0013]
+robin           SWIMLS +ODE m=4  n=     9: L2 5.39e-05 nodes 7.29e-05  nnz/row   5.3 factor       150  time   0.0050 s [0.0048 / 0.0002]
+robin           SWIMLS +ODE m=4  n=    17: L2 3.34e-06 nodes 4.54e-06  nnz/row   5.6 factor       294  time   0.0085 s [0.0083 / 0.0002]
+robin           SWIMLS +ODE m=4  n=    33: L2 2.08e-07 nodes 2.84e-07  nnz/row   5.8 factor       582  time   0.0166 s [0.0163 / 0.0003]
+robin           SWIMLS +ODE m=4  n=    65: L2 1.30e-08 nodes 1.78e-08  nnz/row   5.9 factor      1158  time   0.0340 s [0.0337 / 0.0003]
+robin           SWIMLS +ODE m=4  n=   129: L2 8.01e-10 nodes 1.08e-09  nnz/row   6.0 factor      2310  time   0.0629 s [0.0624 / 0.0005]
+robin           SWIMLS +ODE m=4  n=   257: L2 8.94e-11 nodes 1.43e-10  nnz/row   6.0 factor      4612  time   0.1783 s [0.1773 / 0.0009]
+robin           SWIMLS +ODE m=4  n=   513: L2 2.36e-10 nodes 2.57e-10  nnz/row   6.0 factor      9220  time   0.2633 s [0.2623 / 0.0009]
+robin           SWIMLS +ODE m=4  n=  1025: L2 3.26e-10 nodes 3.61e-10  nnz/row   6.0 factor     18436  time   0.5687 s [0.5669 / 0.0018]
+robin           SWIMLS +ODE m=6  n=     9: L2 1.67e-06 nodes 2.30e-06  nnz/row   6.9 factor       178  time   0.0060 s [0.0058 / 0.0002]
+robin           SWIMLS +ODE m=6  n=    17: L2 3.14e-08 nodes 4.28e-08  nnz/row   7.4 factor       338  time   0.0112 s [0.0109 / 0.0002]
+robin           SWIMLS +ODE m=6  n=    33: L2 5.33e-10 nodes 7.23e-10  nnz/row   7.7 factor       658  time   0.0218 s [0.0215 / 0.0003]
+robin           SWIMLS +ODE m=6  n=    65: L2 8.33e-12 nodes 1.13e-11  nnz/row   7.8 factor      1298  time   0.0405 s [0.0402 / 0.0003]
+robin           SWIMLS +ODE m=6  n=   129: L2 1.59e-12 nodes 1.83e-12  nnz/row   7.9 factor      2578  time   0.0709 s [0.0705 / 0.0004]
+robin           SWIMLS +ODE m=6  n=   257: L2 5.76e-12 nodes 6.37e-12  nnz/row   8.0 factor      5138  time   0.1850 s [0.1844 / 0.0006]
+robin           SWIMLS +ODE m=6  n=   513: L2 8.44e-12 nodes 9.36e-12  nnz/row   8.0 factor     10258  time   0.2717 s [0.2707 / 0.0009]
+robin           SWIMLS y,y' m=4  n=     9: L2 1.77e-04 nodes 3.13e-04  nnz/row   6.9 factor       178  time   0.0049 s [0.0047 / 0.0002]
+robin           SWIMLS y,y' m=4  n=    17: L2 9.75e-06 nodes 1.79e-05  nnz/row   7.4 factor       338  time   0.0087 s [0.0084 / 0.0003]
+robin           SWIMLS y,y' m=4  n=    33: L2 5.48e-07 nodes 1.02e-06  nnz/row   7.7 factor       658  time   0.0166 s [0.0164 / 0.0002]
+robin           SWIMLS y,y' m=4  n=    65: L2 3.20e-08 nodes 6.02e-08  nnz/row   7.8 factor      1298  time   0.0301 s [0.0298 / 0.0003]
+robin           SWIMLS y,y' m=4  n=   129: L2 1.93e-09 nodes 3.64e-09  nnz/row   7.9 factor      2578  time   0.1069 s [0.1063 / 0.0006]
+robin           SWIMLS y,y' m=4  n=   257: L2 1.26e-10 nodes 2.28e-10  nnz/row   8.0 factor      5138  time   0.1846 s [0.1840 / 0.0005]
+robin           SWIMLS y,y' m=4  n=   513: L2 1.41e-10 nodes 1.58e-10  nnz/row   8.0 factor     10258  time   0.2320 s [0.2309 / 0.0010]
+robin           SWIMLS y,y' m=4  n=  1025: L2 2.57e-10 nodes 3.46e-10  nnz/row   8.0 factor     20498  time   0.5104 s [0.5085 / 0.0018]
+robin           SWIMLS y,y' m=6  n=     9: L2 1.23e-05 nodes 1.70e-05  nnz/row   9.6 factor       248  time   0.0048 s [0.0046 / 0.0002]
+robin           SWIMLS y,y' m=6  n=    17: L2 2.28e-07 nodes 3.27e-07  nnz/row  10.7 factor       472  time   0.0085 s [0.0083 / 0.0002]
+robin           SWIMLS y,y' m=6  n=    33: L2 3.56e-09 nodes 5.27e-09  nnz/row  11.3 factor       920  time   0.0167 s [0.0164 / 0.0003]
+robin           SWIMLS y,y' m=6  n=    65: L2 5.61e-11 nodes 8.37e-11  nnz/row  11.7 factor      1816  time   0.0317 s [0.0313 / 0.0003]
+robin           SWIMLS y,y' m=6  n=   129: L2 1.94e-11 nodes 2.19e-11  nnz/row  11.8 factor      3608  time   0.0613 s [0.0609 / 0.0004]
+robin           SWIMLS y,y' m=6  n=   257: L2 1.05e-10 nodes 1.17e-10  nnz/row  11.9 factor      7192  time   0.1216 s [0.1207 / 0.0009]
+robin           SWIMLS y,y' m=6  n=   513: L2 4.23e-10 nodes 4.70e-10  nnz/row  12.0 factor     14360  time   0.2389 s [0.2377 / 0.0012]
+layer eps=1e-3  OSC r=3          n=     9: L2 1.79e-02 nodes 1.01e-02  nnz/row   3.7 factor       102  time   0.0010 s [0.0009 / 0.0001]
+layer eps=1e-3  OSC r=3          n=    17: L2 2.68e-03 nodes 1.26e-03  nnz/row   3.8 factor       198  time   0.0012 s [0.0011 / 0.0001]
+layer eps=1e-3  OSC r=3          n=    33: L2 2.34e-04 nodes 8.75e-05  nnz/row   3.9 factor       390  time   0.0015 s [0.0013 / 0.0001]
+layer eps=1e-3  OSC r=3          n=    65: L2 1.61e-05 nodes 5.18e-06  nnz/row   4.0 factor       774  time   0.0023 s [0.0021 / 0.0002]
+layer eps=1e-3  OSC r=3          n=   129: L2 1.03e-06 nodes 3.19e-07  nnz/row   4.0 factor      1542  time   0.0036 s [0.0033 / 0.0002]
+layer eps=1e-3  OSC r=3          n=   257: L2 6.48e-08 nodes 1.99e-08  nnz/row   4.0 factor      3078  time   0.0062 s [0.0058 / 0.0003]
+layer eps=1e-3  OSC r=3          n=   513: L2 4.06e-09 nodes 1.24e-09  nnz/row   4.0 factor      6150  time   0.0120 s [0.0113 / 0.0006]
+layer eps=1e-3  OSC r=3          n=  1025: L2 2.54e-10 nodes 7.75e-11  nnz/row   4.0 factor     12294  time   0.0311 s [0.0288 / 0.0021]
+layer eps=1e-3  OSC r=3          n=  2049: L2 1.59e-11 nodes 4.86e-12  nnz/row   4.0 factor     24582  time   0.0437 s [0.0414 / 0.0021]
+layer eps=1e-3  OSC r=3          n=  4097: L2 9.80e-13 nodes 5.54e-13  nnz/row   4.0 factor     49158  time   0.0895 s [0.0844 / 0.0048]
+layer eps=1e-3  OSC r=3          n=  8193: L2 4.89e-13 nodes 1.11e-12  nnz/row   4.0 factor     98310  time   0.2611 s [0.2457 / 0.0150]
+layer eps=1e-3  OSC r=3          n= 16385: L2 1.65e-12 nodes 4.54e-12  nnz/row   4.0 factor    196614  time   0.3512 s [0.3339 / 0.0167]
+layer eps=1e-3  OSC r=4          n=     9: L2 3.57e-03 nodes 6.77e-04  nnz/row   4.7 factor       154  time   0.0013 s [0.0011 / 0.0001]
+layer eps=1e-3  OSC r=4          n=    17: L2 2.07e-04 nodes 2.42e-05  nnz/row   4.8 factor       298  time   0.0015 s [0.0013 / 0.0001]
+layer eps=1e-3  OSC r=4          n=    33: L2 7.84e-06 nodes 4.45e-07  nnz/row   4.9 factor       679  time   0.0020 s [0.0018 / 0.0001]
+layer eps=1e-3  OSC r=4          n=    65: L2 2.58e-07 nodes 6.72e-09  nnz/row   5.0 factor      1351  time   0.0031 s [0.0028 / 0.0002]
+layer eps=1e-3  OSC r=4          n=   129: L2 8.16e-09 nodes 1.04e-10  nnz/row   5.0 factor      2695  time   0.0049 s [0.0046 / 0.0003]
+layer eps=1e-3  OSC r=4          n=   257: L2 2.56e-10 nodes 1.62e-12  nnz/row   5.0 factor      5383  time   0.0092 s [0.0086 / 0.0005]
+layer eps=1e-3  OSC r=4          n=   513: L2 8.00e-12 nodes 3.46e-14  nnz/row   5.0 factor     10759  time   0.0174 s [0.0164 / 0.0009]
+layer eps=1e-3  OSC r=4          n=  1025: L2 2.51e-13 nodes 4.67e-14  nnz/row   5.0 factor     21511  time   0.0343 s [0.0326 / 0.0015]
+layer eps=1e-3  OSC r=4          n=  2049: L2 9.09e-14 nodes 2.22e-13  nnz/row   5.0 factor     43015  time   0.0653 s [0.0620 / 0.0031]
+layer eps=1e-3  OSC r=4          n=  4097: L2 5.20e-13 nodes 1.51e-12  nnz/row   5.0 factor     86023  time   0.1368 s [0.1294 / 0.0071]
+layer eps=1e-3  OSC r=4          n=  8193: L2 5.63e-13 nodes 2.03e-12  nnz/row   5.0 factor    172039  time   0.2606 s [0.2477 / 0.0125]
+layer eps=1e-3  OSC r=5          n=     9: L2 5.02e-04 nodes 2.92e-05  nnz/row   5.7 factor       236  time   0.0015 s [0.0014 / 0.0001]
+layer eps=1e-3  OSC r=5          n=    17: L2 1.39e-05 nodes 2.87e-07  nnz/row   5.8 factor       460  time   0.0017 s [0.0015 / 0.0001]
+layer eps=1e-3  OSC r=5          n=    33: L2 2.64e-07 nodes 1.36e-09  nnz/row   5.9 factor      1032  time   0.0025 s [0.0023 / 0.0002]
+layer eps=1e-3  OSC r=5          n=    65: L2 4.36e-09 nodes 5.19e-12  nnz/row   6.0 factor      2056  time   0.0039 s [0.0037 / 0.0002]
+layer eps=1e-3  OSC r=5          n=   129: L2 6.91e-11 nodes 2.05e-14  nnz/row   6.0 factor      4104  time   0.0070 s [0.0065 / 0.0003]
+layer eps=1e-3  OSC r=5          n=   257: L2 1.08e-12 nodes 4.00e-15  nnz/row   6.0 factor      8200  time   0.0126 s [0.0119 / 0.0006]
+layer eps=1e-3  OSC r=5          n=   513: L2 1.76e-14 nodes 1.29e-14  nnz/row   6.0 factor     16392  time   0.0237 s [0.0225 / 0.0011]
+layer eps=1e-3  OSC r=5          n=  1025: L2 1.02e-14 nodes 2.86e-14  nnz/row   6.0 factor     32776  time   0.0767 s [0.0727 / 0.0038]
+layer eps=1e-3  OSC r=5          n=  2049: L2 6.67e-14 nodes 1.62e-13  nnz/row   6.0 factor     65544  time   0.0901 s [0.0857 / 0.0042]
+layer eps=1e-3  SWIMLS +ODE m=4  n=     9: L2 2.77e-02 nodes 1.43e-02  nnz/row   5.2 factor       124  time   0.0051 s [0.0050 / 0.0002]
+layer eps=1e-3  SWIMLS +ODE m=4  n=    17: L2 2.56e-03 nodes 4.27e-03  nnz/row   5.6 factor       236  time   0.0138 s [0.0135 / 0.0003]
+layer eps=1e-3  SWIMLS +ODE m=4  n=    33: L2 1.62e-04 nodes 4.15e-04  nnz/row   5.8 factor       462  time   0.0175 s [0.0172 / 0.0003]
+layer eps=1e-3  SWIMLS +ODE m=4  n=    65: L2 9.66e-06 nodes 2.71e-05  nnz/row   5.9 factor       916  time   0.0418 s [0.0415 / 0.0003]
+layer eps=1e-3  SWIMLS +ODE m=4  n=   129: L2 5.93e-07 nodes 1.72e-06  nnz/row   5.9 factor      1826  time   0.0913 s [0.0909 / 0.0004]
+layer eps=1e-3  SWIMLS +ODE m=4  n=   257: L2 3.68e-08 nodes 1.08e-07  nnz/row   6.0 factor      3652  time   0.1225 s [0.1219 / 0.0005]
+layer eps=1e-3  SWIMLS +ODE m=4  n=   513: L2 2.30e-09 nodes 6.72e-09  nnz/row   6.0 factor      7314  time   0.2489 s [0.2481 / 0.0008]
+layer eps=1e-3  SWIMLS +ODE m=4  n=  1025: L2 1.43e-10 nodes 4.21e-10  nnz/row   6.0 factor     14660  time   0.5351 s [0.5337 / 0.0013]
+layer eps=1e-3  SWIMLS +ODE m=4  n=  2049: L2 8.03e-12 nodes 2.80e-11  nnz/row   6.0 factor     29400  time   1.0699 s [1.0659 / 0.0039]
+layer eps=1e-3  SWIMLS +ODE m=4  n=  4097: L2 2.71e-11 nodes 5.33e-11  nnz/row   6.0 factor     58970  time   1.9608 s [1.9559 / 0.0046]
+layer eps=1e-3  SWIMLS +ODE m=4  n=  8193: L2 1.07e-10 nodes 2.60e-10  nnz/row   6.0 factor    118286  time   4.8173 s [4.8043 / 0.0127]
+layer eps=1e-3  SWIMLS +ODE m=6  n=     9: L2 1.08e-02 nodes 7.71e-03  nnz/row   6.8 factor       176  time   0.0058 s [0.0055 / 0.0002]
+layer eps=1e-3  SWIMLS +ODE m=6  n=    17: L2 5.97e-04 nodes 1.33e-03  nnz/row   7.4 factor       338  time   0.0099 s [0.0097 / 0.0002]
+layer eps=1e-3  SWIMLS +ODE m=6  n=    33: L2 1.63e-05 nodes 6.09e-05  nnz/row   7.7 factor       658  time   0.0191 s [0.0189 / 0.0002]
+layer eps=1e-3  SWIMLS +ODE m=6  n=    65: L2 2.65e-07 nodes 1.21e-06  nnz/row   7.8 factor      1298  time   0.0540 s [0.0535 / 0.0005]
+layer eps=1e-3  SWIMLS +ODE m=6  n=   129: L2 4.25e-09 nodes 1.52e-08  nnz/row   7.9 factor      2578  time   0.1051 s [0.1045 / 0.0006]
+layer eps=1e-3  SWIMLS +ODE m=6  n=   257: L2 7.87e-11 nodes 2.26e-10  nnz/row   8.0 factor      5138  time   0.1278 s [0.1272 / 0.0005]
+layer eps=1e-3  SWIMLS +ODE m=6  n=   513: L2 1.40e-12 nodes 4.12e-12  nnz/row   8.0 factor     10258  time   0.2572 s [0.2563 / 0.0009]
+layer eps=1e-3  SWIMLS +ODE m=6  n=  1025: L2 5.56e-13 nodes 9.18e-13  nnz/row   8.0 factor     20498  time   0.5705 s [0.5688 / 0.0016]
+layer eps=1e-3  SWIMLS +ODE m=6  n=  2049: L2 2.53e-12 nodes 4.54e-12  nnz/row   8.0 factor     40978  time   1.2446 s [1.2406 / 0.0039]
+layer eps=1e-3  SWIMLS +ODE m=6  n=  4097: L2 7.06e-12 nodes 1.57e-11  nnz/row   8.0 factor     81938  time   2.3610 s [2.3543 / 0.0066]
+layer eps=1e-3  SWIMLS y,y' m=4  n=     9: L2 1.41e-02 nodes 1.24e-02  nnz/row   6.8 factor       178  time   0.0045 s [0.0043 / 0.0002]
+layer eps=1e-3  SWIMLS y,y' m=4  n=    17: L2 2.50e-03 nodes 5.84e-03  nnz/row   7.4 factor       338  time   0.0084 s [0.0082 / 0.0002]
+layer eps=1e-3  SWIMLS y,y' m=4  n=    33: L2 2.31e-04 nodes 8.93e-04  nnz/row   7.7 factor       658  time   0.0207 s [0.0202 / 0.0004]
+layer eps=1e-3  SWIMLS y,y' m=4  n=    65: L2 1.27e-05 nodes 6.73e-05  nnz/row   7.8 factor      1298  time   0.0429 s [0.0425 / 0.0003]
+layer eps=1e-3  SWIMLS y,y' m=4  n=   129: L2 5.94e-07 nodes 3.35e-06  nnz/row   7.9 factor      2578  time   0.0575 s [0.0571 / 0.0004]
+layer eps=1e-3  SWIMLS y,y' m=4  n=   257: L2 3.77e-08 nodes 1.33e-07  nnz/row   8.0 factor      5138  time   0.1472 s [0.1461 / 0.0010]
+layer eps=1e-3  SWIMLS y,y' m=4  n=   513: L2 2.75e-09 nodes 8.00e-09  nnz/row   8.0 factor     10258  time   0.2338 s [0.2329 / 0.0009]
+layer eps=1e-3  SWIMLS y,y' m=4  n=  1025: L2 1.91e-10 nodes 5.60e-10  nnz/row   8.0 factor     20498  time   0.6117 s [0.6099 / 0.0017]
+layer eps=1e-3  SWIMLS y,y' m=4  n=  2049: L2 1.16e-11 nodes 3.62e-11  nnz/row   8.0 factor     40978  time   0.9113 s [0.9084 / 0.0028]
+layer eps=1e-3  SWIMLS y,y' m=4  n=  4097: L2 2.64e-11 nodes 5.40e-11  nnz/row   8.0 factor     81938  time   2.2543 s [2.2450 / 0.0090]
+layer eps=1e-3  SWIMLS y,y' m=4  n=  8193: L2 6.79e-11 nodes 2.24e-10  nnz/row   8.0 factor    163858  time   4.4014 s [4.3896 / 0.0116]
+layer eps=1e-3  SWIMLS y,y' m=6  n=     9: L2 4.83e-03 nodes 1.92e-03  nnz/row   9.4 factor       241  time   0.0069 s [0.0065 / 0.0003]
+layer eps=1e-3  SWIMLS y,y' m=6  n=    17: L2 3.50e-04 nodes 7.33e-04  nnz/row  10.6 factor       472  time   0.0099 s [0.0096 / 0.0003]
+layer eps=1e-3  SWIMLS y,y' m=6  n=    33: L2 1.73e-05 nodes 7.10e-05  nnz/row  11.3 factor       920  time   0.0165 s [0.0161 / 0.0003]
+layer eps=1e-3  SWIMLS y,y' m=6  n=    65: L2 5.25e-07 nodes 2.60e-06  nnz/row  11.6 factor      1816  time   0.0414 s [0.0410 / 0.0003]
+layer eps=1e-3  SWIMLS y,y' m=6  n=   129: L2 8.36e-09 nodes 4.90e-08  nnz/row  11.8 factor      3608  time   0.0799 s [0.0794 / 0.0004]
+layer eps=1e-3  SWIMLS y,y' m=6  n=   257: L2 8.90e-11 nodes 6.13e-10  nnz/row  11.9 factor      7192  time   0.1209 s [0.1202 / 0.0007]
+layer eps=1e-3  SWIMLS y,y' m=6  n=   513: L2 1.15e-12 nodes 6.04e-12  nnz/row  12.0 factor     14360  time   0.2854 s [0.2842 / 0.0012]
+layer eps=1e-3  SWIMLS y,y' m=6  n=  1025: L2 1.82e-12 nodes 4.97e-12  nnz/row  12.0 factor     28696  time   0.6019 s [0.6000 / 0.0018]
+layer eps=1e-3  SWIMLS y,y' m=6  n=  2049: L2 3.75e-12 nodes 6.37e-12  nnz/row  12.0 factor     57368  time   1.2754 s [1.2718 / 0.0035]
+
+== robin, err_L2: time [assembly / solve of the run reaching it], unknowns, nonzeros per row, factor nonzeros ==
+  err_L2 1e-06:
+    OSC r=3             0.0017 s [0.0019 / 0.0002]  unknowns       41  nnz/row   3.9  factor       242
+    OSC r=4             0.0013 s [0.0011 / 0.0001]  unknowns       26  nnz/row   4.8  factor       174
+    OSC r=5             0.0017 s [0.0015 / 0.0001]  unknowns       34  nnz/row   5.8  factor       263
+    SWIMLS +ODE m=4     0.0114 s [0.0163 / 0.0003]  unknowns       45  nnz/row   5.8  factor       396
+    SWIMLS +ODE m=6     0.0065 s [0.0109 / 0.0002]  unknowns       20  nnz/row   7.4  factor       193
+    SWIMLS y,y' m=4     0.0145 s [0.0164 / 0.0002]  unknowns       57  nnz/row   7.7  factor       572
+    SWIMLS y,y' m=6     0.0069 s [0.0083 / 0.0002]  unknowns       27  nnz/row  10.7  factor       372
+  err_L2 1e-08:
+    OSC r=3             0.0033 s [0.0031 / 0.0002]  unknowns      126  nnz/row   4.0  factor       751
+    OSC r=4             0.0016 s [0.0019 / 0.0002]  unknowns       57  nnz/row   4.9  factor       390
+    OSC r=5             0.0017 s [0.0015 / 0.0001]  unknowns       34  nnz/row   5.8  factor       263
+    SWIMLS +ODE m=4     0.0360 s [0.0624 / 0.0005]  unknowns      139  nnz/row   6.0  factor      1236
+    SWIMLS +ODE m=6     0.0135 s [0.0215 / 0.0003]  unknowns       41  nnz/row   7.7  factor       407
+    SWIMLS y,y' m=4     0.0509 s [0.1063 / 0.0006]  unknowns      173  nnz/row   7.9  factor      1725
+    SWIMLS y,y' m=6     0.0141 s [0.0164 / 0.0003]  unknowns       56  nnz/row  11.3  factor       780
+  err_L2 1e-10:
+    OSC r=3             0.0074 s [0.0093 / 0.0004]  unknowns      395  nnz/row   4.0  factor      2362
+    OSC r=4             0.0027 s [0.0031 / 0.0002]  unknowns      140  nnz/row   5.0  factor       969
+    OSC r=5             0.0019 s [0.0025 / 0.0002]  unknowns       67  nnz/row   5.9  factor       531
+    SWIMLS +ODE m=4     0.1691 s [0.1773 / 0.0009]  unknowns      496  nnz/row   6.0  factor      4452
+    SWIMLS +ODE m=6     0.0280 s [0.0402 / 0.0003]  unknowns       87  nnz/row   7.8  factor       865
+    SWIMLS y,y' m=4  not reached (best 1.3e-10)
+    SWIMLS y,y' m=6     0.0290 s [0.0313 / 0.0003]  unknowns      118  nnz/row  11.7  factor      1652
+  best err_L2 (n, time):
+    OSC r=3          2.18e-12 (n = 513, 0.013 s)
+    OSC r=4          1.50e-13 (n = 257, 0.013 s)
+    OSC r=5          3.32e-14 (n = 65, 0.004 s)
+    SWIMLS +ODE m=4  8.94e-11 (n = 257, 0.178 s)
+    SWIMLS +ODE m=6  1.59e-12 (n = 129, 0.071 s)
+    SWIMLS y,y' m=4  1.26e-10 (n = 257, 0.185 s)
+    SWIMLS y,y' m=6  1.94e-11 (n = 129, 0.061 s)
+
+== robin, err_nodes: time [assembly / solve of the run reaching it], unknowns, nonzeros per row, factor nonzeros ==
+  err_nodes 1e-06:
+    OSC r=3             0.0018 s [0.0019 / 0.0002]  unknowns       46  nnz/row   3.9  factor       270
+    OSC r=4             0.0013 s [0.0011 / 0.0001]  unknowns       26  nnz/row   4.8  factor       174
+    OSC r=5             0.0017 s [0.0015 / 0.0001]  unknowns       34  nnz/row   5.8  factor       263
+    SWIMLS +ODE m=4     0.0123 s [0.0163 / 0.0003]  unknowns       49  nnz/row   5.8  factor       427
+    SWIMLS +ODE m=6     0.0068 s [0.0109 / 0.0002]  unknowns       21  nnz/row   7.4  factor       203
+    SWIMLS y,y' m=4     0.0167 s [0.0298 / 0.0003]  unknowns       66  nnz/row   7.8  factor       662
+    SWIMLS y,y' m=6     0.0072 s [0.0083 / 0.0002]  unknowns       28  nnz/row  10.7  factor       393
+  err_nodes 1e-08:
+    OSC r=3             0.0035 s [0.0044 / 0.0003]  unknowns      141  nnz/row   4.0  factor       841
+    OSC r=4             0.0013 s [0.0014 / 0.0001]  unknowns       28  nnz/row   4.9  factor       186
+    OSC r=5             0.0017 s [0.0015 / 0.0001]  unknowns       34  nnz/row   5.8  factor       263
+    SWIMLS +ODE m=4     0.0386 s [0.0624 / 0.0005]  unknowns      150  nnz/row   6.0  factor      1334
+    SWIMLS +ODE m=6     0.0142 s [0.0215 / 0.0003]  unknowns       43  nnz/row   7.7  factor       429
+    SWIMLS y,y' m=4     0.0677 s [0.1063 / 0.0006]  unknowns      202  nnz/row   7.9  factor      2014
+    SWIMLS y,y' m=6     0.0150 s [0.0164 / 0.0003]  unknowns       60  nnz/row  11.3  factor       830
+  err_nodes 1e-10:
+    OSC r=3             0.0083 s [0.0093 / 0.0004]  unknowns      441  nnz/row   4.0  factor      2641
+    OSC r=4             0.0017 s [0.0019 / 0.0002]  unknowns       58  nnz/row   4.9  factor       394
+    OSC r=5             0.0017 s [0.0015 / 0.0001]  unknowns       34  nnz/row   5.8  factor       263
+    SWIMLS +ODE m=4  not reached (best 1.4e-10)
+    SWIMLS +ODE m=6     0.0293 s [0.0402 / 0.0003]  unknowns       91  nnz/row   7.8  factor       909
+    SWIMLS y,y' m=4  not reached (best 1.6e-10)
+    SWIMLS y,y' m=6     0.0308 s [0.0313 / 0.0003]  unknowns      126  nnz/row  11.7  factor      1764
+  best err_nodes (n, time):
+    OSC r=3          3.59e-12 (n = 1025, 0.025 s)
+    OSC r=4          4.82e-14 (n = 129, 0.006 s)
+    OSC r=5          5.77e-15 (n = 33, 0.003 s)
+    SWIMLS +ODE m=4  1.43e-10 (n = 257, 0.178 s)
+    SWIMLS +ODE m=6  1.83e-12 (n = 129, 0.071 s)
+    SWIMLS y,y' m=4  1.58e-10 (n = 513, 0.232 s)
+    SWIMLS y,y' m=6  2.19e-11 (n = 129, 0.061 s)
+
+== layer eps=1e-3, err_L2: time [assembly / solve of the run reaching it], unknowns, nonzeros per row, factor nonzeros ==
+  err_L2 1e-06:
+    OSC r=3             0.0036 s [0.0058 / 0.0003]  unknowns      260  nnz/row   4.0  factor      1554
+    OSC r=4             0.0026 s [0.0028 / 0.0002]  unknowns      148  nnz/row   5.0  factor      1028
+    OSC r=5             0.0022 s [0.0023 / 0.0002]  unknowns      103  nnz/row   5.9  factor       786
+    SWIMLS +ODE m=4     0.0789 s [0.0909 / 0.0004]  unknowns      227  nnz/row   5.9  factor      1605
+    SWIMLS +ODE m=6     0.0387 s [0.0535 / 0.0005]  unknowns      104  nnz/row   7.8  factor      1043
+    SWIMLS y,y' m=4     0.0547 s [0.0571 / 0.0004]  unknowns      230  nnz/row   7.9  factor      2293
+    SWIMLS y,y' m=6     0.0349 s [0.0410 / 0.0003]  unknowns      115  nnz/row  11.6  factor      1602
+  err_L2 1e-08:
+    OSC r=3             0.0097 s [0.0113 / 0.0006]  unknowns      819  nnz/row   4.0  factor      4909
+    OSC r=4             0.0048 s [0.0046 / 0.0003]  unknowns      371  nnz/row   5.0  factor      2587
+    OSC r=5             0.0036 s [0.0037 / 0.0002]  unknowns      225  nnz/row   6.0  factor      1788
+    SWIMLS +ODE m=4     0.1710 s [0.2481 / 0.0008]  unknowns      711  nnz/row   6.0  factor      5062
+    SWIMLS +ODE m=6     0.0916 s [0.1045 / 0.0006]  unknowns      224  nnz/row   7.9  factor      2237
+    SWIMLS y,y' m=4     0.1861 s [0.2329 / 0.0009]  unknowns      730  nnz/row   8.0  factor      7296
+    SWIMLS y,y' m=6     0.0776 s [0.0794 / 0.0004]  unknowns      250  nnz/row  11.8  factor      3502
+  err_L2 1e-10:
+    OSC r=3             0.0348 s [0.0414 / 0.0021]  unknowns     2587  nnz/row   4.0  factor     15514
+    OSC r=4             0.0109 s [0.0164 / 0.0009]  unknowns      929  nnz/row   5.0  factor      6494
+    OSC r=5             0.0066 s [0.0065 / 0.0003]  unknowns      483  nnz/row   6.0  factor      3859
+    SWIMLS +ODE m=4     0.5829 s [1.0659 / 0.0039]  unknowns     2233  nnz/row   6.0  factor     15975
+    SWIMLS +ODE m=6     0.1263 s [0.1272 / 0.0005]  unknowns      493  nnz/row   8.0  factor      4930
+    SWIMLS y,y' m=4     0.6709 s [0.9084 / 0.0028]  unknowns     2407  nnz/row   8.0  factor     24064
+    SWIMLS y,y' m=6     0.1196 s [0.1202 / 0.0007]  unknowns      505  nnz/row  11.9  factor      7066
+  best err_L2 (n, time):
+    OSC r=3          4.89e-13 (n = 8193, 0.261 s)
+    OSC r=4          9.09e-14 (n = 2049, 0.065 s)
+    OSC r=5          1.02e-14 (n = 1025, 0.077 s)
+    SWIMLS +ODE m=4  8.03e-12 (n = 2049, 1.070 s)
+    SWIMLS +ODE m=6  5.56e-13 (n = 1025, 0.571 s)
+    SWIMLS y,y' m=4  1.16e-11 (n = 2049, 0.911 s)
+    SWIMLS y,y' m=6  1.15e-12 (n = 513, 0.285 s)
+
+== layer eps=1e-3, err_nodes: time [assembly / solve of the run reaching it], unknowns, nonzeros per row, factor nonzeros ==
+  err_nodes 1e-06:
+    OSC r=3             0.0030 s [0.0033 / 0.0002]  unknowns      195  nnz/row   4.0  factor      1162
+    OSC r=4             0.0019 s [0.0018 / 0.0001]  unknowns       86  nnz/row   4.9  factor       575
+    OSC r=5             0.0017 s [0.0015 / 0.0001]  unknowns       55  nnz/row   5.8  factor       384
+    SWIMLS +ODE m=4     0.0967 s [0.1219 / 0.0005]  unknowns      295  nnz/row   6.0  factor      2090
+    SWIMLS +ODE m=6     0.0556 s [0.1045 / 0.0006]  unknowns      134  nnz/row   7.9  factor      1338
+    SWIMLS y,y' m=4     0.0818 s [0.1461 / 0.0010]  unknowns      334  nnz/row   8.0  factor      3338
+    SWIMLS y,y' m=6     0.0485 s [0.0794 / 0.0004]  unknowns      153  nnz/row  11.8  factor      2143
+  err_nodes 1e-08:
+    OSC r=3             0.0073 s [0.0113 / 0.0006]  unknowns      610  nnz/row   4.0  factor      3653
+    OSC r=4             0.0030 s [0.0028 / 0.0002]  unknowns      182  nnz/row   5.0  factor      1266
+    OSC r=5             0.0022 s [0.0023 / 0.0002]  unknowns      101  nnz/row   5.9  factor       764
+    SWIMLS +ODE m=4     0.2249 s [0.2481 / 0.0008]  unknowns      929  nnz/row   6.0  factor      6621
+    SWIMLS +ODE m=6     0.1072 s [0.1272 / 0.0005]  unknowns      276  nnz/row   8.0  factor      2762
+    SWIMLS y,y' m=4     0.2254 s [0.2329 / 0.0009]  unknowns      971  nnz/row   8.0  factor      9711
+    SWIMLS y,y' m=6     0.0928 s [0.1202 / 0.0007]  unknowns      331  nnz/row  11.9  factor      4634
+  err_nodes 1e-10:
+    OSC r=3             0.0285 s [0.0288 / 0.0021]  unknowns     1924  nnz/row   4.0  factor     11537
+    OSC r=4             0.0049 s [0.0086 / 0.0005]  unknowns      389  nnz/row   5.0  factor      2713
+    OSC r=5             0.0031 s [0.0037 / 0.0002]  unknowns      179  nnz/row   6.0  factor      1426
+    SWIMLS +ODE m=4     0.7728 s [1.0659 / 0.0039]  unknowns     2960  nnz/row   6.0  factor     21206
+    SWIMLS +ODE m=6     0.1473 s [0.2563 / 0.0009]  unknowns      592  nnz/row   8.0  factor      5914
+    SWIMLS y,y' m=4     0.7860 s [0.9084 / 0.0028]  unknowns     3169  nnz/row   8.0  factor     31691
+    SWIMLS y,y' m=6     0.1693 s [0.2842 / 0.0012]  unknowns      674  nnz/row  12.0  factor      9435
+  best err_nodes (n, time):
+    OSC r=3          5.54e-13 (n = 4097, 0.090 s)
+    OSC r=4          3.46e-14 (n = 513, 0.017 s)
+    OSC r=5          4.00e-15 (n = 257, 0.013 s)
+    SWIMLS +ODE m=4  2.80e-11 (n = 2049, 1.070 s)
+    SWIMLS +ODE m=6  9.18e-13 (n = 1025, 0.571 s)
+    SWIMLS y,y' m=4  3.62e-11 (n = 2049, 0.911 s)
+    SWIMLS y,y' m=6  4.97e-12 (n = 1025, 0.602 s)

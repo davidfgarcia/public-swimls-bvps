@@ -1,0 +1,36 @@
+Galerkin square, + PDE m=6 tensor, no rule 3.0h      size    9: err 6.894e-06  unknowns    161  nnz/row  147.3  factor    0.03M  assembly     4.86 s  solve    0.00 s  total     4.86 s  peak 0.10 GB
+Galerkin square, + PDE m=6 tensor, no rule 3.0h      size   13: err 2.036e-07  unknowns    341  nnz/row  208.5  factor    0.11M  assembly    20.35 s  solve    0.01 s  total    20.37 s  peak 0.22 GB
+Galerkin square, + PDE m=6 tensor, no rule 3.0h      size   17: err 1.892e-07  unknowns    606  nnz/row  246.2  factor    0.29M  assembly    21.81 s  solve    0.02 s  total    21.84 s  peak 0.23 GB
+Galerkin square, + PDE m=6 tensor, no rule 3.0h      size   25: err 4.732e-09  unknowns   1363  nnz/row  284.3  factor    0.97M  assembly    87.53 s  solve    0.10 s  total    87.73 s  peak 0.73 GB
+Galerkin square, + PDE m=6 tensor, no rule 3.0h      size   33: err 1.564e-09  unknowns   2432  nnz/row  304.3  factor    2.20M  assembly    95.58 s  solve    0.38 s  total    96.10 s  peak 0.78 GB
+Galerkin square, + PDE m=6 tensor, no rule 3.0h      size   49: err 2.799e-11  unknowns   5422  nnz/row  323.6  factor    7.30M  assembly   378.07 s  solve    1.53 s  total   380.26 s  peak 2.77 GB
+Galerkin square, + PDE m=6 tensor, no rule 3.0h      size 73: skipped (predicted memory or time over the limit)
+Galerkin square, + PDE m=6 tensor, rule 2.25h        size    9: err 1.310e-05  unknowns    161  nnz/row  161.0  factor    0.03M  assembly     4.46 s  solve    0.00 s  total     4.46 s  peak 0.09 GB
+Galerkin square, + PDE m=6 tensor, rule 2.25h        size   13: err 7.855e-07  unknowns    341  nnz/row  331.4  factor    0.12M  assembly    20.82 s  solve    0.01 s  total    20.85 s  peak 0.16 GB
+Galerkin square, + PDE m=6 tensor, rule 2.25h        size   17: err 4.130e-07  unknowns    606  nnz/row  529.3  factor    0.35M  assembly    18.66 s  solve    0.03 s  total    18.71 s  peak 0.17 GB
+Galerkin square, + PDE m=6 tensor, rule 2.25h        size   25: err 6.985e-09  unknowns   1363  nnz/row 1215.0  factor    1.79M  assembly    83.13 s  solve    0.27 s  total    83.52 s  peak 0.50 GB
+Galerkin square, + PDE m=6 tensor, rule 2.25h        size   33: err 5.501e-09  unknowns   2432  nnz/row 1306.1  factor    4.98M  assembly    80.87 s  solve    0.87 s  total    81.86 s  peak 0.56 GB
+Galerkin square, + PDE m=6 tensor, rule 2.25h        size   49: err 1.180e-10  unknowns   5422  nnz/row 1981.1  factor   18.98M  assembly   349.35 s  solve    4.93 s  total   354.84 s  peak 1.78 GB
+Galerkin square, + PDE m=6 tensor, rule 2.25h        size 73: skipped (predicted memory or time over the limit)
+
+== Disk: work to reach a target error (log-log interpolation between runs) ==
+
+error 1e-06:   wall time [assembly / solve of the run reaching it] | unknowns | nnz per row | factor nnz
+  Galerkin square, + PDE m=6 tensor, no rule 3.0h         10.663 s [20.346 / 0.006] |      243 |  208.5 |       56769
+  Galerkin square, + PDE m=6 tensor, rule 2.25h           12.967 s [18.664 / 0.031] |      320 |  529.3 |      102173
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule               0.556 s [0.905 / 0.037] |      372 |   41.7 |       40278
+
+error 1e-08:   wall time [assembly / solve of the run reaching it] | unknowns | nnz per row | factor nnz
+  Galerkin square, + PDE m=6 tensor, no rule 3.0h         66.170 s [87.535 / 0.103] |     1156 |  284.3 |      762687
+  Galerkin square, + PDE m=6 tensor, rule 2.25h           69.428 s [80.874 / 0.873] |     1269 | 1306.1 |     1552343
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule               2.330 s [3.843 / 0.154] |     1492 |   45.0 |      305052
+
+error 1e-10:   wall time [assembly / solve of the run reaching it] | unknowns | nnz per row | factor nnz
+  Galerkin square, + PDE m=6 tensor, no rule 3.0h        246.043 s [378.069 / 1.526] |     4207 |  323.6 |     4993566
+  Galerkin square, + PDE m=6 tensor, rule 2.25h        not reached (best 1.2e-10)
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule              13.124 s [24.489 / 1.552] |     7050 |   46.6 |     2613827
+
+== Best error within 7 GB ==
+  Galerkin square, + PDE m=6 tensor, no rule 3.0h      err 2.80e-11 at size 49: 380.3 s, 5422 unknowns
+  Galerkin square, + PDE m=6 tensor, rule 2.25h        err 1.18e-10 at size 49: 354.8 s, 5422 unknowns
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule           err 1.64e-13 at size 193: 459.1 s, 86887 unknowns

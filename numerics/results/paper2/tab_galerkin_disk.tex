@@ -1,0 +1,11 @@
+% Disk, +PDE m=6, tensor bump: strong-form Galerkin G=4 vs collocation and P3 (E7b, E6)
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+method & $t_{10^{-8}}$ (s) & unknowns & nnz/row & factor & $t_{10^{-10}}$ (s) & unknowns & nnz/row & factor & best error & $t_\text{best}$ (s) \\
+\midrule
+strong form, single $3.0h$ & 66 & 1\,156 & 284 & 763k & 246 & 4\,207 & 324 & 5M & $2.8\cdot10^{-11}$ & 380 \\
+strong form, $2.25h$ + rule & 73 & 1\,269 & 1215 & 1.6M & -- & -- & -- & -- & $1.2\cdot10^{-10}$ & 355 \\
+collocation, $2.25h$ + rule & 2.3 & 1\,492 & 45 & 305k & 13 & 7\,050 & 47 & 2.6M & $1.6\cdot10^{-13}$ & 459 \\
+isoparametric P3 FEM & 2.2 & 54\,292 & 17 & 2.3M & 31 & 551\,581 & 17 & 32M & $2.2\cdot10^{-11}$ & 76 \\
+\bottomrule
+\end{tabular}

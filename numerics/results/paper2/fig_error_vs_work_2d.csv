@@ -1,0 +1,87 @@
+domain,series,source,method,size,unknowns,t_total,err
+square,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",5,39,0.130819,3.51448e-06
+square,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",7,95,0.237112,2.8984e-07
+square,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",9,175,0.376123,4.55727e-08
+square,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",13,407,0.75092,3.01054e-09
+square,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",17,735,1.35011,4.23501e-10
+square,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",25,1679,3.07863,2.6608e-11
+square,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",33,3007,5.43218,3.93308e-12
+square,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",49,6815,13.5034,3.88578e-13
+square,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",65,12159,27.5595,3.79696e-14
+square,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",97,27455,83.8332,4.28546e-14
+square,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",9,175,0.239093,2.08213e-06
+square,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",13,407,0.532641,3.11905e-07
+square,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",17,735,0.832754,7.95949e-08
+square,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",25,1679,1.79717,1.13935e-08
+square,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",33,3007,3.39428,2.83683e-09
+square,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",49,6815,8.82075,3.95702e-10
+square,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",65,12159,18.013,9.71309e-11
+square,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",97,27455,59.3081,1.9559e-11
+square,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",129,48895,146.628,6.86606e-12
+square,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",161,76479,304.415,2.61924e-12
+square,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",193,110207,568.93,1.5945e-12
+square,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",225,150079,991.929,1.94178e-12
+square,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,5,39,0.101707,2.83023e-06
+square,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,7,95,0.233811,1.75392e-07
+square,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,9,175,0.484309,2.79821e-08
+square,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,13,407,1.13844,2.01996e-09
+square,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,17,735,2.06173,2.99088e-10
+square,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,25,1679,5.22708,1.9424e-11
+square,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,33,3007,9.3965,2.72382e-12
+square,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,49,6815,24.8682,1.94955e-13
+square,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,65,12159,50.2306,3.39728e-14
+square,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,97,27455,141.088,1.76303e-13
+square,compact 9-point FD,e6_error_vs_work_2d_compact.csv,compact 9-point FD,9,49,0.0133078,6.03339e-06
+square,compact 9-point FD,e6_error_vs_work_2d_compact.csv,compact 9-point FD,17,225,0.0163625,3.82602e-07
+square,compact 9-point FD,e6_error_vs_work_2d_compact.csv,compact 9-point FD,33,961,0.0276366,2.39509e-08
+square,compact 9-point FD,e6_error_vs_work_2d_compact.csv,compact 9-point FD,65,3969,0.0886662,1.49683e-09
+square,compact 9-point FD,e6_error_vs_work_2d_compact.csv,compact 9-point FD,129,16129,0.387736,9.37059e-11
+square,compact 9-point FD,e6_error_vs_work_2d_compact.csv,compact 9-point FD,257,65025,1.91211,6.45972e-12
+square,compact 9-point FD,e6_error_vs_work_2d_compact.csv,compact 9-point FD,513,261121,9.62343,2.53686e-12
+square,compact 9-point FD,e6_error_vs_work_2d_compact.csv,compact 9-point FD,1025,1046529,48.3322,1.07363e-11
+disk,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",9,161,0.258052,2.7016e-05
+disk,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",13,341,0.505679,1.18874e-06
+disk,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",17,606,0.946399,3.81595e-07
+disk,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",25,1363,2.10671,1.35806e-08
+disk,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",33,2432,4.01008,1.92327e-09
+disk,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",49,5422,9.45627,2.43817e-10
+disk,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",73,12230,26.105,1.54114e-11
+disk,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",97,21737,55.8871,1.52278e-12
+disk,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",129,38662,132.806,7.78821e-13
+disk,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",161,60374,262.392,1.72751e-13
+disk,"SWIMLS +PDE, $m=6$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS + PDE m=6, tensor bump 2.25h + rule",193,86887,459.129,1.63758e-13
+disk,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",13,341,0.31809,8.40101e-05
+disk,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",17,606,0.597505,6.10151e-05
+disk,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",25,1363,1.33658,9.896e-06
+disk,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",33,2432,2.52993,1.36963e-06
+disk,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",49,5422,5.88158,2.36279e-07
+disk,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",73,12230,16.7547,2.92295e-08
+disk,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",97,21737,39.2111,1.62977e-08
+disk,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",129,38662,94.9278,1.66911e-09
+disk,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",161,60374,202.288,9.3735e-10
+disk,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",193,86887,377.386,3.98587e-10
+disk,"SWIMLS $\{u,\nabla u\}$, $m=4$, bump + rule",e6_error_vs_work_2d_compact_disk_tensor.csv,"SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule",225,118271,644.005,2.01296e-10
+disk,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,9,161,0.366391,2.53723e-06
+disk,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,13,341,0.833556,2.91033e-07
+disk,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,17,606,1.69316,4.68913e-08
+disk,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,25,1363,4.22735,3.21675e-09
+disk,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,33,2432,7.88025,6.58049e-10
+disk,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,49,5422,20.62,4.90794e-11
+disk,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,73,12230,57.5414,2.02438e-12
+disk,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,97,21737,125.639,2.87326e-13
+disk,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,129,38662,297.967,1.92624e-13
+disk,"SWIMLS +PDE, $m=6$, Gaussian",e6_error_vs_work_2d.csv,SWIMLS + PDE m=6,161,60374,568.772,2.31037e-13
+disk,isoparametric P3 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P3 FEM,2,265,0.0486096,0.000185667
+disk,isoparametric P3 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P3 FEM,3,1105,0.0702952,1.80319e-05
+disk,isoparametric P3 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P3 FEM,4,4513,0.166558,1.28883e-06
+disk,isoparametric P3 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P3 FEM,5,18241,0.68171,8.58854e-08
+disk,isoparametric P3 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P3 FEM,6,73345,2.95497,5.5263e-09
+disk,isoparametric P3 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P3 FEM,7,294145,14.7845,3.50136e-10
+disk,isoparametric P3 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P3 FEM,8,1178113,76.2719,2.20337e-11
+disk,isoparametric P2 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P2 FEM,2,113,0.0451238,0.00209363
+disk,isoparametric P2 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P2 FEM,3,481,0.0616217,0.00030967
+disk,isoparametric P2 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P2 FEM,4,1985,0.119067,4.05871e-05
+disk,isoparametric P2 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P2 FEM,5,8065,0.391198,5.15246e-06
+disk,isoparametric P2 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P2 FEM,6,32513,1.68739,6.47864e-07
+disk,isoparametric P2 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P2 FEM,7,130561,7.91618,8.11871e-08
+disk,isoparametric P2 FEM,e6_error_vs_work_2d_compact.csv,isoparametric P2 FEM,8,523265,39.5259,1.01601e-08

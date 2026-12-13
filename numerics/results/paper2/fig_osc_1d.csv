@@ -1,0 +1,108 @@
+problem,series,method,n,unknowns,t_total,err_L2
+robin,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,9,18,0.00600435,1.6662e-06
+robin,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,17,34,0.0111712,3.13624e-08
+robin,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,33,66,0.0217761,5.32779e-10
+robin,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,65,130,0.0405433,8.32767e-12
+robin,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,129,258,0.0709136,1.58784e-12
+robin,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,257,514,0.184967,5.75994e-12
+robin,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,513,1026,0.27169,8.44283e-12
+robin,OSC $r=4$,OSC r=4,9,26,0.00127597,6.19222e-07
+robin,OSC $r=4$,OSC r=4,17,50,0.00154289,1.9328e-08
+robin,OSC $r=4$,OSC r=4,33,98,0.00212995,6.03826e-10
+robin,OSC $r=4$,OSC r=4,65,194,0.00334509,1.88681e-11
+robin,OSC $r=4$,OSC r=4,129,386,0.0055511,5.90242e-13
+robin,OSC $r=4$,OSC r=4,257,770,0.0134332,1.50237e-13
+robin,OSC $r=4$,OSC r=4,513,1538,0.0255827,7.41629e-13
+robin,OSC $r=4$,OSC r=4,1025,3074,0.0375112,5.44525e-13
+robin,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,9,18,0.00497244,5.38526e-05
+robin,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,17,34,0.00850538,3.33855e-06
+robin,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,33,66,0.0166076,2.08179e-07
+robin,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,65,130,0.0340142,1.2999e-08
+robin,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,129,258,0.062914,8.01213e-10
+robin,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,257,514,0.178302,8.93983e-11
+robin,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,513,1026,0.263252,2.3562e-10
+robin,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,1025,2050,0.568714,3.26136e-10
+robin,OSC $r=3$,OSC r=3,9,18,0.0011814,3.63079e-05
+robin,OSC $r=3$,OSC r=3,17,34,0.00153033,2.26325e-06
+robin,OSC $r=3$,OSC r=3,33,66,0.00217492,1.41358e-07
+robin,OSC $r=3$,OSC r=3,65,130,0.00332912,8.83341e-09
+robin,OSC $r=3$,OSC r=3,129,258,0.00472974,5.52053e-10
+robin,OSC $r=3$,OSC r=3,257,514,0.00971131,3.46329e-11
+robin,OSC $r=3$,OSC r=3,513,1026,0.0134261,2.17935e-12
+robin,OSC $r=3$,OSC r=3,1025,2050,0.0252256,3.05374e-12
+robin,OSC $r=3$,OSC r=3,2049,4098,0.0488293,8.28278e-12
+robin,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",9,18,0.0047784,1.22622e-05
+robin,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",17,34,0.00849542,2.28003e-07
+robin,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",33,66,0.0167106,3.5646e-09
+robin,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",65,130,0.0317063,5.6071e-11
+robin,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",129,258,0.0613307,1.93768e-11
+robin,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",257,514,0.121633,1.05122e-10
+robin,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",513,1026,0.238892,4.23396e-10
+robin,OSC $r=5$,OSC r=5,9,34,0.00168428,7.30141e-09
+robin,OSC $r=5$,OSC r=5,17,66,0.00190812,1.1471e-10
+robin,OSC $r=5$,OSC r=5,33,130,0.0027456,1.79475e-12
+robin,OSC $r=5$,OSC r=5,65,258,0.00430625,3.32433e-14
+robin,OSC $r=5$,OSC r=5,129,514,0.00802266,6.18891e-14
+robin,OSC $r=5$,OSC r=5,257,1026,0.0243927,5.35506e-14
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,9,18,0.0058006,0.010792
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,17,34,0.00988257,0.000597072
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,33,66,0.019146,1.63437e-05
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,65,130,0.0540384,2.64807e-07
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,129,258,0.105125,4.25193e-09
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,257,514,0.127754,7.87458e-11
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,513,1026,0.257209,1.39593e-12
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,1025,2050,0.570531,5.56125e-13
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,2049,4098,1.24458,2.5287e-12
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=6$",SWIMLS +ODE m=6,4097,8194,2.36104,7.05746e-12
+layer eps=1e-3,OSC $r=4$,OSC r=4,9,26,0.0012706,0.00357467
+layer eps=1e-3,OSC $r=4$,OSC r=4,17,50,0.00147026,0.000206692
+layer eps=1e-3,OSC $r=4$,OSC r=4,33,98,0.00200187,7.83864e-06
+layer eps=1e-3,OSC $r=4$,OSC r=4,65,194,0.00308744,2.57709e-07
+layer eps=1e-3,OSC $r=4$,OSC r=4,129,386,0.00490622,8.15685e-09
+layer eps=1e-3,OSC $r=4$,OSC r=4,257,770,0.00915769,2.55717e-10
+layer eps=1e-3,OSC $r=4$,OSC r=4,513,1538,0.0174371,7.99755e-12
+layer eps=1e-3,OSC $r=4$,OSC r=4,1025,3074,0.03425,2.50592e-13
+layer eps=1e-3,OSC $r=4$,OSC r=4,2049,6146,0.0652688,9.08854e-14
+layer eps=1e-3,OSC $r=4$,OSC r=4,4097,12290,0.136782,5.20498e-13
+layer eps=1e-3,OSC $r=4$,OSC r=4,8193,24578,0.260642,5.6267e-13
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,9,18,0.00514438,0.027708
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,17,34,0.0138254,0.00256475
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,33,66,0.0174925,0.000161678
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,65,130,0.0418368,9.6588e-06
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,129,258,0.091304,5.92695e-07
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,257,514,0.122496,3.68464e-08
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,513,1026,0.248904,2.2992e-09
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,1025,2050,0.535126,1.42654e-10
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,2049,4098,1.06991,8.03125e-12
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,4097,8194,1.96079,2.70922e-11
+layer eps=1e-3,"SWIMLS $\{y,y',y''\}$, $m=4$",SWIMLS +ODE m=4,8193,16386,4.81728,1.07231e-10
+layer eps=1e-3,OSC $r=3$,OSC r=3,9,18,0.00101387,0.0178646
+layer eps=1e-3,OSC $r=3$,OSC r=3,17,34,0.00121998,0.00267756
+layer eps=1e-3,OSC $r=3$,OSC r=3,33,66,0.00151477,0.000233591
+layer eps=1e-3,OSC $r=3$,OSC r=3,65,130,0.00231818,1.60784e-05
+layer eps=1e-3,OSC $r=3$,OSC r=3,129,258,0.00358414,1.03048e-06
+layer eps=1e-3,OSC $r=3$,OSC r=3,257,514,0.00621475,6.48151e-08
+layer eps=1e-3,OSC $r=3$,OSC r=3,513,1026,0.0119535,4.0574e-09
+layer eps=1e-3,OSC $r=3$,OSC r=3,1025,2050,0.0310932,2.53689e-10
+layer eps=1e-3,OSC $r=3$,OSC r=3,2049,4098,0.0436553,1.58531e-11
+layer eps=1e-3,OSC $r=3$,OSC r=3,4097,8194,0.0895366,9.80179e-13
+layer eps=1e-3,OSC $r=3$,OSC r=3,8193,16386,0.261137,4.89058e-13
+layer eps=1e-3,OSC $r=3$,OSC r=3,16385,32770,0.351163,1.64799e-12
+layer eps=1e-3,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",9,18,0.00686304,0.00483014
+layer eps=1e-3,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",17,34,0.00989272,0.00035047
+layer eps=1e-3,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",33,66,0.0164633,1.72528e-05
+layer eps=1e-3,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",65,130,0.0413913,5.24769e-07
+layer eps=1e-3,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",129,258,0.0798824,8.35543e-09
+layer eps=1e-3,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",257,514,0.120865,8.90467e-11
+layer eps=1e-3,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",513,1026,0.285387,1.14987e-12
+layer eps=1e-3,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",1025,2050,0.601919,1.81816e-12
+layer eps=1e-3,"SWIMLS $\{y,y'\}$, $m=6$","SWIMLS y,y' m=6",2049,4098,1.27536,3.7474e-12
+layer eps=1e-3,OSC $r=5$,OSC r=5,9,34,0.00152202,0.00050233
+layer eps=1e-3,OSC $r=5$,OSC r=5,17,66,0.00171879,1.38571e-05
+layer eps=1e-3,OSC $r=5$,OSC r=5,33,130,0.0024768,2.63698e-07
+layer eps=1e-3,OSC $r=5$,OSC r=5,65,258,0.00394798,4.35837e-09
+layer eps=1e-3,OSC $r=5$,OSC r=5,129,514,0.00697413,6.91013e-11
+layer eps=1e-3,OSC $r=5$,OSC r=5,257,1026,0.0125811,1.08369e-12
+layer eps=1e-3,OSC $r=5$,OSC r=5,513,2050,0.0236715,1.7592e-14
+layer eps=1e-3,OSC $r=5$,OSC r=5,1025,4098,0.0766967,1.02191e-14
+layer eps=1e-3,OSC $r=5$,OSC r=5,2049,8194,0.0901103,6.66754e-14

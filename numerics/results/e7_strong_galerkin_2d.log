@@ -1,0 +1,188 @@
+Galerkin square G=2, {u, grad u} m=4     size    9: err 2.131e-06  unknowns     175  nnz   0.01M ( 53.3/row)  factor    0.02M  assembly    0.176 s  solve    0.001 s  total    0.179 s  peak 0.06 GB
+Galerkin square G=2, {u, grad u} m=4     size   13: err 3.147e-07  unknowns     407  nnz   0.02M ( 60.0/row)  factor    0.07M  assembly    0.444 s  solve    0.003 s  total    0.449 s  peak 0.07 GB
+Galerkin square G=2, {u, grad u} m=4     size   17: err 7.983e-08  unknowns     735  nnz   0.05M ( 63.5/row)  factor    0.17M  assembly    0.720 s  solve    0.009 s  total    0.732 s  peak 0.07 GB
+Galerkin square G=2, {u, grad u} m=4     size   25: err 1.140e-08  unknowns    1679  nnz   0.11M ( 67.2/row)  factor    0.66M  assembly    1.726 s  solve    0.041 s  total    1.775 s  peak 0.09 GB
+Galerkin square G=2, {u, grad u} m=4     size   33: err 2.837e-09  unknowns    3007  nnz   0.21M ( 69.1/row)  factor    1.65M  assembly    3.080 s  solve    0.151 s  total    3.246 s  peak 0.12 GB
+Galerkin square G=2, {u, grad u} m=4     size   49: err 3.957e-10  unknowns    6815  nnz   0.48M ( 71.0/row)  factor    5.95M  assembly    8.124 s  solve    0.636 s  total    8.817 s  peak 0.24 GB
+Galerkin square G=2, {u, grad u} m=4     size   65: err 9.715e-11  unknowns   12159  nnz   0.88M ( 72.0/row)  factor   13.14M  assembly   16.670 s  solve    1.629 s  total   18.410 s  peak 0.44 GB
+Galerkin square G=2, {u, grad u} m=4     size   97: err 1.908e-11  unknowns   27455  nnz   2.00M ( 73.0/row)  factor   34.12M  assembly   57.253 s  solve    4.580 s  total   62.136 s  peak 1.03 GB
+Galerkin square G=2, {u, grad u} m=4     size  129: err 4.178e-12  unknowns   48895  nnz   3.59M ( 73.5/row)  factor   66.18M  assembly  136.855 s  solve    9.940 s  total  147.358 s  peak 1.91 GB
+Galerkin square G=2, {u, grad u} m=4     size  161: err 1.520e-12  unknowns   76479  nnz   5.64M ( 73.8/row)  factor  124.55M  assembly  295.199 s  solve   21.736 s  total  317.943 s  peak 3.41 GB
+Galerkin square G=3, {u, grad u} m=4     size    9: err 8.292e-06  unknowns     175  nnz   0.02M ( 86.9/row)  factor    0.03M  assembly    0.409 s  solve    0.001 s  total    0.412 s  peak 0.07 GB
+Galerkin square G=3, {u, grad u} m=4     size   13: err 1.461e-06  unknowns     407  nnz   0.04M (105.7/row)  factor    0.10M  assembly    0.945 s  solve    0.005 s  total    0.952 s  peak 0.07 GB
+Galerkin square G=3, {u, grad u} m=4     size   17: err 4.305e-07  unknowns     735  nnz   0.08M (115.6/row)  factor    0.25M  assembly    1.758 s  solve    0.015 s  total    1.780 s  peak 0.08 GB
+Galerkin square G=3, {u, grad u} m=4     size   25: err 7.878e-08  unknowns    1679  nnz   0.21M (125.8/row)  factor    0.97M  assembly    3.968 s  solve    0.077 s  total    4.061 s  peak 0.11 GB
+Galerkin square G=3, {u, grad u} m=4     size   33: err 2.388e-08  unknowns    3007  nnz   0.39M (131.0/row)  factor    2.46M  assembly    7.442 s  solve    0.255 s  total    7.729 s  peak 0.17 GB
+Galerkin square G=3, {u, grad u} m=4     size   49: err 4.510e-09  unknowns    6815  nnz   0.93M (136.3/row)  factor    8.89M  assembly   19.360 s  solve    1.389 s  total   20.838 s  peak 0.37 GB
+Galerkin square G=3, {u, grad u} m=4     size   65: err 1.394e-09  unknowns   12159  nnz   1.69M (138.9/row)  factor   22.23M  assembly   41.350 s  solve    4.368 s  total   45.927 s  peak 0.76 GB
+Galerkin square G=3, {u, grad u} m=4     size   97: err 2.691e-10  unknowns   27455  nnz   3.89M (141.6/row)  factor   78.12M  assembly  132.800 s  solve   25.015 s  total  158.489 s  peak 2.32 GB
+Galerkin square G=3, {u, grad u} m=4     size  129: err 8.460e-11  unknowns   48895  nnz   6.99M (142.9/row)  factor  141.39M  assembly  326.188 s  solve   45.773 s  total  373.232 s  peak 4.13 GB
+Galerkin square G=3, {u, grad u} m=4     size 161: killed (out of memory) (earlier run)
+Galerkin square G=4, {u, grad u} m=4     size    9: err 4.906e-06  unknowns     175  nnz   0.02M ( 86.9/row)  factor    0.03M  assembly    0.721 s  solve    0.002 s  total    0.726 s  peak 0.07 GB
+Galerkin square G=4, {u, grad u} m=4     size   13: err 1.121e-06  unknowns     407  nnz   0.04M (105.7/row)  factor    0.10M  assembly    1.830 s  solve    0.005 s  total    1.839 s  peak 0.07 GB
+Galerkin square G=4, {u, grad u} m=4     size   17: err 3.903e-07  unknowns     735  nnz   0.08M (115.6/row)  factor    0.25M  assembly    2.892 s  solve    0.023 s  total    2.925 s  peak 0.09 GB
+Galerkin square G=4, {u, grad u} m=4     size   25: err 8.331e-08  unknowns    1679  nnz   0.21M (125.8/row)  factor    0.96M  assembly    6.962 s  solve    0.086 s  total    7.069 s  peak 0.12 GB
+Galerkin square G=4, {u, grad u} m=4     size   33: err 2.735e-08  unknowns    3007  nnz   0.39M (131.0/row)  factor    2.45M  assembly   13.108 s  solve    0.271 s  total   13.423 s  peak 0.19 GB
+Galerkin square G=4, {u, grad u} m=4     size   49: err 5.585e-09  unknowns    6815  nnz   0.93M (136.3/row)  factor    9.01M  assembly   34.749 s  solve    1.354 s  total   36.225 s  peak 0.45 GB
+Galerkin square G=4, {u, grad u} m=4     size   65: err 1.792e-09  unknowns   12159  nnz   1.69M (138.9/row)  factor   22.23M  assembly   72.355 s  solve    4.579 s  total   77.181 s  peak 0.89 GB
+Galerkin square G=4, {u, grad u} m=4     size   97: err 3.542e-10  unknowns   27455  nnz   3.89M (141.6/row)  factor   78.19M  assembly  233.105 s  solve   24.809 s  total  258.787 s  peak 2.57 GB
+Galerkin square G=4, {u, grad u} m=4     size  129: err 1.027e-10  unknowns   48895  nnz   6.99M (142.9/row)  factor  141.48M  assembly  574.728 s  solve   43.394 s  total  619.741 s  peak 4.57 GB
+Galerkin square G=4, {u, grad u} m=4     size 161: skipped, predicted peak 7.6 GB (earlier run)
+Galerkin square G=2, + PDE m=6           size    5: err 3.300e-06  unknowns      39  nnz   0.00M ( 39.0/row)  factor    0.00M  assembly    0.081 s  solve    0.000 s  total    0.082 s  peak 0.06 GB
+Galerkin square G=2, + PDE m=6           size    7: err 2.735e-07  unknowns      95  nnz   0.01M ( 82.7/row)  factor    0.01M  assembly    0.152 s  solve    0.000 s  total    0.153 s  peak 0.06 GB
+Galerkin square G=2, + PDE m=6           size    9: err 4.239e-08  unknowns     175  nnz   0.02M (110.7/row)  factor    0.03M  assembly    0.296 s  solve    0.001 s  total    0.299 s  peak 0.06 GB
+Galerkin square G=2, + PDE m=6           size   13: err 2.915e-09  unknowns     407  nnz   0.06M (140.8/row)  factor    0.11M  assembly    0.667 s  solve    0.006 s  total    0.676 s  peak 0.07 GB
+Galerkin square G=2, + PDE m=6           size   17: err 4.198e-10  unknowns     735  nnz   0.12M (156.6/row)  factor    0.28M  assembly    1.297 s  solve    0.029 s  total    1.331 s  peak 0.08 GB
+Galerkin square G=2, + PDE m=6           size   25: err 2.651e-11  unknowns    1679  nnz   0.29M (173.0/row)  factor    0.99M  assembly    2.993 s  solve    0.090 s  total    3.096 s  peak 0.11 GB
+Galerkin square G=2, + PDE m=6           size   33: err 3.991e-12  unknowns    3007  nnz   0.55M (181.3/row)  factor    2.48M  assembly    5.070 s  solve    0.274 s  total    5.368 s  peak 0.16 GB
+Galerkin square G=2, + PDE m=6           size   49: err 2.440e-13  unknowns    6815  nnz   1.29M (189.7/row)  factor    8.82M  assembly   12.604 s  solve    1.385 s  total   14.063 s  peak 0.35 GB
+Galerkin square G=2, + PDE m=6           size   65: err 2.196e-13  unknowns   12159  nnz   2.36M (194.0/row)  factor   21.52M  assembly   26.838 s  solve    4.628 s  total   31.626 s  peak 0.72 GB
+Galerkin square G=2, + PDE m=6           size   97: err 7.527e-13  unknowns   27455  nnz   5.44M (198.3/row)  factor   75.95M  assembly   78.051 s  solve   25.937 s  total  104.547 s  peak 2.19 GB
+Galerkin square G=3, + PDE m=6           size    5: err 5.119e-05  unknowns      39  nnz   0.00M ( 39.0/row)  factor    0.00M  assembly    0.171 s  solve    0.000 s  total    0.172 s  peak 0.06 GB
+Galerkin square G=3, + PDE m=6           size    7: err 6.189e-05  unknowns      95  nnz   0.01M ( 86.9/row)  factor    0.01M  assembly    0.383 s  solve    0.001 s  total    0.384 s  peak 0.06 GB
+Galerkin square G=3, + PDE m=6           size    9: err 6.594e-06  unknowns     175  nnz   0.02M (120.4/row)  factor    0.03M  assembly    0.665 s  solve    0.001 s  total    0.668 s  peak 0.07 GB
+Galerkin square G=3, + PDE m=6           size   13: err 1.405e-07  unknowns     407  nnz   0.06M (157.7/row)  factor    0.13M  assembly    1.508 s  solve    0.006 s  total    1.517 s  peak 0.07 GB
+Galerkin square G=3, + PDE m=6           size   17: err 2.509e-08  unknowns     735  nnz   0.13M (177.8/row)  factor    0.31M  assembly    2.801 s  solve    0.019 s  total    2.826 s  peak 0.09 GB
+Galerkin square G=3, + PDE m=6           size   25: err 1.686e-09  unknowns    1679  nnz   0.33M (198.7/row)  factor    1.12M  assembly    6.749 s  solve    0.101 s  total    6.869 s  peak 0.13 GB
+Galerkin square G=3, + PDE m=6           size   33: err 1.009e-09  unknowns    3007  nnz   0.63M (209.4/row)  factor    2.91M  assembly   12.518 s  solve    0.361 s  total   12.939 s  peak 0.20 GB
+Galerkin square G=3, + PDE m=6           size   49: err 1.917e-11  unknowns    6815  nnz   1.50M (220.4/row)  factor   10.79M  assembly   32.562 s  solve    2.126 s  total   34.821 s  peak 0.47 GB
+Galerkin square G=3, + PDE m=6           size   65: err 2.398e-11  unknowns   12159  nnz   2.75M (226.0/row)  factor   26.85M  assembly   60.910 s  solve    6.647 s  total   67.815 s  peak 0.99 GB
+Galerkin square G=3, + PDE m=6           size   97: err 8.560e-13  unknowns   27455  nnz   6.36M (231.6/row)  factor   95.72M  assembly  178.720 s  solve   39.457 s  total  218.970 s  peak 2.97 GB
+Galerkin square G=4, + PDE m=6           size    5: err 3.571e-06  unknowns      39  nnz   0.00M ( 39.0/row)  factor    0.00M  assembly    0.303 s  solve    0.000 s  total    0.304 s  peak 0.06 GB
+Galerkin square G=4, + PDE m=6           size    7: err 2.427e-07  unknowns      95  nnz   0.01M ( 86.9/row)  factor    0.01M  assembly    0.624 s  solve    0.001 s  total    0.626 s  peak 0.07 GB
+Galerkin square G=4, + PDE m=6           size    9: err 3.374e-08  unknowns     175  nnz   0.02M (120.4/row)  factor    0.03M  assembly    1.108 s  solve    0.001 s  total    1.111 s  peak 0.07 GB
+Galerkin square G=4, + PDE m=6           size   13: err 2.014e-09  unknowns     407  nnz   0.06M (157.7/row)  factor    0.13M  assembly    2.631 s  solve    0.005 s  total    2.640 s  peak 0.08 GB
+Galerkin square G=4, + PDE m=6           size   17: err 2.687e-10  unknowns     735  nnz   0.13M (177.8/row)  factor    0.29M  assembly    4.900 s  solve    0.017 s  total    4.925 s  peak 0.09 GB
+Galerkin square G=4, + PDE m=6           size   25: err 1.560e-11  unknowns    1679  nnz   0.33M (198.7/row)  factor    1.02M  assembly   11.087 s  solve    0.086 s  total   11.195 s  peak 0.14 GB
+Galerkin square G=4, + PDE m=6           size   33: err 3.148e-12  unknowns    3007  nnz   0.63M (209.4/row)  factor    2.67M  assembly   20.485 s  solve    0.333 s  total   20.864 s  peak 0.23 GB
+Galerkin square G=4, + PDE m=6           size   49: err 2.567e-12  unknowns    6815  nnz   1.50M (220.4/row)  factor   10.72M  assembly   53.742 s  solve    1.855 s  total   55.738 s  peak 0.56 GB
+Galerkin square G=4, + PDE m=6           size   65: err 4.759e-12  unknowns   12159  nnz   2.75M (226.0/row)  factor   26.76M  assembly  105.849 s  solve    6.510 s  total  112.683 s  peak 1.15 GB
+Galerkin lsq G=2, {u, grad u} m=4        size    9: err 2.007e-06  unknowns     175  nnz   0.01M ( 44.6/row)  factor    0.01M  assembly    0.258 s  solve    0.019 s  total    0.279 s  peak 0.07 GB
+Galerkin lsq G=2, {u, grad u} m=4        size   13: err 3.020e-07  unknowns     407  nnz   0.03M ( 52.5/row)  factor    0.05M  assembly    0.512 s  solve    0.032 s  total    0.547 s  peak 0.07 GB
+Galerkin lsq G=2, {u, grad u} m=4        size   17: err 7.754e-08  unknowns     735  nnz   0.05M ( 57.2/row)  factor    0.12M  assembly    0.908 s  solve    0.053 s  total    0.966 s  peak 0.08 GB
+Galerkin lsq G=2, {u, grad u} m=4        size   25: err 1.136e-08  unknowns    1679  nnz   0.12M ( 62.5/row)  factor    0.42M  assembly    1.986 s  solve    0.134 s  total    2.129 s  peak 0.09 GB
+Galerkin lsq G=2, {u, grad u} m=4        size   33: err 2.917e-09  unknowns    3007  nnz   0.21M ( 65.3/row)  factor    1.00M  assembly    3.428 s  solve    0.370 s  total    3.812 s  peak 0.12 GB
+Galerkin lsq G=2, {u, grad u} m=4        size   49: err 4.397e-10  unknowns    6815  nnz   0.49M ( 68.4/row)  factor    3.27M  assembly    9.116 s  solve    1.041 s  total   10.188 s  peak 0.20 GB
+Galerkin lsq G=2, {u, grad u} m=4        size   65: err 1.192e-10  unknowns   12159  nnz   0.89M ( 70.0/row)  factor    6.98M  assembly   19.680 s  solve    2.407 s  total   22.146 s  peak 0.31 GB
+Galerkin lsq G=2, {u, grad u} m=4        size   97: err 2.730e-11  unknowns   27455  nnz   2.02M ( 71.6/row)  factor   20.51M  assembly   62.793 s  solve    8.954 s  total   71.926 s  peak 0.73 GB
+Galerkin lsq G=2, {u, grad u} m=4        size  129: err 9.611e-12  unknowns   48895  nnz   3.62M ( 72.4/row)  factor   41.83M  assembly  151.467 s  solve   20.049 s  total  171.806 s  peak 1.31 GB
+Galerkin lsq G=2, {u, grad u} m=4        size  161: err 4.270e-12  unknowns   76479  nnz   5.67M ( 72.9/row)  factor   72.93M  assembly  306.515 s  solve   38.705 s  total  345.676 s  peak 1.95 GB
+Galerkin lsq G=3, {u, grad u} m=4        size    9: err 8.355e-06  unknowns     175  nnz   0.02M ( 69.2/row)  factor    0.02M  assembly    0.471 s  solve    0.021 s  total    0.494 s  peak 0.07 GB
+Galerkin lsq G=3, {u, grad u} m=4        size   13: err 1.474e-06  unknowns     407  nnz   0.05M ( 89.6/row)  factor    0.07M  assembly    1.055 s  solve    0.062 s  total    1.124 s  peak 0.08 GB
+Galerkin lsq G=3, {u, grad u} m=4        size   17: err 4.353e-07  unknowns     735  nnz   0.09M (101.6/row)  factor    0.16M  assembly    1.747 s  solve    0.090 s  total    1.845 s  peak 0.09 GB
+Galerkin lsq G=3, {u, grad u} m=4        size   25: err 8.067e-08  unknowns    1679  nnz   0.22M (115.0/row)  factor    0.64M  assembly    4.231 s  solve    0.278 s  total    4.524 s  peak 0.12 GB
+Galerkin lsq G=3, {u, grad u} m=4        size   33: err 2.471e-08  unknowns    3007  nnz   0.40M (122.4/row)  factor    1.55M  assembly    7.731 s  solve    0.796 s  total    8.554 s  peak 0.17 GB
+Galerkin lsq G=3, {u, grad u} m=4        size   49: err 4.753e-09  unknowns    6815  nnz   0.94M (130.1/row)  factor    5.22M  assembly   19.350 s  solve    2.361 s  total   21.770 s  peak 0.32 GB
+Galerkin lsq G=3, {u, grad u} m=4        size   65: err 1.486e-09  unknowns   12159  nnz   1.70M (134.1/row)  factor   11.94M  assembly   40.006 s  solve    6.064 s  total   46.180 s  peak 0.55 GB
+Galerkin lsq G=3, {u, grad u} m=4        size   97: err 2.884e-10  unknowns   27455  nnz   3.90M (138.3/row)  factor   35.60M  assembly  139.997 s  solve   24.799 s  total  165.110 s  peak 1.26 GB
+Galerkin lsq G=3, {u, grad u} m=4        size  129: err 9.015e-11  unknowns   48895  nnz   7.01M (140.4/row)  factor   75.79M  assembly  336.148 s  solve   58.849 s  total  395.555 s  peak 2.42 GB
+Galerkin lsq G=3, {u, grad u} m=4        size 161: killed (out of memory) (earlier run)
+Galerkin lsq G=4, {u, grad u} m=4        size    9: err 5.926e-06  unknowns     175  nnz   0.02M ( 69.2/row)  factor    0.02M  assembly    0.829 s  solve    0.024 s  total    0.856 s  peak 0.07 GB
+Galerkin lsq G=4, {u, grad u} m=4        size   13: err 1.151e-06  unknowns     407  nnz   0.05M ( 89.6/row)  factor    0.07M  assembly    1.773 s  solve    0.048 s  total    1.829 s  peak 0.08 GB
+Galerkin lsq G=4, {u, grad u} m=4        size   17: err 3.956e-07  unknowns     735  nnz   0.09M (101.6/row)  factor    0.16M  assembly    3.421 s  solve    0.088 s  total    3.518 s  peak 0.09 GB
+Galerkin lsq G=4, {u, grad u} m=4        size   25: err 8.370e-08  unknowns    1679  nnz   0.22M (115.0/row)  factor    0.64M  assembly    7.546 s  solve    0.276 s  total    7.843 s  peak 0.13 GB
+Galerkin lsq G=4, {u, grad u} m=4        size   33: err 2.757e-08  unknowns    3007  nnz   0.40M (122.4/row)  factor    1.55M  assembly   14.627 s  solve    0.714 s  total   15.382 s  peak 0.20 GB
+Galerkin lsq G=4, {u, grad u} m=4        size   49: err 5.687e-09  unknowns    6815  nnz   0.94M (130.1/row)  factor    5.22M  assembly   38.697 s  solve    2.705 s  total   41.510 s  peak 0.38 GB
+Galerkin lsq G=4, {u, grad u} m=4        size   65: err 1.845e-09  unknowns   12159  nnz   1.70M (134.1/row)  factor   11.94M  assembly   77.553 s  solve    7.091 s  total   84.858 s  peak 0.68 GB
+Galerkin lsq G=4, {u, grad u} m=4        size   97: err 3.702e-10  unknowns   27455  nnz   3.90M (138.3/row)  factor   35.60M  assembly  250.978 s  solve   25.032 s  total  276.497 s  peak 1.62 GB
+Galerkin lsq G=4, {u, grad u} m=4        size  129: err 1.088e-10  unknowns   48895  nnz   7.01M (140.4/row)  factor   75.79M  assembly  619.544 s  solve   68.679 s  total  689.237 s  peak 2.85 GB
+Galerkin lsq G=4, {u, grad u} m=4        size 161: skipped, predicted time 1173 s (earlier run)
+Galerkin lsq G=2, + PDE m=6              size    5: err 3.206e-06  unknowns      39  nnz   0.00M ( 31.8/row)  factor    0.00M  assembly    0.120 s  solve    0.015 s  total    0.136 s  peak 0.07 GB
+Galerkin lsq G=2, + PDE m=6              size    7: err 2.679e-07  unknowns      95  nnz   0.01M ( 63.2/row)  factor    0.00M  assembly    0.221 s  solve    0.016 s  total    0.239 s  peak 0.07 GB
+Galerkin lsq G=2, + PDE m=6              size    9: err 4.289e-08  unknowns     175  nnz   0.02M ( 87.9/row)  factor    0.02M  assembly    0.356 s  solve    0.023 s  total    0.382 s  peak 0.07 GB
+Galerkin lsq G=2, + PDE m=6              size   13: err 2.941e-09  unknowns     407  nnz   0.06M (119.0/row)  factor    0.08M  assembly    0.764 s  solve    0.055 s  total    0.823 s  peak 0.08 GB
+Galerkin lsq G=2, + PDE m=6              size   17: err 4.223e-10  unknowns     735  nnz   0.12M (137.4/row)  factor    0.21M  assembly    1.542 s  solve    0.125 s  total    1.674 s  peak 0.09 GB
+Galerkin lsq G=2, + PDE m=6              size   25: err 2.632e-11  unknowns    1679  nnz   0.30M (158.0/row)  factor    0.74M  assembly    3.425 s  solve    0.391 s  total    3.828 s  peak 0.13 GB
+Galerkin lsq G=2, + PDE m=6              size   33: err 4.037e-12  unknowns    3007  nnz   0.55M (169.2/row)  factor    1.90M  assembly    5.839 s  solve    1.278 s  total    7.139 s  peak 0.19 GB
+Galerkin lsq G=2, + PDE m=6              size   49: err 2.347e-13  unknowns    6815  nnz   1.30M (181.1/row)  factor    6.60M  assembly   14.529 s  solve    4.920 s  total   19.504 s  peak 0.37 GB
+Galerkin lsq G=2, + PDE m=6              size   65: err 2.223e-13  unknowns   12159  nnz   2.37M (187.3/row)  factor   16.19M  assembly   29.307 s  solve   12.230 s  total   41.633 s  peak 0.69 GB
+Galerkin lsq G=2, + PDE m=6              size   97: err 7.578e-13  unknowns   27455  nnz   5.47M (193.7/row)  factor   51.72M  assembly   85.980 s  solve   48.555 s  total  134.798 s  peak 1.60 GB
+Galerkin lsq G=3, + PDE m=6              size    5: err 9.280e-06  unknowns      39  nnz   0.00M ( 31.8/row)  factor    0.00M  assembly    0.220 s  solve    0.016 s  total    0.238 s  peak 0.07 GB
+Galerkin lsq G=3, + PDE m=6              size    7: err 2.349e-06  unknowns      95  nnz   0.01M ( 66.0/row)  factor    0.00M  assembly    0.424 s  solve    0.017 s  total    0.443 s  peak 0.07 GB
+Galerkin lsq G=3, + PDE m=6              size    9: err 5.355e-07  unknowns     175  nnz   0.02M ( 95.0/row)  factor    0.02M  assembly    0.725 s  solve    0.022 s  total    0.749 s  peak 0.07 GB
+Galerkin lsq G=3, + PDE m=6              size   13: err 8.338e-08  unknowns     407  nnz   0.07M (132.7/row)  factor    0.08M  assembly    1.604 s  solve    0.056 s  total    1.665 s  peak 0.08 GB
+Galerkin lsq G=3, + PDE m=6              size   17: err 2.002e-08  unknowns     735  nnz   0.13M (155.4/row)  factor    0.21M  assembly    2.901 s  solve    0.171 s  total    3.080 s  peak 0.10 GB
+Galerkin lsq G=3, + PDE m=6              size   25: err 1.287e-09  unknowns    1679  nnz   0.34M (181.1/row)  factor    0.78M  assembly    7.090 s  solve    0.436 s  total    7.542 s  peak 0.15 GB
+Galerkin lsq G=3, + PDE m=6              size   33: err 2.463e-10  unknowns    3007  nnz   0.64M (195.1/row)  factor    2.04M  assembly   13.061 s  solve    1.437 s  total   14.537 s  peak 0.21 GB
+Galerkin lsq G=3, + PDE m=6              size   49: err 1.795e-11  unknowns    6815  nnz   1.51M (210.1/row)  factor    7.24M  assembly   32.084 s  solve    5.116 s  total   37.279 s  peak 0.47 GB
+Galerkin lsq G=3, + PDE m=6              size   65: err 2.717e-12  unknowns   12159  nnz   2.76M (218.0/row)  factor   16.33M  assembly   63.537 s  solve   12.422 s  total   76.128 s  peak 0.83 GB
+Galerkin lsq G=3, + PDE m=6              size   97: err 6.384e-13  unknowns   27455  nnz   6.38M (226.1/row)  factor   53.31M  assembly  190.112 s  solve   51.989 s  total  242.480 s  peak 2.02 GB
+Galerkin lsq G=4, + PDE m=6              size    5: err 3.486e-06  unknowns      39  nnz   0.00M ( 31.8/row)  factor    0.00M  assembly    0.327 s  solve    0.014 s  total    0.343 s  peak 0.07 GB
+Galerkin lsq G=4, + PDE m=6              size    7: err 2.393e-07  unknowns      95  nnz   0.01M ( 66.0/row)  factor    0.00M  assembly    0.753 s  solve    0.018 s  total    0.773 s  peak 0.07 GB
+Galerkin lsq G=4, + PDE m=6              size    9: err 3.290e-08  unknowns     175  nnz   0.02M ( 95.0/row)  factor    0.02M  assembly    1.311 s  solve    0.023 s  total    1.337 s  peak 0.07 GB
+Galerkin lsq G=4, + PDE m=6              size   13: err 1.915e-09  unknowns     407  nnz   0.07M (132.7/row)  factor    0.08M  assembly    2.916 s  solve    0.086 s  total    3.010 s  peak 0.09 GB
+Galerkin lsq G=4, + PDE m=6              size   17: err 2.470e-10  unknowns     735  nnz   0.13M (155.4/row)  factor    0.21M  assembly    5.277 s  solve    0.134 s  total    5.422 s  peak 0.11 GB
+Galerkin lsq G=4, + PDE m=6              size   25: err 1.326e-11  unknowns    1679  nnz   0.34M (181.1/row)  factor    0.78M  assembly   12.064 s  solve    0.595 s  total   12.690 s  peak 0.17 GB
+Galerkin lsq G=4, + PDE m=6              size   33: err 3.233e-12  unknowns    3007  nnz   0.64M (195.1/row)  factor    2.04M  assembly   23.087 s  solve    1.102 s  total   24.233 s  peak 0.26 GB
+Galerkin lsq G=4, + PDE m=6              size   49: err 2.575e-12  unknowns    6815  nnz   1.51M (210.1/row)  factor    7.24M  assembly   58.341 s  solve    5.087 s  total   63.541 s  peak 0.54 GB
+Galerkin lsq G=4, + PDE m=6              size   65: err 4.759e-12  unknowns   12159  nnz   2.76M (218.0/row)  factor   16.33M  assembly  110.805 s  solve   12.922 s  total  123.979 s  peak 0.99 GB
+
+== Square: work to reach a target error (log-log interpolation between runs) ==
+
+error 1e-06:   wall time [assembly / solve of the run reaching it] | unknowns | matrix nnz (per row) | factor nnz
+  Galerkin square G=2, {u, grad u} m=4         0.257 s [0.444 / 0.003] |       244 |       13652 ( 60.0) |       31928
+  Galerkin square G=3, {u, grad u} m=4         1.156 s [1.758 / 0.015] |       489 |       53152 (115.6) |      134252
+  Galerkin square G=4, {u, grad u} m=4         1.934 s [2.892 / 0.023] |       434 |       46331 (115.6) |      110580
+  Galerkin square G=2, + PDE m=6               0.111 s [0.152 / 0.000] |        60 |        3342 ( 82.7) |        3574
+  Galerkin square G=3, + PDE m=6               0.998 s [1.508 / 0.006] |       265 |       36373 (157.7) |       60568
+  Galerkin square G=4, + PDE m=6               0.428 s [0.624 / 0.001] |        59 |        3387 ( 86.9) |        3555
+  Galerkin lsq G=2, {u, grad u} m=4            0.357 s [0.512 / 0.032] |       239 |       14894 ( 52.5) |       19962
+  Galerkin lsq G=3, {u, grad u} m=4            1.316 s [1.747 / 0.090] |       491 |       55673 (101.6) |       88177
+  Galerkin lsq G=4, {u, grad u} m=4            1.994 s [3.421 / 0.088] |       440 |       49178 (101.6) |       74384
+  Galerkin lsq G=2, + PDE m=6                  0.177 s [0.221 / 0.016] |        59 |        4329 ( 63.2) |        1787
+  Galerkin lsq G=3, + PDE m=6                  0.600 s [0.725 / 0.022] |       135 |       15668 ( 95.0) |        9209
+  Galerkin lsq G=4, + PDE m=6                  0.501 s [0.753 / 0.018] |        59 |        4397 ( 66.0) |        1777
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule     0.177 s [0.218 / 0.017] |        61 |        4158 ( 34.5) |        1840
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule     0.326 s [0.505 / 0.024] |       242 |        9774 ( 23.7) |       11882
+  compact 9-point FD                           0.015 s [0.001 / 0.015] |       132 |        1047 (  8.2) |        1282
+
+error 1e-08:   wall time [assembly / solve of the run reaching it] | unknowns | matrix nnz (per row) | factor nnz
+  Galerkin square G=2, {u, grad u} m=4         1.879 s [3.080 / 0.151] |      1774 |      119553 ( 69.1) |      719992
+  Galerkin square G=3, {u, grad u} m=4        12.973 s [19.360 / 1.389] |      4610 |      616392 (136.3) |     4809291
+  Galerkin square G=4, {u, grad u} m=4        25.171 s [34.749 / 1.354] |      5049 |      678010 (136.3) |     5592579
+  Galerkin square G=2, + PDE m=6               0.464 s [0.667 / 0.006] |       276 |       34787 (140.8) |       58205
+  Galerkin square G=3, + PDE m=6               3.825 s [6.749 / 0.101] |       974 |      179805 (198.7) |      482592
+  Galerkin square G=4, + PDE m=6               1.614 s [2.631 / 0.005] |       252 |       34073 (157.7) |       53947
+  Galerkin lsq G=2, {u, grad u} m=4            2.249 s [3.428 / 0.370] |      1773 |      123654 ( 65.3) |      452585
+  Galerkin lsq G=3, {u, grad u} m=4           14.283 s [19.350 / 2.361] |      4711 |      637486 (130.1) |     3021210
+  Galerkin lsq G=4, {u, grad u} m=4           29.107 s [38.697 / 2.705] |      5086 |      690480 (130.1) |     3384369
+  Galerkin lsq G=2, + PDE m=6                  0.579 s [0.764 / 0.055] |       277 |       37105 (119.0) |       36487
+  Galerkin lsq G=3, + PDE m=6                  3.863 s [7.090 / 0.436] |       906 |      169508 (181.1) |      294680
+  Galerkin lsq G=4, + PDE m=6                  1.878 s [2.916 / 0.086] |       249 |       35656 (132.7) |       30128
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule     0.553 s [0.706 / 0.040] |       280 |       20523 ( 45.0) |       25072
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule     1.908 s [3.265 / 0.116] |      1773 |       66337 ( 25.6) |      201792
+  compact 9-point FD                           0.040 s [0.003 / 0.085] |      1502 |       13036 (  8.8) |       30147
+
+error 1e-10:   wall time [assembly / solve of the run reaching it] | unknowns | matrix nnz (per row) | factor nnz
+  Galerkin square G=2, {u, grad u} m=4        18.133 s [16.670 / 1.629] |     12015 |      865025 ( 72.0) |    12929498
+  Galerkin square G=3, {u, grad u} m=4       329.781 s [326.188 / 45.773] |     44983 |     6420877 (142.9) |   129769666
+  Galerkin square G=4, {u, grad u} m=4     not reached (best 1.0e-10)
+  Galerkin square G=2, + PDE m=6               2.063 s [2.993 / 0.090] |      1129 |      186154 (173.0) |      536582
+  Galerkin square G=3, + PDE m=6              23.049 s [32.562 / 2.126] |      4846 |     1045575 (220.4) |     6248943
+  Galerkin square G=4, + PDE m=6               6.550 s [11.087 / 0.086] |       979 |      180909 (198.7) |      453400
+  Galerkin lsq G=2, {u, grad u} m=4           25.491 s [62.793 / 8.954] |     13401 |      978032 ( 71.6) |     7935524
+  Galerkin lsq G=3, {u, grad u} m=4          365.907 s [336.148 / 58.849] |     46442 |     6653734 (140.4) |    70854885
+  Galerkin lsq G=4, {u, grad u} m=4        not reached (best 1.1e-10)
+  Galerkin lsq G=2, + PDE m=6                  2.572 s [3.425 / 0.391] |      1129 |      190497 (158.0) |      404317
+  Galerkin lsq G=3, + PDE m=6                 20.102 s [32.084 / 5.116] |      3985 |      857662 (210.1) |     3154288
+  Galerkin lsq G=4, + PDE m=6                  7.053 s [12.064 / 0.595] |       949 |      178570 (181.1) |      317133
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule     2.075 s [2.941 / 0.127] |      1131 |       86339 ( 51.8) |      218491
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule    17.748 s [17.424 / 0.537] |     12014 |      438737 ( 26.3) |     2566583
+  compact 9-point FD                           0.375 s [0.010 / 0.377] |     15607 |      138958 (  8.9) |      498439
+
+== Best error within 7 GB ==
+  Galerkin square G=2, {u, grad u} m=4     err 1.52e-12 at size 161: 317.94 s, 76479 unknowns, 74 nnz/row, factor 124.6M, peak 3.41 GB
+  Galerkin square G=3, {u, grad u} m=4     err 8.46e-11 at size 129: 373.23 s, 48895 unknowns, 143 nnz/row, factor 141.4M, peak 4.13 GB
+  Galerkin square G=4, {u, grad u} m=4     err 1.03e-10 at size 129: 619.74 s, 48895 unknowns, 143 nnz/row, factor 141.5M, peak 4.57 GB
+  Galerkin square G=2, + PDE m=6           err 2.20e-13 at size 65: 31.63 s, 12159 unknowns, 194 nnz/row, factor 21.5M, peak 0.72 GB
+  Galerkin square G=3, + PDE m=6           err 8.56e-13 at size 97: 218.97 s, 27455 unknowns, 232 nnz/row, factor 95.7M, peak 2.97 GB
+  Galerkin square G=4, + PDE m=6           err 2.57e-12 at size 49: 55.74 s, 6815 unknowns, 220 nnz/row, factor 10.7M, peak 0.56 GB
+  Galerkin lsq G=2, {u, grad u} m=4        err 4.27e-12 at size 161: 345.68 s, 76479 unknowns, 73 nnz/row, factor 72.9M, peak 1.95 GB
+  Galerkin lsq G=3, {u, grad u} m=4        err 9.02e-11 at size 129: 395.56 s, 48895 unknowns, 140 nnz/row, factor 75.8M, peak 2.42 GB
+  Galerkin lsq G=4, {u, grad u} m=4        err 1.09e-10 at size 129: 689.24 s, 48895 unknowns, 140 nnz/row, factor 75.8M, peak 2.85 GB
+  Galerkin lsq G=2, + PDE m=6              err 2.22e-13 at size 65: 41.63 s, 12159 unknowns, 187 nnz/row, factor 16.2M, peak 0.69 GB
+  Galerkin lsq G=3, + PDE m=6              err 6.38e-13 at size 97: 242.48 s, 27455 unknowns, 226 nnz/row, factor 53.3M, peak 2.02 GB
+  Galerkin lsq G=4, + PDE m=6              err 2.58e-12 at size 49: 63.54 s, 6815 unknowns, 210 nnz/row, factor 7.2M, peak 0.54 GB
+  SWIMLS + PDE m=6, tensor bump 2.25h + rule err 3.80e-14 at size 65: 27.56 s, 12159 unknowns, 57 nnz/row, factor 6.8M, peak 0.29 GB
+  SWIMLS {u, grad u} m=4, tensor bump 1.75h + rule err 1.59e-12 at size 193: 568.93 s, 110207 unknowns, 27 nnz/row, factor 37.9M, peak 1.11 GB
+  compact 9-point FD                       err 2.54e-12 at size 513: 9.62 s, 261121 unknowns, 9 nnz/row, factor 12.4M, peak 0.51 GB

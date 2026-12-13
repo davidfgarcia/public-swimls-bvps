@@ -1,0 +1,32 @@
+{
+  "title": "public-swimls-bvps: SWIMLS collocation for boundary value problems",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Figueiras-Garcia, David",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "Code and experiments for \"Collocation with singular-weight moving least squares for boundary value problems: parity, stability and resonances\" (release arxiv-v1 accompanies version 1 of the article). The package swimls_bvp implements collocation on the SWIMLS Hermite-Birkhoff trial space in one and two dimensions, the unit-grid symbol and the finite-interval stability tools; experiments/ holds the scripts and outputs behind every E-tag of the article. The folder numerics/ holds the comparisons behind every Q-tag: Galerkin discretizations on the same trial space, sparse 1-D, 2-D and 3-D collocation solvers, finite element and orthogonal spline collocation baselines, and the builders of the article's tables and figures. Requires the hbmls package of public-hermite-birkhoff v0.2.3 (doi:10.5281/zenodo.25168589), pinned as a submodule. Licensed under the PolyForm Noncommercial License 1.0.0 (non-commercial use is free; commercial use requires a separate license). A US provisional patent application relating to the method is pending; non-commercial use is covered by the licence, and commercial use requires a separate licence.",
+  "keywords": [
+    "moving least squares",
+    "Hermite-Birkhoff interpolation",
+    "collocation",
+    "boundary value problems",
+    "meshfree methods",
+    "order of convergence",
+    "Galerkin methods",
+    "finite elements",
+    "numerical analysis"
+  ],
+  "license": "other-nc",
+  "access_right": "open",
+  "version": "arxiv-v1",
+  "related_identifiers": [
+    {
+      "relation": "requires",
+      "identifier": "10.5281/zenodo.25168589",
+      "scheme": "doi"
+    }
+  ]
+}

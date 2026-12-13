@@ -1,0 +1,93 @@
+(A) unsafe s in (0, 1/2) for symmetric pairs (s, 1-s), paper supports, bump weight
+  hermite  m=3 c=1.25: theta=0 R_a none; R_b [0.167, 0.202]; theta=pi tR_a [0.167, 0.202]; tR_b [0.167, 0.200]
+      unsafe s: [0.167, 0.202];  Gauss unsafe: False;  (1/3, 2/3) unsafe: False
+      exact test vs the old 401-value scan: same verdict at 197 of 197 sampled s;  min |d0| over the sampled s: 0.12
+  hermite  m=4 c=2.00: theta=0 R_a none; R_b none; theta=pi tR_a [0.110, 0.127]; tR_b none
+      unsafe s: [0.110, 0.127];  Gauss unsafe: False;  (1/3, 2/3) unsafe: False
+      exact test vs the old 401-value scan: same verdict at 197 of 197 sampled s;  min |d0| over the sampled s: 0.36
+  hermite  m=5 c=2.00: theta=0 R_a none; R_b none; theta=pi tR_a none; tR_b none
+      unsafe s: none;  Gauss unsafe: False;  (1/3, 2/3) unsafe: False
+      exact test vs the old 401-value scan: same verdict at 197 of 197 sampled s;  min |d0| over the sampled s: 0.15
+  hermite  m=6 c=3.00: theta=0 R_a none; R_b none; theta=pi tR_a [0.120, 0.147]; tR_b none
+      unsafe s: [0.120, 0.147];  Gauss unsafe: False;  (1/3, 2/3) unsafe: False
+      exact test vs the old 401-value scan: same verdict at 197 of 197 sampled s;  min |d0| over the sampled s: 0.354
+  hermite  m=7 c=3.00: theta=0 R_a none; R_b none; theta=pi tR_a none; tR_b none
+      unsafe s: none;  Gauss unsafe: False;  (1/3, 2/3) unsafe: False
+      exact test vs the old 401-value scan: same verdict at 197 of 197 sampled s;  min |d0| over the sampled s: 0.36
+  hermite  m=8 c=4.00: theta=0 R_a none; R_b none; theta=pi tR_a none; tR_b none
+      unsafe s: none;  Gauss unsafe: False;  (1/3, 2/3) unsafe: False
+      exact test vs the old 401-value scan: same verdict at 197 of 197 sampled s;  min |d0| over the sampled s: 0.356
+  embedded m=3 c=1.25: theta=0 R_a [0.372, 0.427]; R_b none; theta=pi tR_a none; tR_b [0.430, 0.495]
+      unsafe s: [0.372, 0.495];  Gauss unsafe: False;  (1/3, 2/3) unsafe: False
+      exact test vs the old 401-value scan: same verdict at 197 of 197 sampled s;  min |d0| over the sampled s: 1.58e-07
+  embedded m=4 c=1.25: theta=0 R_a [0.167, 0.187]; R_b none; theta=pi tR_a none; tR_b [0.167, 0.187]
+      unsafe s: [0.167, 0.187];  Gauss unsafe: False;  (1/3, 2/3) unsafe: False
+      exact test vs the old 401-value scan: same verdict at 197 of 197 sampled s;  min |d0| over the sampled s: 7.55e-08
+  embedded m=5 c=1.50: theta=0 R_a [0.435, 0.452]; R_b [0.435, 0.462]; theta=pi tR_a [0.435, 0.462]; tR_b [0.435, 0.452]
+      unsafe s: [0.435, 0.462];  Gauss unsafe: False;  (1/3, 2/3) unsafe: False
+      exact test vs the old 401-value scan: same verdict at 197 of 197 sampled s;  min |d0| over the sampled s: 1.16e-05
+  embedded m=6 c=2.00: theta=0 R_a none; R_b none; theta=pi tR_a none; tR_b none
+      unsafe s: none;  Gauss unsafe: False;  (1/3, 2/3) unsafe: False
+      exact test vs the old 401-value scan: same verdict at 197 of 197 sampled s;  min |d0| over the sampled s: 1.1e-06
+  embedded m=7 c=2.25: theta=0 R_a [0.127, 0.135] u [0.442, 0.495]; R_b none; theta=pi tR_a none; tR_b none
+      unsafe s: [0.127, 0.135] u [0.442, 0.495];  Gauss unsafe: False;  (1/3, 2/3) unsafe: False
+      exact test vs the old 401-value scan: same verdict at 197 of 197 sampled s;  min |d0| over the sampled s: 4.89e-06
+  embedded m=8 c=2.00: theta=0 R_a none; R_b [0.097, 0.145]; theta=pi tR_a [0.047, 0.050] u [0.110, 0.145]; tR_b none
+      unsafe s: [0.047, 0.050] u [0.097, 0.145];  Gauss unsafe: False;  (1/3, 2/3) unsafe: False
+      exact test vs the old 401-value scan: same verdict at 197 of 197 sampled s;  min |d0| over the sampled s: 0.000108
+(B) check with real_axis_crossings on symmetric pairs (kappa in [1e-4, 1e4])
+  hermite  m=3: s=0.185: resonates; s=0.211: safe; s=0.333: safe; s=0.300: safe
+  hermite  m=4: s=0.119: resonates; s=0.211: safe; s=0.333: safe; s=0.300: safe
+  hermite  m=5: s=0.211: safe; s=0.333: safe; s=0.300: safe
+  hermite  m=6: s=0.134: resonates; s=0.211: safe; s=0.333: safe; s=0.300: safe
+  hermite  m=7: s=0.211: safe; s=0.333: safe; s=0.300: safe
+  hermite  m=8: s=0.211: safe; s=0.333: safe; s=0.300: safe
+  embedded m=3: s=0.434: resonates; s=0.211: safe; s=0.333: safe; s=0.300: safe
+  embedded m=4: s=0.177: resonates; s=0.211: safe; s=0.333: safe; s=0.300: safe
+  embedded m=5: s=0.449: resonates; s=0.211: safe; s=0.333: safe; s=0.300: safe
+  embedded m=6: s=0.211: safe; s=0.333: safe; s=0.300: safe
+  embedded m=7: s=0.131: resonates; s=0.469: resonates; s=0.211: safe; s=0.333: safe; s=0.300: safe
+  embedded m=8: s=0.049: resonates; s=0.121: resonates; s=0.211: safe; s=0.333: safe; s=0.300: safe
+(C) asymmetric pairs, embedded: real-axis crossings (. safe, 0 constant, p sawtooth, B both)
+  m=4, c=1.25
+   s1\s2 0.525 0.550 0.575 0.600 0.625 0.650 0.675 0.700 0.725 0.750 0.775 0.800 0.825 0.850 0.875 0.900 0.925 0.950 0.975
+   0.025     .     .     .     .     .     .     .     .     .     .     .     .     0     .     .     .     .     .     .
+   0.050     .     .     .     .     .     .     .     .     .     .     .     .     0     .     .     .     .     .     .
+   0.075     .     .     .     .     .     .     .     .     .     .     .     .     0     .     .     .     .     .     .
+   0.100     .     .     .     .     .     .     .     .     .     .     .     .     p     .     .     .     .     .     .
+   0.125     .     .     .     .     .     .     .     .     .     .     .     .     p     .     .     .     .     .     .
+   0.150     .     .     .     .     .     .     .     .     .     .     .     .     p     .     .     .     .     .     .
+   0.175     B     B     B     B     B     B     B     B     B     B     B     B     B     p     p     p     0     0     0
+   0.200     .     .     .     .     .     .     .     .     .     .     .     .     B     .     .     .     .     .     .
+   0.225     .     .     .     .     .     .     .     .     .     .     .     .     B     .     .     .     .     .     .
+   0.250     .     .     .     .     .     .     .     .     .     .     .     .     B     .     .     .     .     .     .
+   0.275     .     .     .     .     .     .     .     .     .     .     .     .     B     .     .     .     .     .     .
+   0.300     .     .     .     .     .     .     .     .     .     .     .     .     B     .     .     .     .     .     .
+   0.325     .     .     .     .     .     .     .     .     .     .     .     .     B     .     .     .     .     .     .
+   0.350     .     .     .     .     .     .     .     .     .     .     .     .     B     .     .     .     .     .     .
+   0.375     .     .     .     .     .     .     .     .     .     .     .     .     B     .     .     .     .     .     .
+   0.400     .     .     .     .     .     .     .     .     .     .     .     .     B     .     .     .     .     .     .
+   0.425     .     .     .     .     .     .     .     .     .     .     .     .     B     .     .     .     .     .     .
+   0.450     .     .     .     .     .     .     .     .     .     .     .     .     B     .     .     .     .     .     .
+   0.475     .     .     .     .     .     .     .     .     .     .     .     .     B     .     .     .     .     .     .
+  m=6, c=2.0
+   s1\s2 0.525 0.550 0.575 0.600 0.625 0.650 0.675 0.700 0.725 0.750 0.775 0.800 0.825 0.850 0.875 0.900 0.925 0.950 0.975
+   0.025     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.050     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.075     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.100     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.125     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.150     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.175     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.200     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.225     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.250     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.275     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.300     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.325     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.350     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.375     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.400     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.425     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.450     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+   0.475     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .

@@ -1,0 +1,20 @@
+n= 49 Gaussian c=0.875           cloud h/2: err 4.91e-11 at r=0.975  (r<0.8: 2.22e-11)  rows   7383  nnz/row 203.4    20.6 s
+n= 49 Gaussian c=0.875           cloud h/3: err 1.84e-10 at r=0.167  (r<0.8: 1.84e-10)  rows  16443  nnz/row 202.3    42.6 s
+n= 49 circular bump 2.0h + rule  cloud h/2: err 2.42e-08 at r=0.167  (r<0.8: 2.42e-08)  rows   7383  nnz/row  37.6     9.8 s
+n= 49 circular bump 2.0h + rule  cloud h/3: err 1.13e-09 at r=0.167  (r<0.8: 1.13e-09)  rows  16443  nnz/row  36.3    20.0 s
+n= 49 tensor bump 2.25h + rule   cloud h/2: err 2.44e-10 at r=0.918  (r<0.8: 1.73e-10)  rows   7383  nnz/row  45.8     9.5 s
+n= 49 tensor bump 2.25h + rule   cloud h/3: err 2.46e-10 at r=0.925  (r<0.8: 2.19e-10)  rows  16443  nnz/row  61.7    23.1 s
+n= 73 Gaussian c=0.875           cloud h/2: err 2.02e-12 at r=0.974  (r<0.8: 1.82e-12)  rows  16519  nnz/row 210.6    57.3 s
+n= 73 Gaussian c=0.875           cloud h/3: err 1.65e-11 at r=0.167  (r<0.8: 1.65e-11)  rows  36851  nnz/row 209.4   111.1 s
+n= 73 circular bump 2.0h + rule  cloud h/2: err 2.28e-09 at r=0.194  (r<0.8: 2.28e-09)  rows  16519  nnz/row  38.1    22.7 s
+n= 73 circular bump 2.0h + rule  cloud h/3: err 1.05e-10 at r=0.167  (r<0.8: 1.05e-10)  rows  36851  nnz/row  36.6    47.2 s
+n= 73 tensor bump 2.25h + rule   cloud h/2: err 1.54e-11 at r=0.945  (r<0.8: 1.02e-11)  rows  16519  nnz/row  46.6    26.3 s
+n= 73 tensor bump 2.25h + rule   cloud h/3: err 1.75e-11 at r=0.222  (r<0.8: 1.75e-11)  rows  36851  nnz/row  63.0    61.7 s
+
+== Spread over the two clouds (max / min error) ==
+n= 49 Gaussian c=0.875           h/2 4.91e-11  h/3 1.84e-10  spread   3.7x
+n= 49 circular bump 2.0h + rule  h/2 2.42e-08  h/3 1.13e-09  spread  21.5x
+n= 49 tensor bump 2.25h + rule   h/2 2.44e-10  h/3 2.46e-10  spread   1.0x
+n= 73 Gaussian c=0.875           h/2 2.02e-12  h/3 1.65e-11  spread   8.1x
+n= 73 circular bump 2.0h + rule  h/2 2.28e-09  h/3 1.05e-10  spread  21.6x
+n= 73 tensor bump 2.25h + rule   h/2 1.54e-11  h/3 1.75e-11  spread   1.1x

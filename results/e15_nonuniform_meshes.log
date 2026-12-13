@@ -1,0 +1,15 @@
+fitted order (nodal error); jitter: median [min, max] over 8 seeds
+  osc      m=3: uniform  4.00 | graded a=0.6  4.01 | graded a=0.8  4.01 | jitter  4.08 [ 3.94,  4.31]
+  hermite  m=4: uniform  4.07 | graded a=0.6  4.14 | graded a=0.8  4.09 | jitter  3.53 [ 2.67,  5.08]
+  hermite  m=5: uniform  4.02 | graded a=0.6  4.29 | graded a=0.8  4.00 | jitter  3.79 [ 3.39,  4.24]
+  hermite  m=6: uniform  5.97 | graded a=0.6  6.01 | graded a=0.8  5.97 | jitter  5.48 [ 3.81,  7.16]
+  embedded m=4: uniform  4.02 | graded a=0.6  2.56 | graded a=0.8  3.36 | jitter  3.98 [ 2.44,  5.75]
+  embedded m=5: uniform  4.01 | graded a=0.6  3.92 | graded a=0.8  3.91 | jitter  4.12 [ 3.72,  4.28]
+  embedded m=6: uniform  5.95 | graded a=0.6  6.00 | graded a=0.8  6.18 | jitter  5.47 [ 4.88,  6.50]
+(B) first-order beta coefficients a_k and the mean of beta under jitter (Hermite)
+  m=4: max|a_k| 19.5; partial sums over |k|<=K: K=2: +0.000 K=5: +0.000 K=8: +0.000 K=11: +0.000 K=15: +0.000; uniform shift changes beta by 1.8e-14; max|a_(1-k) - a_k| 6.8e-03
+  m=6: max|a_k| 461.3; partial sums over |k|<=K: K=2: +853.000 K=5: -0.000 K=8: -0.000 K=11: -0.000 K=15: -0.000; uniform shift changes beta by 1.3e-14; max|a_(1-k) - a_k| 2.0e-01
+  m=4 jitter +-0.3h: mean beta +0.618 +- 0.322 (s.e.), rms 7.20
+  m=4 jitter +-0.15h: mean beta -0.450 +- 0.246 (s.e.), rms 5.51
+  m=6 jitter +-0.3h: mean beta +12.181 +- 17.511 (s.e.), rms 391.56
+  m=6 jitter +-0.15h: mean beta -5.366 +- 8.895 (s.e.), rms 198.91
