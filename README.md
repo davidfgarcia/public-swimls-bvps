@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1488033427.svg)](https://doi.org/10.5281/zenodo.25169592)
+
 # public-swimls-bvps
 
 SWIMLS collocation for boundary value problems: the code and the experiments behind the paper
